@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:42:09.172Z",
+  "generated": "2026-12-08T18:58:52.291Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -177,7 +177,7 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-08T18:42:09.165Z"
+    "generated": "2026-12-08T18:58:52.186Z"
   },
   "site": {
     "days": 30,
