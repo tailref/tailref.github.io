@@ -43,7 +43,7 @@
     }));
 
     if (!points.some((point) => point.views || point.clicks)) {
-      wrap.innerHTML = '<p class="chart-empty">No visits recorded yet. The first snapshot appears after the daily job runs.</p>';
+      wrap.innerHTML = '<p class="chart-empty">No visits or download clicks in the last 30 days.</p>';
       return;
     }
 
