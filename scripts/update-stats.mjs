@@ -155,9 +155,11 @@ async function collectGoatCounter() {
 
   const start = daysAgo(WINDOW_DAYS);
   const end = today;
+  const apiStart = `${start}T00:00:00Z`;
+  const apiEnd = `${end}T23:59:59Z`;
   const [total, hits] = await Promise.all([
-    gcGet("/stats/total", { start, end }),
-    gcGet("/stats/hits", { start, end, limit: 100 }),
+    gcGet("/stats/total", { start: apiStart, end: apiEnd }),
+    gcGet("/stats/hits", { start: apiStart, end: apiEnd, limit: 100 }),
   ]);
 
   const pathList = Array.isArray(hits.hits) ? hits.hits : [];
