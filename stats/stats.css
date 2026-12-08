@@ -1,0 +1,76 @@
+/* Public statistics page — extends the main site styles. */
+
+.stats-main{padding:56px 0 72px;max-width:980px}
+.eyebrow{
+  margin:0 0 10px;font-size:12.5px;font-weight:650;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent-ink);
+}
+.stats-main h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.035em;max-width:16ch}
+.stats-lede{max-width:62ch;margin-top:16px;color:var(--muted);font-size:18px}
+.stats-stamp{margin-top:14px;font-size:13px;color:var(--muted-2)}
+
+.stat-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;
+  margin:34px 0 22px;
+}
+.stat-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 20px 18px;box-shadow:var(--shadow-sm);
+}
+.stat-label{margin:0;font-size:12.5px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--muted-2)}
+.stat-value{margin:8px 0 4px;font-size:clamp(28px,4vw,40px);font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat-note{margin:0;font-size:12.5px;color:var(--muted-2);line-height:1.45}
+
+.stats-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 22px 20px;margin-top:16px;box-shadow:var(--shadow-sm);
+}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.panel-head h2{font-size:19px;margin:0}
+.panel-sub{margin:0;font-size:12.5px;color:var(--muted-2)}
+.legend{display:flex;gap:16px;font-size:12.5px;color:var(--muted)}
+.legend .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.dot.views{background:var(--accent)}
+.dot.clicks{background:#e0844a}
+
+.chart-wrap{min-height:180px}
+.chart-empty{margin:0;padding:38px 0;text-align:center;color:var(--muted-2);font-size:14px}
+.chart-svg{display:block;width:100%;height:auto;overflow:visible}
+.chart-svg text{font-family:inherit;font-size:10.5px;fill:var(--muted-2)}
+
+.platform-list{display:grid;gap:12px}
+.platform-row{display:grid;grid-template-columns:112px 1fr 74px;gap:12px;align-items:center;font-size:14px}
+.platform-name{font-weight:600;color:var(--ink-2)}
+.platform-bar{height:10px;border-radius:99px;background:var(--soft-2);overflow:hidden}
+.platform-bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),#6aa5f7);min-width:2px}
+.platform-count{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+
+.table-wrap{overflow-x:auto}
+.stats-table{width:100%;border-collapse:collapse;font-size:14px}
+.stats-table th,.stats-table td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.stats-table th{font-size:11.5px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--muted-2)}
+.stats-table td.num,.stats-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+.stats-table tr:last-child td{border-bottom:0}
+.stats-table a{color:var(--accent-ink);font-weight:550}
+.stats-table a:hover{text-decoration:underline}
+
+.stats-method{margin-top:26px}
+.stats-method h2{font-size:19px;margin:28px 0 12px}
+.stats-method h2:first-child{margin-top:0}
+.stats-method ul{margin:0;padding-left:20px;color:var(--muted);font-size:14.5px;line-height:1.65}
+.stats-method li+li{margin-top:7px}
+.stats-method p{margin:16px 0 0;font-size:14px}
+.stats-method a{color:var(--accent-ink);font-weight:550}
+.stats-method a:hover{text-decoration:underline}
+
+.stats-foot{margin-top:0;border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted-2);font-size:13px}
+
+@media (max-width:860px){
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .stat-grid{grid-template-columns:1fr}
+  .stats-main{padding-top:38px}
+  .platform-row{grid-template-columns:92px 1fr 62px}
+  .stats-panel{padding:18px 16px}
+}

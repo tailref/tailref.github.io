@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and analytics — TailRef Studio</title>
+<meta name="description" content="How TailRef Studio measures visits and downloads without cookies, personal data or tracking profiles.">
+<link rel="canonical" href="https://tailref.github.io/privacy.html">
+<link rel="alternate" hreflang="en" href="https://tailref.github.io/privacy.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#fcfbf8">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/stats/stats.css">
+</head>
+<body class="stats-page">
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/stats/">Stats</a>
+      <a href="/#download">Download</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-sm" href="/#download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap stats-main">
+  <p class="eyebrow">Privacy</p>
+  <h1>Privacy and analytics</h1>
+  <p class="stats-lede">
+    TailRef Studio is a desktop app that runs on your machine. This website is a
+    static page with privacy-friendly, aggregate analytics and no advertising.
+  </p>
+
+  <section class="stats-panel stats-method">
+    <h2>What this website measures</h2>
+    <ul>
+      <li><strong>Visits and download clicks.</strong> We use <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>, a cookieless analytics service. It records the page path, the referring site, the browser language and a coarse country. It does not store your IP address, does not use cookies or fingerprints, and does not track you across sites. GoatCounter counts visits: reloading a page or returning to it within a session is not counted again.</li>
+      <li><strong>Aggregate public numbers.</strong> The <a href="/stats/">public statistics page</a> shows only totals: download events, site visits and button clicks. No individual visitor, session, country or referrer is published there.</li>
+      <li><strong>No accounts, no forms.</strong> This site has no sign-up, no contact form and no newsletter. There is nothing to log in to.</li>
+      <li><strong>No advertising.</strong> There are no ad networks, social pixels or third-party marketing scripts.</li>
+    </ul>
+
+    <h2>What the desktop app does</h2>
+    <ul>
+      <li>TailRef runs locally. Projects are plain <code>.tail</code> files on your disk.</li>
+      <li>The app does not send telemetry. Optional ArtStation/Pinterest panels and update checks use the internet only when you use them.</li>
+      <li>See the <a href="https://github.com/Roxsmb/tailref" rel="noopener">source code</a> for the exact behaviour.</li>
+    </ul>
+
+    <h2>External services</h2>
+    <ul>
+      <li><strong>GitHub</strong> hosts the source code and release downloads. GitHub has its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" rel="noopener">privacy statement</a>.</li>
+      <li><strong>itch.io</strong> hosts the browser demo. itch.io has its own <a href="https://itch.io/docs/legal/privacy-policy" rel="noopener">privacy policy</a>.</li>
+      <li><strong>Buy Me a Coffee</strong> processes optional donations on its own site.</li>
+      <li>Following any of these links takes you to a service with its own data practices.</li>
+    </ul>
+
+    <h2>Data retention and your rights</h2>
+    <p>
+      Aggregate analytics are kept so we can see whether the project is growing.
+      Because no personal data is collected, there is no personal profile to
+      access, correct or delete. If you have a question about privacy, open an
+      issue on <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a>.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy changes, the new version will be published on this page.
+      Last updated: 8 December 2026.
+    </p>
+
+    <p><a href="/stats/">Public statistics</a> · <a href="/">Back to TailRef Studio</a></p>
+  </section>
+</main>
+
+<footer class="site-foot stats-foot">
+  <div class="wrap foot-legal">
+    <span>© <span id="year">2026</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>No cookies. No tracking profiles.</span>
+  </div>
+</footer>
+
+<script src="/analytics.js" defer></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

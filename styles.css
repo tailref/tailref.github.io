@@ -133,6 +133,42 @@ code{
 .head-link-support:hover{background:#fff2cd;border-color:#e6cc84;color:#6a4c00}
 .head-link-support svg{flex:none}
 
+/* Language switcher */
+.lang-switch{position:relative}
+.lang-switch summary{
+  list-style:none;display:inline-flex;align-items:center;gap:5px;
+  height:34px;padding:0 10px;border-radius:9px;cursor:pointer;
+  background:#fff;border:1px solid var(--line-strong);
+  font-size:12.5px;font-weight:650;letter-spacing:.04em;color:var(--ink-2);
+  transition:background .15s,border-color .15s,color .15s;
+}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch summary::marker{content:""}
+.lang-switch summary::after{
+  content:"";width:6px;height:6px;margin-left:1px;
+  border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;
+  transform:rotate(45deg) translateY(-1px);transition:transform .18s var(--ease);
+}
+.lang-switch[open] summary{background:var(--soft);border-color:var(--muted-2)}
+.lang-switch[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.lang-switch summary:hover{background:var(--soft);color:var(--ink)}
+.lang-menu{
+  position:absolute;top:calc(100% + 9px);right:0;z-index:80;
+  min-width:196px;padding:7px;border-radius:12px;
+  background:#fff;border:1px solid var(--line-strong);
+  box-shadow:0 18px 50px rgba(16,19,25,.16);
+  display:grid;gap:1px;
+  max-height:min(70vh,420px);overflow:auto;
+}
+.lang-menu a{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:8px 10px;border-radius:7px;font-size:13.5px;color:var(--ink-2);
+  white-space:nowrap;
+}
+.lang-menu a:hover{background:var(--soft);color:var(--ink)}
+.lang-menu a[aria-current="true"]{background:var(--accent-soft);color:var(--accent-ink);font-weight:650}
+.lang-menu a[aria-current="true"]::after{content:"✓";font-size:12px}
+
 .nav-btn{
   display:none;align-items:center;justify-content:center;
   width:38px;height:38px;flex:none;
@@ -719,4 +755,15 @@ a:focus-visible,summary:focus-visible,button:focus-visible{
   .brand-text em{display:none}
   .head-inner{gap:10px}
   .btn-sm{padding:9px 13px}
+}
+
+@media (max-width:420px){
+  .head-inner{gap:6px}
+  .head-actions{gap:6px}
+  .head-link-support{display:none}
+  .brand{gap:8px}
+  .brand-mark{width:30px;height:30px}
+  .brand-text{font-size:17px}
+  .lang-switch summary{padding:0 8px}
+  .btn-sm{padding:8px 10px;font-size:12.5px}
 }

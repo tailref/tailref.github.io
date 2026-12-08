@@ -8,13 +8,16 @@
   const REPO = "Roxsmb/tailref";
   const FALLBACK_VERSION = "1.4.5";
 
+  // Translated pages define window.TAILREF_I18N before loading this file.
+  const I18N = window.TAILREF_I18N || {};
+
   const PRIMARY = {
-    windows: { label: "Download for Windows", asset: "Windows-TailRef-{v}-Setup.exe", size: "121 MB" },
-    macos: { label: "Download for macOS", asset: "macOS-TailRef-{v}-arm64.dmg", size: "122 MB" },
-    linux: { label: "Download for Linux", asset: "Linux-TailRef-{v}-x86_64.AppImage", size: "126 MB" },
+    windows: { label: I18N.downloadWindows || "Download for Windows", asset: "Windows-TailRef-{v}-Setup.exe", size: "121 MB" },
+    macos: { label: I18N.downloadMacos || "Download for macOS", asset: "macOS-TailRef-{v}-arm64.dmg", size: "122 MB" },
+    linux: { label: I18N.downloadLinux || "Download for Linux", asset: "Linux-TailRef-{v}-x86_64.AppImage", size: "126 MB" },
   };
 
-  const OS_NAME = { windows: "Windows", macos: "macOS", linux: "Linux" };
+  const OS_NAME = { windows: I18N.windows || "Windows", macos: I18N.macos || "macOS", linux: I18N.linux || "Linux" };
 
   function detectOS() {
     const ua = navigator.userAgent || "";
@@ -45,6 +48,7 @@
 
     document.querySelectorAll("[data-os-label]").forEach((el) => {
       el.textContent = config.label;
+      el.dataset.os = os;
     });
 
     const card = document.querySelector(`.os-card[data-os="${os}"]`);
@@ -52,7 +56,7 @@
 
     const hint = document.querySelector("[data-os-hint]");
     if (hint) {
-      hint.textContent = `Your system: ${OS_NAME[os]}`;
+      hint.textContent = (I18N.osHint || "Your system: {os}").replace("{os}", OS_NAME[os]);
       hint.hidden = false;
     }
   }

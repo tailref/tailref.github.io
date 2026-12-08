@@ -33,6 +33,24 @@
     setOpen(false);
   });
 
+  // Language menu: a plain <details> works without JS; close it politely.
+  const langSwitch = document.querySelector(".lang-switch");
+  if (langSwitch) {
+    document.addEventListener("click", (event) => {
+      if (langSwitch.open && !langSwitch.contains(event.target)) langSwitch.open = false;
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && langSwitch.open) {
+        langSwitch.open = false;
+        const summary = langSwitch.querySelector("summary");
+        if (summary) summary.focus();
+      }
+    });
+    langSwitch.addEventListener("click", (event) => {
+      if (event.target.closest("a")) langSwitch.open = false;
+    });
+  }
+
   const desktop = window.matchMedia("(min-width: 901px)");
   desktop.addEventListener("change", (event) => {
     if (event.matches) setOpen(false);

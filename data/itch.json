@@ -1,0 +1,8 @@
+{
+  "updated": null,
+  "source": "developer",
+  "downloads": null,
+  "views": null,
+  "browserPlays": null,
+  "note": "itch.io does not expose download counts through a public API. Fill these in manually from the itch.io dashboard (Game page → Analytics) whenever you want them on the public stats page. Set a value to null to hide it."
+}

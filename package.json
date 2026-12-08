@@ -1,0 +1,12 @@
+{
+  "name": "tailref-site-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:i18n": "node scripts/build-i18n.mjs",
+    "stats": "node scripts/update-stats.mjs"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15"
+  }
+}

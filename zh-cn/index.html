@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画师参考板与图片查看器 — TailRef Studio</title>
+<meta name="description" content="免费开源的参考板与图片查看器：把图片钉在无限画板上，直接描绘，还能用 3D 人偶摆姿。支持 Windows、macOS 和 Linux。">
+<link rel="canonical" href="https://tailref.github.io/zh-cn/"><link href="https://tailref.github.io/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/" hreflang="x-default" rel="alternate">
+
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#fcfbf8">
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://api.github.com" crossorigin="">
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio news" href="https://tailref.github.io/feed.xml">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="ru_RU" property="og:locale:alternate">
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="画师参考板与图片查看器 — TailRef Studio">
+<meta property="og:description" content="在无限画板上收集图片，用压感墨水直接描绘，再用 3D 人偶摆出姿势。免费开源。">
+<meta property="og:url" content="https://tailref.github.io/zh-cn/">
+<meta property="og:image" content="https://tailref.github.io/assets/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="TailRef Studio 工作区，展示参考板、色板和 3D 姿势">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="参考板与 3D 摆姿 — TailRef Studio">
+<meta name="twitter:description" content="免费开源的参考板：在图片上直接绘制，还能用 3D 人偶摆姿。">
+<meta name="twitter:image" content="https://tailref.github.io/assets/og.png">
+<meta name="twitter:image:alt" content="TailRef Studio 参考板，展示色板和 3D 姿势">
+
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/assets/hero.webp" type="image/webp" fetchpriority="high">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tailref.github.io/zh-cn/#website",
+      "url": "https://tailref.github.io/zh-cn/",
+      "name": "TailRef Studio",
+      "description": "为画师打造的免费开源参考板、墨水工作区和 3D 摆姿工具。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://tailref.github.io/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://tailref.github.io/#organization",
+      "name": "TailRef Studio",
+      "url": "https://tailref.github.io/",
+      "description": "为画师打造免费开源工具的独立工作室。",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tailref.github.io/assets/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io"
+      },
+      "sameAs": [
+        "https://github.com/Roxsmb/tailref",
+        "https://github.com/tailref",
+        "https://roxsmb.itch.io/tailref",
+        "https://www.buymeacoffee.com/roxsmb",
+        "https://roxsmb.github.io"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tailref.github.io/zh-cn/#app",
+      "name": "TailRef Studio",
+      "alternateName": "TailRef",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "画师参考板、绘图与 3D 摆姿应用",
+      "operatingSystem": "Windows 10, Windows 11, macOS 12 or newer, Linux x86_64",
+      "softwareVersion": "1.4.5",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "downloadUrl": "https://tailref.github.io/zh-cn/#download",
+      "installUrl": "https://tailref.github.io/zh-cn/#download",
+      "releaseNotes": "https://tailref.github.io/news/release.html",
+      "description": "TailRef Studio 将整个参考流程整合到一个项目中：在无限画板上收集图片，用压感墨水在图片上描绘，再用 3D 人偶确定姿势。",
+      "keywords": "参考板, 图片查看器, 参考图管理, 绘画参考, 3D 摆姿, PureRef 替代, 画师工具, 灵感板",
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-11-25",
+      "inLanguage": "zh-CN",
+      "softwareRequirements": "Windows 10/11 x64, macOS 12 or newer, or Linux x86_64 with GTK 3 and OpenGL",
+      "memoryRequirements": "8 GB RAM recommended",
+      "featureList": [
+        "无限参考板，支持分组、笔记和色板提取",
+        "压感墨水引擎，支持图层、蒙版和混合模式",
+        "导入与导出 Photoshop .abr 笔刷",
+        "内置双人偶、IK 和灯光的 3D 摆姿",
+        "最高 8K 的 beauty、alpha、深度、法线和线框通道",
+        "带非破坏性 FX 堆栈的批量图像调色",
+        "离线运行，项目就是简单的 .tail 文件"
+      ],
+      "screenshot": [
+        "https://tailref.github.io/assets/board.jpg",
+        "https://tailref.github.io/assets/draw.jpg",
+        "https://tailref.github.io/assets/pose.jpg",
+        "https://tailref.github.io/assets/editor.jpg"
+      ],
+      "author": {
+        "@id": "https://tailref.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/#organization"
+      },
+      "sameAs": [
+        "https://github.com/Roxsmb/tailref",
+        "https://roxsmb.itch.io/tailref"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/zh-cn/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "TailRef 真的免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。TailRef 基于 GPL-3.0-or-later 免费开源。没有付费版、订阅或账号，捐赠完全自愿。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以离线使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。一切都在你的电脑上运行，项目就是磁盘上的普通 .tail 文件。只有可选的 ArtStation/Pinterest 面板和更新检查会使用网络。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以导入和导出哪些格式？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常见的网络和印刷图片格式，以及 Photoshop .abr 笔刷库。可导出为 PNG、JPEG、WebP、AVIF、BMP、ICO 或 PDF。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以使用自己的 3D 模型吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "目前还不能。内置双人偶已能满足大多数摆姿需求，加载自己的 FBX、GLTF/GLB 和 OBJ 文件正在开发中，将在后续更新中推出。请关注开发日志了解上线时间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它能替代 Photoshop 或 Clip Studio 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。TailRef 专注参考与构图阶段：收集、标注、摆姿，然后把结果以图片或 PDF 带入你的绘画软件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它与 PureRef 有何不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "两者都会把图片放在同一个画布上并保持在绘画软件之上。TailRef 在同一项目中加入了参考图绘制、色板卡片和 3D 摆姿。如果你只需要一个轻量的单一功能图钉板，PureRef 更合适——详细对比请见完整比较。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么 macOS 首次启动时会警告？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "版本仅做 ad-hoc 签名，未经 Apple 公证。右键点击应用并选择一次打开，之后即可正常启动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在哪里报告问题或提出功能建议？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在 GitHub 上提交 issue。附上项目文件的小型复现是最快的修复途径。"
+          }
+        }
+      ],
+      "inLanguage": "zh-CN"
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/zh-cn/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+          <button class="nav-btn" type="button" aria-label="菜单" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <a href="#features">功能</a>
+      <a href="#screens">截图</a>
+      <a href="#news">新闻</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="head-actions">
+      <!-- lang-switch:start -->
+      <details class="lang-switch">
+        <summary aria-label="语言：简体中文"><span class="lang-code" aria-hidden="true">ZH</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/">Português (Brasil)</a><a data-lang="ru" lang="ru" hreflang="ru" href="/ru/">Русский</a><a aria-current="true" data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/">简体中文</a></div>
+      </details>
+      <!-- lang-switch:end -->
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="GitHub 源代码">
+        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-text" href="https://roxsmb.itch.io/tailref" rel="noopener" data-track="outbound/itch">itch.io</a>
+            <a class="head-link head-link-support" href="https://www.buymeacoffee.com/roxsmb" rel="noopener" data-track="outbound/support" aria-label="支持 TailRef — Buy Me a Coffee">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">支持</span>
+      </a>
+      <a class="btn btn-sm" href="#download" data-primary-download="">下载</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-copy">
+      <p class="eyebrow">免费开源 · Windows、macOS、Linux</p>
+      <h1>收集。绘制。摆姿。<span>都在一块参考板上。</span></h1>
+      <p class="lede">为画师打造的自由开源工作区：把所有参考图放在无限画板上，用压感墨水直接描绘，再用 3D 人偶摆出姿势——全部在自己的电脑上完成。</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-lg" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Setup.exe" data-primary-download="" data-os-label="" data-track="download/hero">下载 Windows 版</a>
+        <a class="btn btn-lg btn-ghost" href="#download">全部下载</a>
+      </div>
+
+      <p class="hero-meta">版本 <strong data-version="">1.4.5</strong> <span class="dot" aria-hidden="true"></span> <span data-os-size="">121 MB</span> <span class="dot" aria-hidden="true"></span> GPL-3.0 <span class="dot" aria-hidden="true"></span> 无需账号</p>
+    </div>
+
+    <figure class="hero-shot">
+      <div class="wrap">
+        <picture><source srcset="/assets/hero.webp" type="image/webp"><img src="/assets/hero.png" width="1600" height="878" alt="The TailRef Studio workspace: a reference board with palettes, 3D poses, a selection panel and a pomodoro timer" fetchpriority="high" decoding="async"></picture>
+      </div>
+    </figure>
+  </section>
+
+  <section class="pillars" aria-label="TailRef 的功能">
+    <div class="wrap pillars-grid">
+      <div class="pillar">
+        <h2>收集</h2>
+        <p>把图片拖到无限画板上，分组、提取色板，并在对应参考图旁记录笔记。</p>
+      </div>
+      <div class="pillar">
+        <h2>绘制</h2>
+        <p>支持图层、蒙版、混合模式和 Photoshop <code>.abr</code> 笔刷的压感墨水引擎——可直接在图片上描摹。</p>
+      </div>
+      <div class="pillar">
+        <h2>摆姿</h2>
+        <p>用内置人偶摆出姿势，调好灯光，再把渲染结果放回画板。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-is" class="section intro">
+    <div class="wrap intro-grid">
+      <div class="intro-copy">
+        <p class="eyebrow">TailRef Studio 是什么？</p>
+        <h2 class="section-title">参考板、绘图应用和 3D 摆姿工具——集于一个窗口</h2>
+        <p>TailRef Studio 是一款免费开源的桌面应用，面向以参考图创作的画师。你不必在图片文件夹、灵感板网站、绘画软件和单独的摆姿工具之间来回切换，而是把所有内容放在自己电脑上的一个 <code>.tail</code> 项目里。</p>
+        <p>在无限参考板上收集图片，用压感笔刷直接在图片上描摹或标注，再用内置 3D 人偶摆出姿势。参考图完成后，可导出为图片或 PDF 交给绘画软件——也可以继续在 TailRef 中绘制。</p>
+        <p>支持 Windows、macOS 和 Linux，无需账号，不发送遥测数据。完整源码以 GPL-3.0-or-later 发布在 <a href="https://github.com/Roxsmb/tailref" rel="noopener">GitHub</a> 上。</p>
+      </div>
+      <aside class="intro-side">
+        <h3>适用人群</h3>
+        <ul class="intro-list">
+          <li><strong>插画师</strong>：作画前收集参考</li>
+          <li><strong>概念设计师</strong>：快速确定姿势和灯光</li>
+          <li><strong>漫画作者</strong>：保持分镜一致</li>
+          <li><strong>学生</strong>：通过照片参考学习人体结构</li>
+          <li><strong>爱好者</strong>：想要一个免费应用，而不是五个</li>
+        </ul>
+        <a class="link-arrow" href="#download">下载 TailRef <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </section>
+
+  <section id="news" class="section news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">新闻</h2>
+        <a class="btn btn-outline" href="/news/">查看全部更新</a>
+      </div>
+
+      <div class="news-grid" data-news-list="" data-news-base="/news/" data-news-limit="4" data-news-feed="/news.json">
+        <article class="news-card" data-date="2026-11-24">
+          <h3><a href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">TailRef 现已可在浏览器中试用</a></h3>
+          <p class="news-date">2026 年 11 月 24 日</p>
+          <p class="news-excerpt">无需安装即可试用 TailRef。在 itch.io 页面点击 <em>Run tool</em>，工作区会直接在浏览器中打开：放入参考图、整理画板、开始绘制。</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">阅读更多<span class="sr-only">：TailRef 现已可在浏览器中试用</span></a>
+        </article>
+
+        <article class="news-card" data-release="1.4.4" data-date="2026-11-24">
+          <h3><a href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">TailRef Studio 1.4.4 发布——现已支持 macOS</a></h3>
+          <p class="news-date">2026 年 11 月 24 日</p>
+          <p class="news-excerpt">与 Windows 和 Linux 相同的工作区，现提供 Apple silicon 和 Intel 版本——在一个窗口中收集参考、描绘图片、为 3D 模型摆姿。</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">阅读更多<span class="sr-only">：TailRef Studio 1.4.4 发布——现已支持 macOS</span></a>
+        </article>
+
+        <article class="news-card" data-release="1.4.3" data-date="2026-11-23">
+          <h3><a href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">TailRef Studio 1.4.3 发布——现已支持 Linux</a></h3>
+          <p class="news-date">2026 年 11 月 23 日</p>
+          <p class="news-excerpt">AppImage、deb 和 rpm 版本现已推出。参考板、墨水引擎和 3D 摆姿工具在 Linux 上的表现与 Windows 完全一致。</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">阅读更多<span class="sr-only">：TailRef Studio 1.4.3 发布——现已支持 Linux</span></a>
+        </article>
+
+        <article class="news-card" data-release="1.4.2" data-date="2026-11-21">
+          <h3><a href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">TailRef Studio 1.4.2 发布——现已支持自动更新</a></h3>
+          <p class="news-date">2026 年 11 月 21 日</p>
+          <p class="news-excerpt">TailRef 登陆 itch.io，内置更新器让新版本无需寻找安装包即可送达。免费、开源、无需账号。</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">阅读更多<span class="sr-only">：TailRef Studio 1.4.2 发布——现已支持自动更新</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="wrap">
+      <h2 class="section-title">一个项目，全部搞定</h2>
+      <p class="section-sub">不必再在图片查看器、灵感板、绘图软件和摆姿工具之间来回切换。</p>
+
+      <article class="feature">
+        <div class="feature-media">
+          <picture><source srcset="/assets/board.webp" type="image/webp"><img src="/assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images, colour palettes and selected images" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>参考板</h3>
+          <p>为收集而生的无限画布。拖入文件、排列分组、锁定不该移动的内容，并直接从图片中读取色板。</p>
+          <ul class="checks">
+            <li>带分组、笔记和文本的无限画板</li>
+            <li>从任意图片提取色板</li>
+            <li>沙盒中的 ArtStation 与 Pinterest 面板</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-media">
+          <picture><source srcset="/assets/draw.webp" type="image/webp"><img src="/assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference image with the brush engine and the FX stack" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>在参考图上绘制</h3>
+          <p>支持图层、蒙版、混合模式和防抖的压感墨水引擎。可直接在图片上描摹、上色或标注——还能导入你常用的 Photoshop 笔刷。</p>
+          <ul class="checks">
+            <li>图层、蒙版、混合模式、防抖</li>
+            <li>导入和导出 <code>.abr</code> 笔刷库</li>
+            <li>原生笔刷编辑器，支持每支笔刷的预设</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-media">
+          <picture><source srcset="/assets/pose.webp" type="image/webp"><img src="/assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="Posing a 3D mannequin and capturing renders to the reference board" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>3D 摆姿</h3>
+          <p>从内置双人偶开始，设置灯光和 HDR 环境，然后把需要的通道直接截取到画板上。</p>
+          <ul class="checks">
+            <li>内置双人偶，随时可摆姿</li>
+            <li>IK、操纵器、灯光和 HDR 环境</li>
+            <li>最高 8K 的 beauty、alpha、深度、法线和线框通道</li>
+            <li>自定义模型导入 <span class="soon">开发中</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-media">
+          <picture><source srcset="/assets/editor.webp" type="image/webp"><img src="/assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor with crop, resize and adjustment tools" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>就地调色与编辑</h3>
+          <p>选择任意数量的参考图一起调色——饱和度、亮度、对比度、色温、旋转、翻转和裁剪预设——并配有非破坏性 FX 堆栈和前后对比预览。</p>
+          <ul class="checks">
+            <li>对整个选区批量调色</li>
+            <li>带预设的非破坏性 FX 堆栈</li>
+            <li>无需离开应用即可裁剪、调整大小和导出</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="screens" class="section section-soft">
+    <div class="wrap">
+      <h2 class="section-title">一窥内部</h2>
+      <p class="section-sub">全部截取自应用，而非效果图。</p>
+      <div class="gallery">
+        <figure>
+          <a href="/assets/board.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/board.webp" type="image/webp"><img src="/assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images and palettes" decoding="async"></picture></a>
+          <figcaption>参考板</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/pose.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/pose.webp" type="image/webp"><img src="/assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="3D mannequin posed and captured to the board" decoding="async"></picture></a>
+          <figcaption>3D 摆姿与捕捉</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/draw.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/draw.webp" type="image/webp"><img src="/assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference with the FX stack open" decoding="async"></picture></a>
+          <figcaption>绘制与 FX 堆栈</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/editor.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/editor.webp" type="image/webp"><img src="/assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor" decoding="async"></picture></a>
+          <figcaption>图像编辑器</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/themes.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/themes.webp" type="image/webp"><img src="/assets/themes.jpg" width="1320" height="742" loading="lazy" alt="Interface themes" decoding="async"></picture></a>
+          <figcaption>主题与皮肤</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/export.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/export.webp" type="image/webp"><img src="/assets/export.jpg" width="1600" height="900" loading="lazy" alt="Export dialog" decoding="async"></picture></a>
+          <figcaption>导出</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section download">
+    <div class="wrap">
+      <h2 class="section-title">下载 TailRef</h2>
+      <p class="section-sub">版本 <strong data-version="">1.4.5</strong> · 免费，无需账号。 <span class="os-hint" data-os-hint="" hidden></span></p>
+
+      <div class="os-grid">
+        <article class="os-card" data-os="windows">
+          <header class="os-head">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.2L21 3v8.5h-9.4V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.6 0H21V21l-9.4-1.3v-7.2Z" /></svg>
+            </span>
+            <div>
+              <h3>Windows</h3>
+              <p class="os-sub">Windows 10 和 11 · 64 位</p>
+            </div>
+          </header>
+          <a class="btn btn-block" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Setup.exe" data-asset="Windows-TailRef-{v}-Setup.exe" data-track="download/windows-setup">安装程序 · 121 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Portable.exe" data-asset="Windows-TailRef-{v}-Portable.exe" data-track="download/windows-portable">便携版 · 109 MB</a>
+        </article>
+
+        <article class="os-card" data-os="macos">
+          <header class="os-head">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.3 1.2 0 1.6-.7 3.1-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.7ZM14.2 5.4c.6-.8 1.1-1.9.9-3-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.9 1 .1 2-.5 2.7-1.3Z" /></svg>
+            </span>
+            <div>
+              <h3>macOS</h3>
+              <p class="os-sub">macOS 12 或更高版本</p>
+            </div>
+          </header>
+          <a class="btn btn-block" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/macOS-TailRef-1.4.5-arm64.dmg" data-asset="macOS-TailRef-{v}-arm64.dmg" data-track="download/macos-arm64">Apple silicon · 122 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/macOS-TailRef-1.4.5-x64.dmg" data-asset="macOS-TailRef-{v}-x64.dmg" data-track="download/macos-x64">Intel · 128 MB</a>
+        </article>
+
+        <article class="os-card" data-os="linux">
+          <header class="os-head">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 9.5 2.5 2.5L7 14.5" /><path d="M12.5 15H17" /></svg>
+            </span>
+            <div>
+              <h3>Linux</h3>
+              <p class="os-sub">x86_64 · AppImage、deb、rpm</p>
+            </div>
+          </header>
+          <a class="btn btn-block" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-x86_64.AppImage" data-asset="Linux-TailRef-{v}-x86_64.AppImage" data-track="download/linux-appimage">AppImage · 126 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-amd64.deb" data-asset="Linux-TailRef-{v}-amd64.deb" data-track="download/linux-deb">Debian 包 · 102 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-x86_64.rpm" data-asset="Linux-TailRef-{v}-x86_64.rpm" data-track="download/linux-rpm">Fedora 包 · 90 MB</a>
+        </article>
+      </div>
+
+      <div class="dl-notes">
+        <div>
+          <h3>其他版本</h3>
+          <ul class="link-list">
+            <li><a href="https://github.com/Roxsmb/tailref/releases" rel="noopener" data-track="outbound/releases">所有版本与发行说明</a></li>
+            <li><a href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/SHA256SUMS.txt" data-asset="SHA256SUMS.txt" data-track="download/checksums">SHA-256 校验和</a></li>
+            <li><a href="https://roxsmb.itch.io/tailref" rel="noopener" data-track="demo/itch">在 itch.io 上试玩浏览器演示</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>系统要求</h3>
+          <ul class="link-list plain">
+            <li>64 位 Windows 10/11、macOS 12+ 或 Linux x86_64</li>
+            <li>4 GB 及以上内存</li>
+            <li>支持 WebGL 2 的 GPU（用于 3D 摆姿工具）</li>
+            <li>约 600 MB 磁盘空间</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="dl-warning"><strong>macOS：</strong>版本仅做 ad-hoc 签名，未经 Apple 公证。首次启动时，请右键点击应用并选择<em>打开</em>。</p>
+    </div>
+  </section>
+
+  <section id="foss" class="section section-soft foss">
+    <div class="wrap">
+      <h2 class="section-title">永久免费开源</h2>
+      <p class="section-sub">TailRef 以 GPL-3.0-or-later 授权并公开开发。你可以使用、学习、修改它，并发布用它完成的作品——包括商业用途。</p>
+      <div class="foss-grid">
+        <div><h3>无账号，无遥测</h3><p>下载即可开始工作。不会向外部发送任何数据。</p></div>
+        <div><h3>默认离线</h3><p>一切都在本地运行；只有可选的参考图面板会使用网络。</p></div>
+        <div><h3>文件始终属于你</h3><p>项目就是简单的 <code>.tail</code> 文件，支持备份与恢复。</p></div>
+        <div><h3>GitHub 上的源码</h3><p>Issue、发行版和完整历史全部公开。</p></div>
+      </div>
+      <p class="foss-cta"><a class="btn btn-ghost" href="https://github.com/Roxsmb/tailref" rel="noopener">查看源码</a> <a class="btn btn-ghost" href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">阅读许可证</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="section faq">
+    <div class="wrap">
+      <h2 class="section-title">常见问题</h2>
+      <details>
+        <summary>TailRef 真的免费吗？</summary>
+        <p>是的。TailRef 基于 GPL-3.0-or-later 免费开源。没有付费版、订阅或账号，捐赠完全自愿。</p>
+      </details>
+      <details>
+        <summary>可以离线使用吗？</summary>
+        <p>可以。一切都在你的电脑上运行，项目就是磁盘上的普通 <code>.tail</code> 文件。只有可选的 ArtStation/Pinterest 面板和更新检查会使用网络。</p>
+      </details>
+      <details>
+        <summary>可以导入和导出哪些格式？</summary>
+        <p>常见的网络和印刷图片格式，以及 Photoshop <code>.abr</code> 笔刷库。可导出为 PNG、JPEG、WebP、AVIF、BMP、ICO 或 PDF。</p>
+      </details>
+      <details>
+        <summary>可以使用自己的 3D 模型吗？</summary>
+        <p>目前还不能。内置双人偶已能满足大多数摆姿需求，加载自己的 FBX、GLTF/GLB 和 OBJ 文件正在开发中，将在后续更新中推出。请关注<a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">开发日志</a>了解上线时间。</p>
+      </details>
+      <details>
+        <summary>它能替代 Photoshop 或 Clip Studio 吗？</summary>
+        <p>不能。TailRef 专注参考与构图阶段：收集、标注、摆姿，然后把结果以图片或 PDF 带入你的绘画软件。</p>
+      </details>
+      <details>
+        <summary>它与 PureRef 有何不同？</summary>
+        <p>两者都会把图片放在同一个画布上并保持在绘画软件之上。TailRef 在同一项目中加入了参考图绘制、色板卡片和 3D 摆姿。如果你只需要一个轻量的单一功能图钉板，PureRef 更合适——详细对比请见<a href="/pureref-alternative.html">完整比较</a>。</p>
+      </details>
+      <details>
+        <summary>为什么 macOS 首次启动时会警告？</summary>
+        <p>版本仅做 ad-hoc 签名，未经 Apple 公证。右键点击应用并选择一次<em>打开</em>，之后即可正常启动。</p>
+      </details>
+      <details>
+        <summary>在哪里报告问题或提出功能建议？</summary>
+        <p>在 <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a> 上提交 issue。附上项目文件的小型复现是最快的修复途径。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/zh-cn/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>为以参考图创作的画师打造的自由开源工作区。</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="页脚">
+      <div>
+        <h3>软件</h3>
+        <a href="#download">下载</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">发行版</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">源代码</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issue</a>
+      </div>
+      <div>
+        <h3>社区</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io 页面</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">开发日志</a>
+        <a href="https://www.buymeacoffee.com/roxsmb" rel="noopener">支持项目</a>
+        <a href="https://roxsmb.github.io" rel="noopener">作品集</a>
+      </div>
+      <div>
+        <h3>项目</h3>
+        <a href="/news/">新闻</a>
+        <a href="#faq">常见问题</a>
+        <a href="/pureref-alternative.html">与 PureRef 比较</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">许可证</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">文档</a>
+      <a href="/stats/">统计</a><a href="/privacy.html">隐私</a></div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">2026</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef 与 Adobe、Autodesk 或 Pinterest 没有关联。</span>
+  </div>
+</footer>
+
+
+<script>window.TAILREF_I18N = {"downloadWindows":"下载 Windows 版","downloadMacos":"下载 macOS 版","downloadLinux":"下载 Linux 版","windows":"Windows","macos":"macOS","linux":"Linux","osHint":"你的系统：{os}"};</script><script src="/main.js" defer></script>
+<script src="/nav.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>
+

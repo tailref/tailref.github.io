@@ -1,0 +1,231 @@
+{
+  "generated": "2026-12-08T18:42:09.172Z",
+  "github": {
+    "repo": "Roxsmb/tailref",
+    "releases": [
+      {
+        "tag": "v1.4.5",
+        "name": "TailRef Studio v1.4.5",
+        "date": "2026-12-08",
+        "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.5",
+        "downloads": 19,
+        "assets": [
+          {
+            "name": "Linux-TailRef-1.4.5-amd64.deb",
+            "downloads": 3
+          },
+          {
+            "name": "Linux-TailRef-1.4.5-x86_64.AppImage",
+            "downloads": 3
+          },
+          {
+            "name": "Linux-TailRef-1.4.5-x86_64.rpm",
+            "downloads": 2
+          },
+          {
+            "name": "macOS-TailRef-1.4.5-arm64.dmg",
+            "downloads": 3
+          },
+          {
+            "name": "macOS-TailRef-1.4.5-x64.dmg",
+            "downloads": 4
+          },
+          {
+            "name": "Windows-TailRef-1.4.5-Portable.exe",
+            "downloads": 1
+          },
+          {
+            "name": "Windows-TailRef-1.4.5-Setup.exe",
+            "downloads": 3
+          }
+        ]
+      },
+      {
+        "tag": "v1.4.4",
+        "name": "TailRef Studio v1.4.4",
+        "date": "2026-11-24",
+        "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.4",
+        "downloads": 158,
+        "assets": [
+          {
+            "name": "Linux-TailRef-1.4.4-amd64.deb",
+            "downloads": 19
+          },
+          {
+            "name": "Linux-TailRef-1.4.4-x86_64.AppImage",
+            "downloads": 23
+          },
+          {
+            "name": "Linux-TailRef-1.4.4-x86_64.rpm",
+            "downloads": 19
+          },
+          {
+            "name": "macOS-TailRef-1.4.4-arm64.dmg",
+            "downloads": 22
+          },
+          {
+            "name": "macOS-TailRef-1.4.4-x64.dmg",
+            "downloads": 20
+          },
+          {
+            "name": "Windows-TailRef-1.4.4-Portable.exe",
+            "downloads": 19
+          },
+          {
+            "name": "Windows-TailRef-1.4.4-Setup.exe",
+            "downloads": 36
+          }
+        ]
+      },
+      {
+        "tag": "v1.4.3",
+        "name": "TailRef Studio v1.4.3",
+        "date": "2026-11-23",
+        "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.3",
+        "downloads": 20,
+        "assets": [
+          {
+            "name": "TailRef-1.4.3.AppImage",
+            "downloads": 4
+          },
+          {
+            "name": "tailref-1.4.3.x86_64.rpm",
+            "downloads": 1
+          },
+          {
+            "name": "tailref_1.4.3_amd64.deb",
+            "downloads": 1
+          },
+          {
+            "name": "TailRef_Studio.exe",
+            "downloads": 5
+          },
+          {
+            "name": "TailRef_Studio_Setup.exe",
+            "downloads": 9
+          }
+        ]
+      },
+      {
+        "tag": "v1.4.2",
+        "name": "TailRef Studio v1.4.2",
+        "date": "2026-11-21",
+        "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.2",
+        "downloads": 7,
+        "assets": [
+          {
+            "name": "TailRef_Studio.exe",
+            "downloads": 2
+          },
+          {
+            "name": "TailRef_Studio_Setup.exe",
+            "downloads": 5
+          }
+        ]
+      },
+      {
+        "tag": "v1.4.1",
+        "name": "TailRef Studio 1.4.1",
+        "date": "2026-11-20",
+        "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.1",
+        "downloads": 3,
+        "assets": [
+          {
+            "name": "TailRef_Studio.exe",
+            "downloads": 2
+          },
+          {
+            "name": "TailRef_Studio_Setup.exe",
+            "downloads": 1
+          }
+        ]
+      }
+    ],
+    "total": 207,
+    "allFiles": 299,
+    "byPlatform": {
+      "windows": 83,
+      "macos": 49,
+      "linux": 75,
+      "archive": 0,
+      "other": 0
+    },
+    "byAsset": {
+      "latest.yml": 67,
+      "Linux-TailRef-1.4.5-amd64.deb": 3,
+      "Linux-TailRef-1.4.5-x86_64.AppImage": 3,
+      "Linux-TailRef-1.4.5-x86_64.rpm": 2,
+      "macOS-TailRef-1.4.5-arm64.dmg": 3,
+      "macOS-TailRef-1.4.5-x64.dmg": 4,
+      "SHA256SUMS.txt": 18,
+      "Windows-TailRef-1.4.5-Portable.exe": 1,
+      "Windows-TailRef-1.4.5-Setup.exe": 3,
+      "Windows-TailRef-1.4.5-Setup.exe.blockmap": 0,
+      "Linux-TailRef-1.4.4-amd64.deb": 19,
+      "Linux-TailRef-1.4.4-x86_64.AppImage": 23,
+      "Linux-TailRef-1.4.4-x86_64.rpm": 19,
+      "macOS-TailRef-1.4.4-arm64.dmg": 22,
+      "macOS-TailRef-1.4.4-x64.dmg": 20,
+      "Windows-TailRef-1.4.4-Portable.exe": 19,
+      "Windows-TailRef-1.4.4-Setup.exe": 36,
+      "Windows-TailRef-1.4.4-Setup.exe.blockmap": 4,
+      "TailRef-1.4.3.AppImage": 4,
+      "tailref-1.4.3.x86_64.rpm": 1,
+      "tailref_1.4.3_amd64.deb": 1,
+      "TailRef_Studio.exe": 9,
+      "TailRef_Studio_Setup.exe": 15,
+      "TailRef_Studio_Setup.exe.blockmap": 3
+    },
+    "latest": "v1.4.5",
+    "generated": "2026-12-08T18:42:09.165Z"
+  },
+  "site": {
+    "days": 30,
+    "start": "2026-11-08",
+    "end": "2026-12-08",
+    "pageviews": 0,
+    "events": 0,
+    "downloads": {
+      "total": 0,
+      "byKey": {},
+      "byPlatform": {
+        "windows": 0,
+        "macos": 0,
+        "linux": 0,
+        "other": 0
+      }
+    },
+    "outbound": {
+      "total": 0,
+      "byKey": {}
+    },
+    "demo": {
+      "total": 0,
+      "byKey": {}
+    },
+    "daily": [],
+    "top": []
+  },
+  "itch": {
+    "updated": null,
+    "source": "developer",
+    "downloads": null,
+    "views": null,
+    "browserPlays": null,
+    "note": "itch.io does not expose download counts through a public API. Fill these in manually from the itch.io dashboard (Game page → Analytics) whenever you want them on the public stats page. Set a value to null to hide it."
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "github": 207,
+      "views": 0,
+      "clicks": 0
+    }
+  ],
+  "meta": {
+    "repo": "Roxsmb/tailref",
+    "site": "https://tailref.github.io",
+    "windowDays": 30,
+    "note": "GitHub numbers are file download events, not unique people. Site numbers are aggregate, cookieless visits and download-button clicks."
+  }
+}

@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesa de referência para artistas — TailRef Studio</title>
+<meta name="description" content="Mesa de referência e visualizador de imagens gratuitos e de código aberto. Cole imagens, desenhe por cima e posicione um manequim 3D. Windows, macOS e Linux.">
+<link rel="canonical" href="https://tailref.github.io/pt-br/"><link href="https://tailref.github.io/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/" hreflang="x-default" rel="alternate">
+
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#fcfbf8">
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://api.github.com" crossorigin="">
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio news" href="https://tailref.github.io/feed.xml">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="ru_RU" property="og:locale:alternate"><meta content="zh_CN" property="og:locale:alternate">
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="Mesa de referência e visualizador de imagens — TailRef Studio">
+<meta property="og:description" content="Reúna imagens, desenhe por cima com tinta sensível à pressão e posicione um manequim 3D. Gratuito e de código aberto.">
+<meta property="og:url" content="https://tailref.github.io/pt-br/">
+<meta property="og:image" content="https://tailref.github.io/assets/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Espaço de trabalho do TailRef Studio com mesa de referência, paletas e poses 3D">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mesa de referência e pose 3D — TailRef Studio">
+<meta name="twitter:description" content="Mesa de referência gratuita e de código aberto. Desenhe sobre as imagens e posicione um manequim 3D.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/og.png">
+<meta name="twitter:image:alt" content="Mesa de referência do TailRef Studio com paletas e uma pose 3D">
+
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/assets/hero.webp" type="image/webp" fetchpriority="high">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tailref.github.io/pt-br/#website",
+      "url": "https://tailref.github.io/pt-br/",
+      "name": "TailRef Studio",
+      "description": "Mesa de referência, espaço de tinta e ferramenta de pose 3D gratuitos e de código aberto para artistas.",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://tailref.github.io/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://tailref.github.io/#organization",
+      "name": "TailRef Studio",
+      "url": "https://tailref.github.io/",
+      "description": "Um estúdio independente que cria ferramentas gratuitas e de código aberto para artistas.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tailref.github.io/assets/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io"
+      },
+      "sameAs": [
+        "https://github.com/Roxsmb/tailref",
+        "https://github.com/tailref",
+        "https://roxsmb.itch.io/tailref",
+        "https://www.buymeacoffee.com/roxsmb",
+        "https://roxsmb.github.io"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tailref.github.io/pt-br/#app",
+      "name": "TailRef Studio",
+      "alternateName": "TailRef",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "mesa de referência, desenho e pose 3D para artistas",
+      "operatingSystem": "Windows 10, Windows 11, macOS 12 or newer, Linux x86_64",
+      "softwareVersion": "1.4.5",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "downloadUrl": "https://tailref.github.io/pt-br/#download",
+      "installUrl": "https://tailref.github.io/pt-br/#download",
+      "releaseNotes": "https://tailref.github.io/news/release.html",
+      "description": "O TailRef Studio reúne todo o ciclo de referência em um projeto: imagens em uma mesa infinita, tinta sensível à pressão por cima e um manequim 3D para definir a pose.",
+      "keywords": "mesa de referência, visualizador de imagens, organização de referências, referência para desenho, pose 3D, alternativa ao PureRef, mesa de luz para artistas",
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-11-25",
+      "inLanguage": "pt-BR",
+      "softwareRequirements": "Windows 10/11 x64, macOS 12 or newer, or Linux x86_64 with GTK 3 and OpenGL",
+      "memoryRequirements": "8 GB RAM recommended",
+      "featureList": [
+        "Mesa de referência infinita com grupos, notas e extração de paleta",
+        "Motor de tinta sensível à pressão com camadas, máscaras e modos de mesclagem",
+        "Importação e exportação de pincéis .abr do Photoshop",
+        "Pose 3D com manequim integrado de dois corpos, IK e iluminação",
+        "Passes beauty, alfa, profundidade, normal e wireframe em até 8K",
+        "Graduação de imagens em lote com pilha de FX não destrutiva",
+        "Funciona offline; os projetos são arquivos .tail simples"
+      ],
+      "screenshot": [
+        "https://tailref.github.io/assets/board.jpg",
+        "https://tailref.github.io/assets/draw.jpg",
+        "https://tailref.github.io/assets/pose.jpg",
+        "https://tailref.github.io/assets/editor.jpg"
+      ],
+      "author": {
+        "@id": "https://tailref.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/#organization"
+      },
+      "sameAs": [
+        "https://github.com/Roxsmb/tailref",
+        "https://roxsmb.itch.io/tailref"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/pt-br/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O TailRef é realmente gratuito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O TailRef é gratuito e de código aberto sob GPL-3.0-or-later. Não há plano pago, assinatura nem conta. Doações são opcionais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funciona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Tudo roda na sua máquina e os projetos são arquivos .tail no seu disco. Só os painéis opcionais do ArtStation/Pinterest e as verificações de atualização usam a internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais formatos posso importar e exportar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Imagens nos formatos comuns da web e de impressão, além de bibliotecas de pincéis .abr do Photoshop. Exporte como PNG, JPEG, WebP, AVIF, BMP, ICO ou PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso usar meus próprios modelos 3D?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ainda não. O manequim integrado de dois corpos cobre a maior parte do trabalho de pose hoje, e a importação de arquivos FBX, GLTF/GLB e OBJ está em desenvolvimento — chegará em uma atualização. Acompanhe o devlog para saber quando."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ele substitui o Photoshop ou o Clip Studio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O TailRef é feito para a etapa de referência e bloqueio: coletar, anotar, posar e levar o resultado para seu app de pintura como imagem ou PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a diferença em relação ao PureRef?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os dois mantêm suas imagens em uma tela e ficam sobre o app de pintura. O TailRef adiciona desenho sobre a referência, cartões de paleta e pose 3D no mesmo projeto. Se você quer um mural pequeno de função única, o PureRef é a escolha mais leve — há uma comparação completa se quiser os detalhes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que o macOS avisa na primeira execução?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os builds têm assinatura ad-hoc, mas não são notarizados pela Apple. Clique com o botão direito no app e escolha Abrir uma vez; depois disso ele inicia normalmente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde reporto um bug ou peço um recurso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abra uma issue no GitHub. Reproduções pequenas com o arquivo do projeto anexado são o caminho mais rápido para uma correção."
+          }
+        }
+      ],
+      "inLanguage": "pt-BR"
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/pt-br/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+          <button class="nav-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="#features">Recursos</a>
+      <a href="#screens">Capturas de tela</a>
+      <a href="#news">Notícias</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="head-actions">
+      <!-- lang-switch:start -->
+      <details class="lang-switch">
+        <summary aria-label="Idioma: Português (Brasil)"><span class="lang-code" aria-hidden="true">PT</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/">한국어</a><a aria-current="true" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/">Português (Brasil)</a><a data-lang="ru" lang="ru" hreflang="ru" href="/ru/">Русский</a><a data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/">简体中文</a></div>
+      </details>
+      <!-- lang-switch:end -->
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="Código-fonte no GitHub">
+        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-text" href="https://roxsmb.itch.io/tailref" rel="noopener" data-track="outbound/itch">itch.io</a>
+            <a class="head-link head-link-support" href="https://www.buymeacoffee.com/roxsmb" rel="noopener" data-track="outbound/support" aria-label="Apoie o TailRef — Buy Me a Coffee">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">Apoiar</span>
+      </a>
+      <a class="btn btn-sm" href="#download" data-primary-download="">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Gratuito e de código aberto · Windows, macOS, Linux</p>
+      <h1>Colete. Desenhe. Posicione.<span>Em uma única mesa de referência.</span></h1>
+      <p class="lede">Um espaço de trabalho gratuito e de código aberto para artistas: mantenha todas as referências em uma mesa infinita, desenhe por cima com tinta sensível à pressão e defina a pose com um manequim 3D — tudo na sua própria máquina.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-lg" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Setup.exe" data-primary-download="" data-os-label="" data-track="download/hero">Baixar para Windows</a>
+        <a class="btn btn-lg btn-ghost" href="#download">Todos os downloads</a>
+      </div>
+
+      <p class="hero-meta">Versão <strong data-version="">1.4.5</strong> <span class="dot" aria-hidden="true"></span> <span data-os-size="">121 MB</span> <span class="dot" aria-hidden="true"></span> GPL-3.0 <span class="dot" aria-hidden="true"></span> Sem necessidade de conta</p>
+    </div>
+
+    <figure class="hero-shot">
+      <div class="wrap">
+        <picture><source srcset="/assets/hero.webp" type="image/webp"><img src="/assets/hero.png" width="1600" height="878" alt="The TailRef Studio workspace: a reference board with palettes, 3D poses, a selection panel and a pomodoro timer" fetchpriority="high" decoding="async"></picture>
+      </div>
+    </figure>
+  </section>
+
+  <section class="pillars" aria-label="O que o TailRef faz">
+    <div class="wrap pillars-grid">
+      <div class="pillar">
+        <h2>Coletar</h2>
+        <p>Solte imagens em uma mesa infinita, agrupe-as, extraia paletas e mantenha anotações ao lado da referência a que pertencem.</p>
+      </div>
+      <div class="pillar">
+        <h2>Desenhar</h2>
+        <p>Um motor de tinta sensível à pressão com camadas, máscaras, modos de mesclagem e suporte a pincéis <code>.abr</code> do Photoshop — trace diretamente sobre a imagem.</p>
+      </div>
+      <div class="pillar">
+        <h2>Posicionar</h2>
+        <p>Defina uma pose com o manequim integrado, ajuste a luz e leve o render de volta para a mesa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-is" class="section intro">
+    <div class="wrap intro-grid">
+      <div class="intro-copy">
+        <p class="eyebrow">O que é o TailRef Studio?</p>
+        <h2 class="section-title">Uma mesa de referência, um app de desenho e uma ferramenta de pose 3D — em uma só janela</h2>
+        <p>O TailRef Studio é um app de desktop gratuito e de código aberto para artistas que trabalham com referências. Em vez de alternar entre uma pasta de imagens, um site de moodboard, um app de pintura e uma ferramenta de pose separada, você mantém tudo em um único projeto <code>.tail</code> na sua máquina.</p>
+        <p>Colete imagens em uma mesa de referência infinita, trace ou anote diretamente sobre elas com pincéis sensíveis à pressão e defina uma pose com o manequim 3D integrado. Quando a referência estiver pronta, exporte para seu app de pintura como imagem ou PDF — ou continue desenhando no TailRef.</p>
+        <p>Roda em Windows, macOS e Linux, não exige conta e não envia telemetria. O código completo está no <a href="https://github.com/Roxsmb/tailref" rel="noopener">GitHub</a> sob GPL-3.0-or-later.</p>
+      </div>
+      <aside class="intro-side">
+        <h3>Feito para</h3>
+        <ul class="intro-list">
+          <li><strong>Ilustradores</strong> que reúnem referências antes de pintar</li>
+          <li><strong>Artistas conceituais</strong> que definem poses e iluminação rápido</li>
+          <li><strong>Quadrinistas e mangakás</strong> que mantêm os painéis consistentes</li>
+          <li><strong>Estudantes</strong> que estudam anatomia com referências fotográficas</li>
+          <li><strong>Hobbistas</strong> que querem um app gratuito em vez de cinco</li>
+        </ul>
+        <a class="link-arrow" href="#download">Baixar o TailRef <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </section>
+
+  <section id="news" class="section news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Notícias</h2>
+        <a class="btn btn-outline" href="/news/">Ver todas as atualizações</a>
+      </div>
+
+      <div class="news-grid" data-news-list="" data-news-base="/news/" data-news-limit="4" data-news-feed="/news.json">
+        <article class="news-card" data-date="2026-11-24">
+          <h3><a href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">TailRef agora roda no navegador</a></h3>
+          <p class="news-date">24 de novembro de 2026</p>
+          <p class="news-excerpt">Experimente o TailRef sem instalar nada. Clique em <em>Run tool</em> na página do itch.io e o espaço de trabalho abre no navegador: solte referências, organize a mesa, desenhe.</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">Ler mais<span class="sr-only">: TailRef agora roda no navegador</span></a>
+        </article>
+
+        <article class="news-card" data-release="1.4.4" data-date="2026-11-24">
+          <h3><a href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">TailRef Studio 1.4.4 chegou — agora no macOS</a></h3>
+          <p class="news-date">24 de novembro de 2026</p>
+          <p class="news-excerpt">O mesmo espaço de trabalho do Windows e do Linux, agora com builds para Apple silicon e Intel — reúna referências, desenhe por cima e posicione modelos 3D em uma só janela.</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">Ler mais<span class="sr-only">: TailRef Studio 1.4.4 chegou — agora no macOS</span></a>
+        </article>
+
+        <article class="news-card" data-release="1.4.3" data-date="2026-11-23">
+          <h3><a href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">TailRef Studio 1.4.3 chegou — agora no Linux</a></h3>
+          <p class="news-date">23 de novembro de 2026</p>
+          <p class="news-excerpt">Chegam os builds AppImage, deb e rpm. A mesa de referência, o motor de tinta e a ferramenta de pose 3D rodam no Linux exatamente como no Windows.</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">Ler mais<span class="sr-only">: TailRef Studio 1.4.3 chegou — agora no Linux</span></a>
+        </article>
+
+        <article class="news-card" data-release="1.4.2" data-date="2026-11-21">
+          <h3><a href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">TailRef Studio 1.4.2 chegou — e agora se atualiza sozinho</a></h3>
+          <p class="news-date">21 de novembro de 2026</p>
+          <p class="news-excerpt">O TailRef chega ao itch.io, com um atualizador no app para que novas versões cheguem sem procurar instaladores. Gratuito, de código aberto, sem conta.</p>
+          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">Ler mais<span class="sr-only">: TailRef Studio 1.4.2 chegou — e agora se atualiza sozinho</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="wrap">
+      <h2 class="section-title">Tudo em um único projeto</h2>
+      <p class="section-sub">Chega de alternar entre um visualizador de imagens, um moodboard, um app de desenho e uma ferramenta de pose.</p>
+
+      <article class="feature">
+        <div class="feature-media">
+          <picture><source srcset="/assets/board.webp" type="image/webp"><img src="/assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images, colour palettes and selected images" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>A mesa de referência</h3>
+          <p>Uma tela infinita feita para colecionar. Arraste arquivos, organize e agrupe, bloqueie o que não deve se mover e leia a paleta direto da imagem.</p>
+          <ul class="checks">
+            <li>Mesa infinita com grupos, notas e texto</li>
+            <li>Extração de paleta de qualquer imagem</li>
+            <li>Painéis do ArtStation e Pinterest em sandbox</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-media">
+          <picture><source srcset="/assets/draw.webp" type="image/webp"><img src="/assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference image with the brush engine and the FX stack" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>Desenhe sobre a referência</h3>
+          <p>Um motor de tinta sensível à pressão com camadas, máscaras, modos de mesclagem e estabilizadores. Trace, pinte ou anote na própria imagem — e traga os pincéis do Photoshop que você já usa.</p>
+          <ul class="checks">
+            <li>Camadas, máscaras, modos de mesclagem, estabilizadores</li>
+            <li>Importa e exporta bibliotecas de pincéis <code>.abr</code></li>
+            <li>Editor de pincéis nativo com presets por pincel</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-media">
+          <picture><source srcset="/assets/pose.webp" type="image/webp"><img src="/assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="Posing a 3D mannequin and capturing renders to the reference board" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>Posicione em 3D</h3>
+          <p>Comece com o manequim integrado de dois corpos, ajuste a iluminação e um ambiente HDR e leve o passe de que precisa direto para a mesa.</p>
+          <ul class="checks">
+            <li>Manequim integrado de dois corpos, pronto para posar</li>
+            <li>IK, gizmos, iluminação e ambientes HDR</li>
+            <li>Passes beauty, alfa, profundidade, normal e wireframe em até 8K</li>
+            <li>Importação de modelo personalizado <span class="soon">em desenvolvimento</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-media">
+          <picture><source srcset="/assets/editor.webp" type="image/webp"><img src="/assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor with crop, resize and adjustment tools" decoding="async"></picture>
+        </div>
+        <div class="feature-copy">
+          <h3>Faça graduação e edite no lugar</h3>
+          <p>Selecione qualquer quantidade de referências e faça a graduação em conjunto — presets de saturação, brilho, contraste, temperatura, rotação, espelhamento e corte — com uma pilha de FX não destrutiva e prévia antes/depois.</p>
+          <ul class="checks">
+            <li>Graduação em lote para toda a seleção</li>
+            <li>Pilha de FX não destrutiva com presets</li>
+            <li>Corte, redimensione e exporte sem sair do app</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="screens" class="section section-soft">
+    <div class="wrap">
+      <h2 class="section-title">Uma olhada por dentro</h2>
+      <p class="section-sub">Capturado do app, não são mockups.</p>
+      <div class="gallery">
+        <figure>
+          <a href="/assets/board.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/board.webp" type="image/webp"><img src="/assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images and palettes" decoding="async"></picture></a>
+          <figcaption>Mesa de referência</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/pose.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/pose.webp" type="image/webp"><img src="/assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="3D mannequin posed and captured to the board" decoding="async"></picture></a>
+          <figcaption>Pose e captura 3D</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/draw.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/draw.webp" type="image/webp"><img src="/assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference with the FX stack open" decoding="async"></picture></a>
+          <figcaption>Desenho e pilha de FX</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/editor.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/editor.webp" type="image/webp"><img src="/assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor" decoding="async"></picture></a>
+          <figcaption>Editor de imagens</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/themes.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/themes.webp" type="image/webp"><img src="/assets/themes.jpg" width="1320" height="742" loading="lazy" alt="Interface themes" decoding="async"></picture></a>
+          <figcaption>Temas e skins</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/export.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/export.webp" type="image/webp"><img src="/assets/export.jpg" width="1600" height="900" loading="lazy" alt="Export dialog" decoding="async"></picture></a>
+          <figcaption>Exportação</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section download">
+    <div class="wrap">
+      <h2 class="section-title">Baixar o TailRef</h2>
+      <p class="section-sub">Versão <strong data-version="">1.4.5</strong> · gratuito, sem conta. <span class="os-hint" data-os-hint="" hidden></span></p>
+
+      <div class="os-grid">
+        <article class="os-card" data-os="windows">
+          <header class="os-head">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.2L21 3v8.5h-9.4V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.6 0H21V21l-9.4-1.3v-7.2Z" /></svg>
+            </span>
+            <div>
+              <h3>Windows</h3>
+              <p class="os-sub">Windows 10 e 11 · 64 bits</p>
+            </div>
+          </header>
+          <a class="btn btn-block" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Setup.exe" data-asset="Windows-TailRef-{v}-Setup.exe" data-track="download/windows-setup">Instalador · 121 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Portable.exe" data-asset="Windows-TailRef-{v}-Portable.exe" data-track="download/windows-portable">Versão portátil · 109 MB</a>
+        </article>
+
+        <article class="os-card" data-os="macos">
+          <header class="os-head">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.3 1.2 0 1.6-.7 3.1-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.7ZM14.2 5.4c.6-.8 1.1-1.9.9-3-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.9 1 .1 2-.5 2.7-1.3Z" /></svg>
+            </span>
+            <div>
+              <h3>macOS</h3>
+              <p class="os-sub">macOS 12 ou mais recente</p>
+            </div>
+          </header>
+          <a class="btn btn-block" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/macOS-TailRef-1.4.5-arm64.dmg" data-asset="macOS-TailRef-{v}-arm64.dmg" data-track="download/macos-arm64">Apple silicon · 122 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/macOS-TailRef-1.4.5-x64.dmg" data-asset="macOS-TailRef-{v}-x64.dmg" data-track="download/macos-x64">Intel · 128 MB</a>
+        </article>
+
+        <article class="os-card" data-os="linux">
+          <header class="os-head">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 9.5 2.5 2.5L7 14.5" /><path d="M12.5 15H17" /></svg>
+            </span>
+            <div>
+              <h3>Linux</h3>
+              <p class="os-sub">x86_64 · AppImage, deb, rpm</p>
+            </div>
+          </header>
+          <a class="btn btn-block" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-x86_64.AppImage" data-asset="Linux-TailRef-{v}-x86_64.AppImage" data-track="download/linux-appimage">AppImage · 126 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-amd64.deb" data-asset="Linux-TailRef-{v}-amd64.deb" data-track="download/linux-deb">Pacote Debian · 102 MB</a>
+          <a class="link-quiet" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-x86_64.rpm" data-asset="Linux-TailRef-{v}-x86_64.rpm" data-track="download/linux-rpm">Pacote Fedora · 90 MB</a>
+        </article>
+      </div>
+
+      <div class="dl-notes">
+        <div>
+          <h3>Também disponível</h3>
+          <ul class="link-list">
+            <li><a href="https://github.com/Roxsmb/tailref/releases" rel="noopener" data-track="outbound/releases">Todas as versões e notas de lançamento</a></li>
+            <li><a href="https://github.com/Roxsmb/tailref/releases/download/v1.4.5/SHA256SUMS.txt" data-asset="SHA256SUMS.txt" data-track="download/checksums">Checksums SHA-256</a></li>
+            <li><a href="https://roxsmb.itch.io/tailref" rel="noopener" data-track="demo/itch">Jogar a demo no navegador no itch.io</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Requisitos</h3>
+          <ul class="link-list plain">
+            <li>Windows 10/11 de 64 bits, macOS 12+ ou Linux x86_64</li>
+            <li>4 GB de RAM ou mais</li>
+            <li>Uma GPU com WebGL 2 para a ferramenta de pose 3D</li>
+            <li>Cerca de 600 MB de espaço em disco</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="dl-warning"><strong>macOS:</strong> os builds têm assinatura ad-hoc, mas não são notarizados pela Apple. Na primeira execução, clique com o botão direito no app e escolha <em>Abrir</em>.</p>
+    </div>
+  </section>
+
+  <section id="foss" class="section section-soft foss">
+    <div class="wrap">
+      <h2 class="section-title">Gratuito e de código aberto, para sempre</h2>
+      <p class="section-sub">O TailRef é licenciado sob GPL-3.0-or-later e desenvolvido abertamente. Use, estude, altere e distribua trabalhos feitos com ele — inclusive comercialmente.</p>
+      <div class="foss-grid">
+        <div><h3>Sem conta, sem telemetria</h3><p>Baixe e comece a trabalhar. Nada envia dados para fora.</p></div>
+        <div><h3>Offline por padrão</h3><p>Tudo roda localmente; apenas os painéis de referência opcionais usam a rede.</p></div>
+        <div><h3>Seus arquivos continuam seus</h3><p>Os projetos são arquivos <code>.tail</code> simples, com backup e recuperação.</p></div>
+        <div><h3>Código no GitHub</h3><p>Issues, lançamentos e todo o histórico são públicos.</p></div>
+      </div>
+      <p class="foss-cta"><a class="btn btn-ghost" href="https://github.com/Roxsmb/tailref" rel="noopener">Ver o código</a> <a class="btn btn-ghost" href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Ler a licença</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="section faq">
+    <div class="wrap">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <details>
+        <summary>O TailRef é realmente gratuito?</summary>
+        <p>Sim. O TailRef é gratuito e de código aberto sob GPL-3.0-or-later. Não há plano pago, assinatura nem conta. Doações são opcionais.</p>
+      </details>
+      <details>
+        <summary>Funciona offline?</summary>
+        <p>Sim. Tudo roda na sua máquina e os projetos são arquivos <code>.tail</code> no seu disco. Só os painéis opcionais do ArtStation/Pinterest e as verificações de atualização usam a internet.</p>
+      </details>
+      <details>
+        <summary>Quais formatos posso importar e exportar?</summary>
+        <p>Imagens nos formatos comuns da web e de impressão, além de bibliotecas de pincéis <code>.abr</code> do Photoshop. Exporte como PNG, JPEG, WebP, AVIF, BMP, ICO ou PDF.</p>
+      </details>
+      <details>
+        <summary>Posso usar meus próprios modelos 3D?</summary>
+        <p>Ainda não. O manequim integrado de dois corpos cobre a maior parte do trabalho de pose hoje, e a importação de arquivos FBX, GLTF/GLB e OBJ está em desenvolvimento — chegará em uma atualização. Acompanhe o <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">devlog</a> para saber quando.</p>
+      </details>
+      <details>
+        <summary>Ele substitui o Photoshop ou o Clip Studio?</summary>
+        <p>Não. O TailRef é feito para a etapa de referência e bloqueio: coletar, anotar, posar e levar o resultado para seu app de pintura como imagem ou PDF.</p>
+      </details>
+      <details>
+        <summary>Qual é a diferença em relação ao PureRef?</summary>
+        <p>Os dois mantêm suas imagens em uma tela e ficam sobre o app de pintura. O TailRef adiciona desenho sobre a referência, cartões de paleta e pose 3D no mesmo projeto. Se você quer um mural pequeno de função única, o PureRef é a escolha mais leve — há uma <a href="/pureref-alternative.html">comparação completa</a> se quiser os detalhes.</p>
+      </details>
+      <details>
+        <summary>Por que o macOS avisa na primeira execução?</summary>
+        <p>Os builds têm assinatura ad-hoc, mas não são notarizados pela Apple. Clique com o botão direito no app e escolha <em>Abrir</em> uma vez; depois disso ele inicia normalmente.</p>
+      </details>
+      <details>
+        <summary>Onde reporto um bug ou peço um recurso?</summary>
+        <p>Abra uma issue no <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a>. Reproduções pequenas com o arquivo do projeto anexado são o caminho mais rápido para uma correção.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/pt-br/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>Um espaço de trabalho gratuito e de código aberto para artistas que trabalham com referências.</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Rodapé">
+      <div>
+        <h3>Software</h3>
+        <a href="#download">Download</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Lançamentos</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Código-fonte</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issues</a>
+      </div>
+      <div>
+        <h3>Comunidade</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">Página no itch.io</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Devlog</a>
+        <a href="https://www.buymeacoffee.com/roxsmb" rel="noopener">Apoie o projeto</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Portfólio</a>
+      </div>
+      <div>
+        <h3>Projeto</h3>
+        <a href="/news/">Notícias</a>
+        <a href="#faq">FAQ</a>
+        <a href="/pureref-alternative.html">Comparar com o PureRef</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Licença</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Documentação</a>
+      <a href="/stats/">Estatísticas</a><a href="/privacy.html">Privacidade</a></div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">2026</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>O TailRef não é afiliado à Adobe, Autodesk ou Pinterest.</span>
+  </div>
+</footer>
+
+
+<script>window.TAILREF_I18N = {"downloadWindows":"Baixar para Windows","downloadMacos":"Baixar para macOS","downloadLinux":"Baixar para Linux","windows":"Windows","macos":"macOS","linux":"Linux","osHint":"Seu sistema: {os}"};</script><script src="/main.js" defer></script>
+<script src="/nav.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>
+

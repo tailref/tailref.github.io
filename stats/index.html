@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public statistics — TailRef Studio</title>
+<meta name="description" content="Aggregate TailRef Studio numbers: GitHub release downloads, site visits and download clicks. Updated daily. No cookies, no personal data.">
+<link rel="canonical" href="https://tailref.github.io/stats/">
+<link rel="alternate" hreflang="en" href="https://tailref.github.io/stats/">
+<link rel="alternate" hreflang="x-default" href="https://tailref.github.io/stats/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#fcfbf8">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="TailRef Studio — public statistics">
+<meta property="og:description" content="Downloads, site visits and download clicks, in aggregate. Updated once a day.">
+<meta property="og:url" content="https://tailref.github.io/stats/">
+<meta property="og:image" content="https://tailref.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/stats/stats.css">
+</head>
+<body class="stats-page">
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/#download">Download</a>
+      <a href="/pureref-alternative.html">Compare</a>
+      <a href="/stats/" aria-current="page">Stats</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-sm" href="/#download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap stats-main">
+  <p class="eyebrow">Public statistics</p>
+  <h1>TailRef in numbers</h1>
+  <p class="stats-lede">
+    Downloads, site visits and download-button clicks — always in aggregate.
+    No cookies, no profiles, no personal data. Updated once a day.
+  </p>
+
+  <p class="stats-stamp" id="stamp" aria-live="polite">Loading the latest snapshot…</p>
+
+  <section class="stat-grid" aria-label="Totals">
+    <article class="stat-card">
+      <p class="stat-label">GitHub downloads</p>
+      <p class="stat-value" id="github-total">—</p>
+      <p class="stat-note">App file download events, all versions</p>
+    </article>
+    <article class="stat-card">
+      <p class="stat-label">Site visits</p>
+      <p class="stat-value" id="site-views">—</p>
+      <p class="stat-note" id="site-views-note">Last 30 days</p>
+    </article>
+    <article class="stat-card">
+      <p class="stat-label">Download clicks</p>
+      <p class="stat-value" id="site-clicks">—</p>
+      <p class="stat-note" id="site-clicks-note">Tracked on the site, last 30 days</p>
+    </article>
+    <article class="stat-card" id="itch-card">
+      <p class="stat-label">itch.io downloads</p>
+      <p class="stat-value" id="itch-total">—</p>
+      <p class="stat-note" id="itch-note">Reported manually by the developer</p>
+    </article>
+  </section>
+
+  <section class="stats-panel" aria-labelledby="chart-title">
+    <div class="panel-head">
+      <h2 id="chart-title">Last 30 days</h2>
+      <div class="legend">
+        <span><i class="dot views"></i>Visits</span>
+        <span><i class="dot clicks"></i>Download clicks</span>
+      </div>
+    </div>
+    <div class="chart-wrap" id="chart" role="img" aria-label="Daily site visits and download clicks for the last 30 days">
+      <p class="chart-empty">Waiting for the first daily snapshot.</p>
+    </div>
+  </section>
+
+  <section class="stats-panel" aria-labelledby="platform-title">
+    <div class="panel-head">
+      <h2 id="platform-title">Downloads by platform</h2>
+      <p class="panel-sub">GitHub release files, all versions</p>
+    </div>
+    <div class="platform-list" id="platforms">
+      <p class="chart-empty">Loading…</p>
+    </div>
+  </section>
+
+  <section class="stats-panel" aria-labelledby="releases-title">
+    <div class="panel-head">
+      <h2 id="releases-title">Recent releases</h2>
+      <p class="panel-sub">Binary files only; checksums and updater metadata excluded</p>
+    </div>
+    <div class="table-wrap">
+      <table class="stats-table">
+        <thead>
+          <tr><th scope="col">Version</th><th scope="col">Published</th><th scope="col" class="num">Downloads</th><th scope="col"><span class="sr-only">Release page</span></th></tr>
+        </thead>
+        <tbody id="releases">
+          <tr><td colspan="4" class="chart-empty">Loading…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="stats-panel stats-method" aria-labelledby="method-title">
+    <h2 id="method-title">How these numbers work</h2>
+    <ul>
+      <li><strong>GitHub downloads</strong> are file download events reported by the GitHub API. One person can download the same file more than once, so this is not a count of people.</li>
+      <li><strong>Site visits</strong> come from GoatCounter, a cookieless, privacy-friendly analytics service. GoatCounter counts visits rather than raw pageviews, and stores no IP address, user agent or cross-site identifier.</li>
+      <li><strong>Download clicks</strong> are buttons pressed on this site. They count intent, not completed downloads.</li>
+      <li><strong>itch.io</strong> does not provide a public API for download counts, so those figures are entered by hand when available.</li>
+      <li>No individual visitor, country, referrer, browser or session is shown here. Those details stay in the private dashboard.</li>
+    </ul>
+    <p><a href="/privacy.html">Privacy and analytics</a> · <a href="/">Back to TailRef Studio</a></p>
+  </section>
+</main>
+
+<footer class="site-foot stats-foot">
+  <div class="wrap foot-legal">
+    <span>© <span id="year">2026</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>Statistics are aggregate and updated daily.</span>
+  </div>
+</footer>
+
+<script src="/stats/stats.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

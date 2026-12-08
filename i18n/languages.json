@@ -1,0 +1,12 @@
+[
+  { "code": "en", "hreflang": "en", "path": "/", "name": "English", "short": "EN", "ogLocale": "en_US", "statsLabel": "Stats", "privacyLabel": "Privacy" },
+  { "code": "tr", "hreflang": "tr", "path": "/tr/", "name": "Türkçe", "short": "TR", "ogLocale": "tr_TR", "statsLabel": "İstatistikler", "privacyLabel": "Gizlilik" },
+  { "code": "de", "hreflang": "de", "path": "/de/", "name": "Deutsch", "short": "DE", "ogLocale": "de_DE", "statsLabel": "Statistiken", "privacyLabel": "Datenschutz" },
+  { "code": "es", "hreflang": "es", "path": "/es/", "name": "Español", "short": "ES", "ogLocale": "es_ES", "statsLabel": "Estadísticas", "privacyLabel": "Privacidad" },
+  { "code": "fr", "hreflang": "fr", "path": "/fr/", "name": "Français", "short": "FR", "ogLocale": "fr_FR", "statsLabel": "Statistiques", "privacyLabel": "Confidentialité" },
+  { "code": "ja", "hreflang": "ja", "path": "/ja/", "name": "日本語", "short": "JA", "ogLocale": "ja_JP", "statsLabel": "統計", "privacyLabel": "プライバシー" },
+  { "code": "ko", "hreflang": "ko", "path": "/ko/", "name": "한국어", "short": "KO", "ogLocale": "ko_KR", "statsLabel": "통계", "privacyLabel": "개인정보" },
+  { "code": "pt-BR", "hreflang": "pt-BR", "path": "/pt-br/", "name": "Português (Brasil)", "short": "PT", "ogLocale": "pt_BR", "statsLabel": "Estatísticas", "privacyLabel": "Privacidade" },
+  { "code": "ru", "hreflang": "ru", "path": "/ru/", "name": "Русский", "short": "RU", "ogLocale": "ru_RU", "statsLabel": "Статистика", "privacyLabel": "Конфиденциальность" },
+  { "code": "zh-CN", "hreflang": "zh-CN", "path": "/zh-cn/", "name": "简体中文", "short": "ZH", "ogLocale": "zh_CN", "statsLabel": "统计", "privacyLabel": "隐私" }
+]
