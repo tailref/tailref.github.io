@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:58:52.291Z",
+  "generated": "2026-12-08T19:14:46.946Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -142,7 +142,7 @@
       }
     ],
     "total": 207,
-    "allFiles": 299,
+    "allFiles": 300,
     "byPlatform": {
       "windows": 83,
       "macos": 49,
@@ -151,7 +151,7 @@
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 67,
+      "latest.yml": 68,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 3,
       "Linux-TailRef-1.4.5-x86_64.rpm": 2,
@@ -177,7 +177,7 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-08T18:58:52.186Z"
+    "generated": "2026-12-08T19:14:46.937Z"
   },
   "site": {
     "days": 30,
