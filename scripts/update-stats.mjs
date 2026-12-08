@@ -51,7 +51,15 @@ async function fetchJson(url, headers = {}) {
   const response = await fetch(url, {
     headers: { Accept: "application/json", "User-Agent": UA, ...headers },
   });
-  if (!response.ok) throw new Error(`${url} -> ${response.status}`);
+  if (!response.ok) {
+    let detail = "";
+    try {
+      detail = (await response.text()).replace(/\s+/g, " ").slice(0, 300);
+    } catch (_) {
+      /* response body is optional */
+    }
+    throw new Error(`${url} -> ${response.status}${detail ? `: ${detail}` : ""}`);
+  }
   return response.json();
 }
 
