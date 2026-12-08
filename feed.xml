@@ -5,13 +5,20 @@
     <link>https://tailref.github.io/news/</link>
     <description>Release notes and development updates for TailRef Studio, a free and open-source reference board, drawing workspace and 3D pose tool for artists.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tailref.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://tailref.github.io/assets/logo.png</url>
       <title>TailRef Studio</title>
       <link>https://tailref.github.io/</link>
     </image>
+    <item>
+      <title>TailRef Studio 1.4.5 is out</title>
+      <link>https://tailref.github.io/news/release.html?tag=v1.4.5</link>
+      <guid isPermaLink="true">https://tailref.github.io/news/release.html?tag=v1.4.5</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3D posing, drawing, file drops and the Windows launch: the first drag works, the TailRef icon is back and the packaged app starts without flags.</description>
+    </item>
     <item>
       <title>TailRef is now playable in your browser</title>
       <link>https://tailref.github.io/news/tailref-is-now-playable-in-your-browser.html</link>

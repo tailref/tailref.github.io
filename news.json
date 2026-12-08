@@ -1,6 +1,67 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "items": [
+    {
+      "source": "release",
+      "tag": "v1.4.5",
+      "title": "TailRef Studio v1.4.5",
+      "date": "2026-12-08",
+      "excerpt": "# TailRef Studio 1.4.5 A free, open-source workspace for artists who work from references: collect references, draw over them and pose 3D models in one window. Every build below…",
+      "url": "https://tailref.github.io/news/release.html?tag=v1.4.5",
+      "body": "# TailRef Studio 1.4.5\n\nA free, open-source workspace for artists who work from references:\ncollect references, draw over them and pose 3D models in one window.\n\nEvery build below is version **1.4.5** and comes from the same source tree.\n\nThe download list is grouped by platform: asset names start with **Windows-**, **Linux-** or **macOS-**.\n\n## Windows\n\n| File | What it is |\n|---|---|\n| `Windows-TailRef-1.4.5-Setup.exe` | Installer. Recommended: it updates itself from GitHub Releases. |\n| `Windows-TailRef-1.4.5-Portable.exe` | Portable. No installation; run it from any folder. |\n\nWindows 10 or 11, 64-bit.\n\n## Linux\n\n| File | Best for |\n|---|---|\n| `Linux-TailRef-1.4.5-x86_64.AppImage` | Most distributions. One file, no installation. |\n| `Linux-TailRef-1.4.5-amd64.deb` | Ubuntu, Debian, Linux Mint and derivatives. |\n| `Linux-TailRef-1.4.5-x86_64.rpm` | Fedora, openSUSE and derivatives. |\n\nx86_64 (amd64). The deb and rpm packages add the menu entry, the icon\nand the `.tail` file association. AppImage users can integrate it with\nAppImageLauncher or follow `docs/LINUX_INSTALLATION.md`.\n\nFlatpak: the manifest is in `flatpak/` for Flathub submission. TailRef is\n**not** published on Flathub yet; no Flatpak bundle is attached here.\n\n## macOS\n\n| File | Best for |\n|---|---|\n| `macOS-TailRef-1.4.5-arm64.dmg` | Apple silicon (M1 and later). |\n| `macOS-TailRef-1.4.5-x64.dmg` | Intel Macs. |\n\nOpen the disk image, drag **TailRef Studio** into `Applications`, then launch\nit from there.\n\nThe macOS builds are ad-hoc signed but **not notarized** (the project has no\nApple Developer ID). Gatekeeper therefore blocks the first launch:\nright-click the app, choose **Open**, and confirm. If macOS still refuses,\nclear the quarantine flag once:\n\n```bash\nxattr -dr com.apple.quarantine \"/Applications/TailRef Studio.app\"\n```\n\nmacOS builds do not update themselves; download the new disk image.\n\n## Installation\n\n**Windows** — run the installer, or the portable `.exe`. Uninstalling does\nnot delete your projects.\n\n**Linux (AppImage)**\n\n```bash\nchmod +x Linux-TailRef-1.4.5-x86_64.AppImage\n./Linux-TailRef-1.4.5-x86_64.AppImage\n```\n\nIf FUSE is unavailable: `./Linux-TailRef-1.4.5-x86_64.AppImage --appimage-extract-and-run`.\n\n**Linux (deb)**\n\n```bash\nsudo apt install ./Linux-TailRef-1.4.5-amd64.deb\n```\n\n**Linux (rpm)**\n\n```bash\nsudo dnf install ./Linux-TailRef-1.4.5-x86_64.rpm      # Fedora\nsudo zypper install ./Linux-TailRef-1.4.5-x86_64.rpm   # openSUSE\n```\n\nFull instructions: `docs/LINUX_INSTALLATION.md` and `docs/INSTALLATION.md`.\n\n**macOS** — open the `.dmg` for your architecture, drag the app into\n`Applications` and launch it. The first launch needs right-click → **Open**\n(see the macOS section above); full instructions: `docs/MACOS.md`.\n\n## Requirements\n\n- **Windows:** Windows 10 or 11, 64-bit.\n- **macOS:** macOS 12 (Monterey) or newer, Apple silicon or Intel.\n- **Linux:** x86_64, glibc 2.25 or newer (Ubuntu 20.04+, Debian 11+,\n  Fedora 32+; Ubuntu 22.04 and 24.04 tested), GTK 3 and a working\n  OpenGL driver. The optional native ink module needs glibc 2.35 and\n  is skipped on older systems; drawing then uses the JavaScript path.\n- No internet connection is required. The Pinterest, ArtStation and\n  YouTube Music panels need internet only while you use them.\n\n## Checksums\n\n`SHA256SUMS.txt` is attached to this release and covers every binary asset.\n\n```bash\nsha256sum -c SHA256SUMS.txt --ignore-missing   # Linux, files you downloaded\nshasum -a 256 macOS-TailRef-1.4.5-arm64.dmg    # macOS, Apple silicon\nGet-FileHash .\\Windows-TailRef-1.4.5-Portable.exe -Algorithm SHA256   # Windows PowerShell\n```\n\nBuilds are **not code-signed**. Windows SmartScreen and some Linux package\nmanagers may warn about an unknown publisher. Verify the checksum first.\n\n## Known limitations\n\n- Automatic in-app updates are Windows-only (NSIS build). Linux builds\n  update through the package manager, AppImageLauncher or a fresh download;\n  macOS builds update by downloading the new disk image. The updater is\n  disabled off Windows instead of installing a Windows package.\n- Only x86_64/amd64 is built for Windows and Linux. macOS is built for\n  Apple silicon and Intel; other architectures are not published.\n- The macOS builds are ad-hoc signed and not notarized, so Gatekeeper\n  asks for a right-click → Open on first launch.\n- The deb and rpm packages are not signed with a distribution repository key.\n- Flatpak is prepared for Flathub but not yet submitted or accepted.\n\n## Upgrading\n\n- **Windows installer:** in-app update, or install the new release over the old one.\n- **Windows portable:** replace the `.exe`; projects and settings stay in `%APPDATA%\\TailRef`.\n- **Linux deb/rpm:** install the new package; settings stay in `~/.config/TailRef`.\n- **Linux AppImage:** replace the file. Projects and `.tail` files are unchanged.\n- **macOS:** open the new disk image and replace the app in `Applications`.\n  Projects and `.tail` files are unchanged.\n\nThe `.tail` project format is unchanged across platforms and versions.\n\n## Troubleshooting\n\n- **Blank canvas or GPU crash on Linux:** try `LIBGL_ALWAYS_SOFTWARE=1` or\n  launch with `--disable-gpu`. Update Mesa/NVIDIA drivers first.\n- **Wayland window or input problems:** launch with `--ozone-platform=x11`.\n- **\"Port 5178 is already in use\":** close the other TailRef instance.\n- **AppImage will not start:** install `libfuse2`, or use\n  `--appimage-extract-and-run`.\n- **macOS: \"TailRef Studio is damaged\" or \"unidentified developer\":** the\n  build is not notarized. Right-click → **Open**, or clear the quarantine\n  flag with `xattr -dr com.apple.quarantine \"/Applications/TailRef Studio.app\"`.\n\n## Changelog\n\n### Fixed — 3D posing: first drag, rig integrity and bone binding\n\n- **First drag no longer disappears:** the first click on a ring did not\n  start a drag, so nothing happened until a second click. The\n  `TransformControls` listener ran before the ring was attached; the same\n  pointer event is now forwarded after binding, and move/end events are\n  forwarded for the whole drag. Clicking the center now assigns the default\n  axis instead of failing to choose one.\n- **The \"El R\" controller was bound to the left ring finger:** the `findBone`\n  substring match mapped the `hand.R` key to `LeftHandRing1`, so dragging\n  the right hand bent a left finger. Finger bones are no longer preferred in\n  limb matching.\n- **Elbow direction was uncontrolled:** with Mixamo names the pole bone\n  (`LeftForeArm`) did not match, so the elbow could bend backwards freely.\n  `poleKeys` is fixed (legs worked, arms did not).\n- **Elbow/knee ring collapsed the limb on the first drag:** before a live IK\n  target (hand/foot position) existed, the chain solved to the elbow's own\n  position. It now rotates the limb toward the drag direction.\n- **Chainless bone translation is bounded:** translating finger/head bones\n  could deform the skeleton permanently and drive bones into the body; the\n  base position is kept within a reasonable radius.\n- **Pole 180° flip guard:** when an elbow/knee target crossed to the opposite\n  side, the limb flipped instantly; the angle is now limited.\n- **NaN guard when loading poses:** quaternions are checked for\n  NaN/Infinity and unit length; a corrupt record could previously blow up\n  every joint and throw the character off screen.\n- **Pose library (IndexedDB) resilience:** when the same database was\n  upgraded elsewhere, the connection closed and every later save/read failed\n  with \"database connection is closing\". `versionchange`/`onclose` are\n  caught and the operation is retried once with a fresh connection.\n\n### Fixed — 3D view: transparent background\n\n- **Ground shadow and grid were drawn in transparent mode:** corner pixels\n  lost alpha (shadow `ShadowMaterial` plus grid opacity). Both are hidden in\n  transparent mode and restored to the user's last visibility in other\n  modes.\n- **Ground stain in transparent PNG capture:** the ground shadow carried\n  alpha into the transparent beauty frame; it is now hidden during capture.\n\n### Fixed — Drawing and persistence\n\n- **Drawing tolerance:** the paint-bucket Tolerance control is connected to the\n  stroke and renderer; existing persisted data and the default `24` remain\n  compatible.\n- **Board transforms:** point pressure, speed, tilt, break, taper and metadata\n  are preserved when transforming strokes.\n- **Drawing persistence:** `sym` and `snapFree` survive normalization, `.tail`\n  restore, undo/redo, rebuild and restore-diff; stroke hashing includes both.\n- **Symmetric drawing with workers:** symmetric strokes use canonical\n  synchronous rendering instead of a worker path without symmetry support.\n- **GPU preview:** WebGL2 context restoration rebuilds shader, buffer and\n  texture state and invalidates preview; CPU fallback remains available.\n\n### Fixed — Windows packaged launch (B9)\n\n- **The renderer process died at startup in the packaged executable:** the\n  1.4.4 executable produced by electron-builder failed with\n  `render-process-gone` / `STATUS_BREAKPOINT` (0x80000003), while the same\n  `app.asar` launched correctly with a raw Electron binary; `--no-sandbox`\n  was only a workaround. The cause was the post-packaging rcedit/fuse step\n  on the executable.\n- **Fix:** Windows builds no longer rewrite the executable\n  (`win.signAndEditExecutable: false`) and disable the two fuses documented\n  in B9 (`enableCookieEncryption: false`, `onlyLoadAppFromAsar: false`).\n  `runAsNode`, `enableNodeOptionsEnvironmentVariable` and\n  `enableNodeCliInspectArguments` stay disabled. This is a documented\n  Windows packaging exception, not a security hardening;\n  `security-static-test` accepts only this exact combination.\n- **Verification:** the packaged executable starts without flags and with the\n  sandbox enabled, spawns a `--type=renderer` process, passes the B9 probe\n  5/5 and `launch-smoke` 6/6. No user data, cookie or `.tail` migration is\n  performed.\n\n### Fixed — File drops\n\n- **Images with an empty MIME type were silently dropped:** on Windows, files\n  such as HEIC report an empty `File.type`, so they never reached\n  `decodeImage`. Files with an empty MIME type are now decoded as well; when\n  none can be added, the user sees \"These files could not be added...\"\n  The message is translated into 9 languages. (B12)\n\n### Added\n\n- **Single icon system (Lucide 1.88):** a local 291-symbol sprite\n  (`vendor/lucide/tailref-sprite.svg`), `design-system.css` and\n  `15a-ui-icons.js`; 107 icons in `index.html` now come from one source, and\n  the legacy inline sprite is removed. See `docs/ICON_SYSTEM.md`.\n- **3D posing tools:** numeric X/Y/Z rotation and position fields for the\n  selected joint, single-joint reset, left/right mirror and side swap,\n  visible Undo/Redo buttons, Fine/Free sensitivity, handle detail,\n  angle/grid snap and pose search.\n- **3D scene:** selected-joint readout, automatic side-by-side placement of\n  Girl and Boy on first open, and InstancedMesh bone handles with fewer draw\n  calls.\n- **Panel windows:** detached panels restore their scroll position more\n  reliably, scroll events during the hide animation are preserved, and a\n  reusable `TailRefPanel` component is available.\n- **Localization:** about 20 new keys across 9 languages (Interfaces, Themes,\n  Search pose, Selected joint, Fine, Angle snap, All bones, support link, and\n  more).\n- **Test infrastructure:** the Electron path is portable across Windows and\n  Linux (`TAILREF_ELECTRON`); `pose3d-matrix`, `pose3d-torture` and five ink\n  regression tests were added.\n- **Docs:** `docs/ICON_SYSTEM.md`, `docs/3D-PERFORMANCE-PROFILE.md`,\n  `docs/3D-REMAINING-WORK.md`,\n  `docs/DRAWING_PROFESSIONAL_GAP_ANALYSIS.md` and the audit reports.\n\n### Tests\n\n- `pose3d-torture` (real pointer events, 17/17), `pose3d-matrix` (58/58),\n  five ink regression tests, `gates:pure` 31/31 and `gates:full` 86/86.\n- Windows packaged launch: B9 probe 5/5 and `launch-smoke` 6/6.\n- Transparent-background failure messages now include layer-visibility\n  diagnostics.\n\n### Known limitations\n\n- Custom character import (FBX/GLTF/OBJ) is not part of 1.4.5; only the\n  bundled models are available.\n- Video files are not supported on the board yet.\n- Windows builds disable three Electron fuses as the documented B9\n  packaging exception. This is not a security hardening and should be\n  revisited when upstream packaging no longer crashes the renderer.\n- `npm test` and `node scripts/build-app.js --check` do not imply full release\n  readiness. `npm run test:ink` has a known PNG global-ink-export case;\n  `PNG_CALL` diagnostics did not reproduce it in a minimal\n  fresh-instance check. `npm run gates`, `npm run gates:full`, packaged\n  Windows/macOS smoke, visual pixel, real GPU restoration and user-data checks\n  remain separate verification.\n- No other production security flip is included; P1-R1/P1-R7 remain\n  separate release concerns.\n\n### Fixed - Windows shortcut icon\n\n- **Shortcuts showed the stock Electron icon:** because the packaged\n  executable is no longer rewritten (B9), Windows used Electron's icon for\n  the installed app. The installer now points the Start menu and desktop\n  shortcuts at `resources/icon.ico` and sets the matching AppUserModelID\n  (`com.tailref.studio`); the app uses the same ID. Shortcuts and the\n  taskbar now show the TailRef icon. The raw `.exe` file icon remains\n  Electron as a documented B9 trade-off.\n---\n\nTailRef is free software under **GPL-3.0-or-later**. Source, issues and\ndocumentation: <https://github.com/Roxsmb/tailref>.\n",
+      "assets": [
+        {
+          "name": "latest.yml",
+          "size": 359,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/latest.yml"
+        },
+        {
+          "name": "Linux-TailRef-1.4.5-amd64.deb",
+          "size": 106568888,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-amd64.deb"
+        },
+        {
+          "name": "Linux-TailRef-1.4.5-x86_64.AppImage",
+          "size": 131928078,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-x86_64.AppImage"
+        },
+        {
+          "name": "Linux-TailRef-1.4.5-x86_64.rpm",
+          "size": 94807269,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Linux-TailRef-1.4.5-x86_64.rpm"
+        },
+        {
+          "name": "macOS-TailRef-1.4.5-arm64.dmg",
+          "size": 127974432,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/macOS-TailRef-1.4.5-arm64.dmg"
+        },
+        {
+          "name": "macOS-TailRef-1.4.5-x64.dmg",
+          "size": 133814614,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/macOS-TailRef-1.4.5-x64.dmg"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 868,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/SHA256SUMS.txt"
+        },
+        {
+          "name": "Windows-TailRef-1.4.5-Portable.exe",
+          "size": 114677699,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Portable.exe"
+        },
+        {
+          "name": "Windows-TailRef-1.4.5-Setup.exe",
+          "size": 126629867,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Setup.exe"
+        },
+        {
+          "name": "Windows-TailRef-1.4.5-Setup.exe.blockmap",
+          "size": 133646,
+          "url": "https://github.com/Roxsmb/tailref/releases/download/v1.4.5/Windows-TailRef-1.4.5-Setup.exe.blockmap"
+        }
+      ]
+    },
     {
       "source": "release",
       "tag": "v1.4.4",
@@ -66,14 +127,14 @@
       "source": "itch",
       "title": "TailRef is now playable in your browser",
       "date": "2026-11-24",
-      "excerpt": "Try TailRef without installing anything The TailRef Studio page now has a playable demo. Press Run tool at the top of the page and the workspace opens right in your browser: drop…",
+      "excerpt": "Press Run tool on the itch.io page and the workspace opens in your browser: drop in references, arrange the board, draw, pose. Here is what the demo can and cannot do.",
       "url": "https://roxsmb.itch.io/tailref/devlog/1804342/tailref-is-now-playable-in-your-browser"
     },
     {
       "source": "itch",
-      "title": "TailRef Studio 1.4.4 is out — now on macOS",
+      "title": "TailRef Studio 1.4.4 is out - now on macOS",
       "date": "2026-11-24",
-      "excerpt": "TailRef Studio now runs on macOS. It is the same workspace as on Windows and Linux — collect references, draw over them and pose 3D models in one window — and 1.4.4 is the first…",
+      "excerpt": "Native builds for Apple silicon and Intel, .tail boards that open from Finder, a release check that starts the packaged app before shipping, and a long pass over the settings panel.",
       "url": "https://roxsmb.itch.io/tailref/devlog/1804278/tailref-studio-144-is-out-now-on-macos"
     },
     {
@@ -129,9 +190,9 @@
     },
     {
       "source": "itch",
-      "title": "TailRef Studio 1.4.3 is out — now on Linux",
+      "title": "TailRef Studio 1.4.3 is out - now on Linux",
       "date": "2026-11-23",
-      "excerpt": "TailRef Studio now runs on Linux. It is the same workspace as on Windows — collect references, draw over them and pose 3D models in one window — and 1.4.3 is the first release…",
+      "excerpt": "AppImage, deb and rpm builds with desktop integration and file associations. The native inkcore module is now compiled per platform instead of shipping a Windows binary.",
       "url": "https://roxsmb.itch.io/tailref/devlog/1800768/tailref-studio-143-is-out-now-on-linux"
     },
     {
@@ -172,9 +233,9 @@
     },
     {
       "source": "itch",
-      "title": "TailRef Studio 1.4.2 is out — and it updates itself now",
+      "title": "TailRef Studio 1.4.2 is out - and it updates itself now",
       "date": "2026-11-21",
-      "excerpt": "TailRef Studio is now on itch.io. TailRef is a free, open-source Windows workspace for artists who work from references: collect references, draw over them and pose 3D models in…",
+      "excerpt": "The first build on itch.io: automatic updates from GitHub Releases, GPL-3.0-or-later licensing and a full security audit pass.",
       "url": "https://roxsmb.itch.io/tailref/devlog/1796860/tailref-studio-142-is-out-and-it-updates-itself-now"
     },
     {
