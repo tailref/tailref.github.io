@@ -11,6 +11,7 @@
 // Nothing here identifies a visitor: no IPs, no user agents, no session ids.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { setTimeout as sleep } from "node:timers/promises";
 import { existsSync } from "node:fs";
 
 const REPO = "Roxsmb/tailref";
@@ -125,10 +126,21 @@ async function gcGet(path, params = {}) {
   for (const [key, value] of Object.entries(params)) {
     if (value !== undefined && value !== null) url.searchParams.set(key, value);
   }
-  return fetchJson(url.toString(), {
-    Authorization: `Bearer ${GC_TOKEN}`,
-    "User-Agent": UA,
-  });
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      return await fetchJson(url.toString(), {
+        Authorization: `Bearer ${GC_TOKEN}`,
+        "User-Agent": UA,
+      });
+    } catch (error) {
+      const status = Number(/-> (\d{3})/.exec(error.message)?.[1]);
+      const retryable = [404, 429, 500, 502, 503, 504].includes(status);
+      if (attempt === 3 || !retryable) throw error;
+      console.warn(`GoatCounter ${path} returned ${status}; retrying (${attempt}/3)`);
+      await sleep(1500 * attempt);
+    }
+  }
+  throw new Error(`GoatCounter ${path} failed`);
 }
 
 const isDownloadEvent = (path) => /^\/?download\//.test(path);
@@ -266,7 +278,14 @@ function mergeHistory(history, snapshot) {
 
 /* ------------------------------------------------------------------- main */
 
-const [github, site, itch] = await Promise.all([collectGitHub(), collectGoatCounter(), collectItch()]);
+const [github, site, itch] = await Promise.all([
+  collectGitHub(),
+  collectGoatCounter().catch((error) => {
+    console.warn(`GoatCounter failed; keeping the previous site block: ${error.message}`);
+    return null;
+  }),
+  collectItch(),
+]);
 
 let previousSite = null;
 let history = [];
