@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T19:18:30.590Z",
+  "generated": "2026-12-08T19:20:34.048Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -177,13 +177,13 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-08T19:18:30.580Z"
+    "generated": "2026-12-08T19:20:34.047Z"
   },
   "site": {
     "days": 30,
     "start": "2026-11-08",
     "end": "2026-12-08",
-    "pageviews": 0,
+    "pageviews": 6,
     "events": 0,
     "downloads": {
       "total": 0,
@@ -203,8 +203,190 @@
       "total": 0,
       "byKey": {}
     },
-    "daily": [],
-    "top": []
+    "daily": [
+      {
+        "date": "2026-11-08",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-09",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-10",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-11",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-12",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-13",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-14",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-15",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-16",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-17",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-18",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-19",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-20",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-21",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-22",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-23",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-24",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-25",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-26",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-27",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-28",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-29",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-02",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-03",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-04",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-05",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-06",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-07",
+        "views": 0,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-08",
+        "views": 6,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-09",
+        "views": 0,
+        "clicks": 0
+      }
+    ],
+    "top": [
+      {
+        "path": "/ja",
+        "count": 3,
+        "event": false
+      },
+      {
+        "path": "/pureref-alternative.html",
+        "count": 1,
+        "event": false
+      },
+      {
+        "path": "/tr",
+        "count": 1,
+        "event": false
+      },
+      {
+        "path": "/de",
+        "count": 1,
+        "event": false
+      }
+    ]
   },
   "itch": {
     "updated": null,
@@ -218,7 +400,7 @@
     {
       "date": "2026-12-08",
       "github": 207,
-      "views": 0,
+      "views": 6,
       "clicks": 0
     }
   ],
