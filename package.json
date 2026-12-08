@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node scripts/build-i18n.mjs && node scripts/build-pureref.mjs",
     "build:i18n": "node scripts/build-i18n.mjs",
+    "build:pureref": "node scripts/build-pureref.mjs",
     "stats": "node scripts/update-stats.mjs"
   },
   "devDependencies": {

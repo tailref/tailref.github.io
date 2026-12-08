@@ -103,7 +103,7 @@ function localizeUrls(document, lang) {
     if (value === "./") return lang.path;
     if (value === "news/") return "/news/";
     if (value.startsWith("assets/") || value.startsWith("news/")) return `/${value}`;
-    if (value === "pureref-alternative.html") return "/pureref-alternative.html";
+    if (value === "pureref-alternative.html") return `${lang.path}pureref-alternative.html`;
     if (/^(?:styles|main|nav|releases|analytics)\.(?:css|js)$/.test(value)) return `/${value}`;
     if (value === "feed.xml") return "/feed.xml";
     if (value === "news.json") return "/news.json";
@@ -371,7 +371,7 @@ for (const lang of LANGS) {
 
 /* ------------------------------------------------------------------ sitemap */
 
-function sitemapEntry({ loc, lastmod, changefreq, priority, alternates }) {
+function sitemapEntry({ loc, lastmod, changefreq, priority, alternates, xDefault = `${SITE}/` }) {
   const lines = [
     "  <url>",
     `    <loc>${loc}</loc>`,
@@ -383,7 +383,7 @@ function sitemapEntry({ loc, lastmod, changefreq, priority, alternates }) {
     for (const alt of alternates) {
       lines.push(`    <xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${alt.href}"/>`);
     }
-    lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>`);
+    lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${xDefault}"/>`);
   }
   lines.push("  </url>");
   return lines.join("\n");
@@ -391,6 +391,10 @@ function sitemapEntry({ loc, lastmod, changefreq, priority, alternates }) {
 
 const today = new Date().toISOString().slice(0, 10);
 const alternates = LANGS.map((lang) => ({ hreflang: lang.hreflang, href: `${SITE}${lang.path}` }));
+const comparisonAlternates = LANGS.map((lang) => ({
+  hreflang: lang.hreflang,
+  href: `${SITE}${lang.path}pureref-alternative.html`,
+}));
 const newsPages = [
   ["news/tailref-is-now-playable-in-your-browser.html", "2026-11-24", "0.7"],
   ["news/tailref-studio-144-is-out-now-on-macos.html", "2026-11-24", "0.7"],
@@ -409,12 +413,16 @@ const entries = [
       alternates,
     })
   ),
-  sitemapEntry({
-    loc: `${SITE}/pureref-alternative.html`,
-    lastmod: "2026-11-25",
-    changefreq: "monthly",
-    priority: "0.9",
-  }),
+  ...LANGS.map((lang) =>
+    sitemapEntry({
+      loc: `${SITE}${lang.path}pureref-alternative.html`,
+      lastmod: "2026-12-08",
+      changefreq: "monthly",
+      priority: lang.code === "en" ? "0.9" : "0.8",
+      alternates: comparisonAlternates,
+      xDefault: `${SITE}/pureref-alternative.html`,
+    })
+  ),
   sitemapEntry({
     loc: `${SITE}/stats/`,
     lastmod: today,
