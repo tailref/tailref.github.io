@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T19:39:53.865Z",
+  "generated": "2026-12-09T18:24:57.540Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -142,7 +142,7 @@
       }
     ],
     "total": 207,
-    "allFiles": 300,
+    "allFiles": 304,
     "byPlatform": {
       "windows": 83,
       "macos": 49,
@@ -151,13 +151,13 @@
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 68,
+      "latest.yml": 71,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 3,
       "Linux-TailRef-1.4.5-x86_64.rpm": 2,
       "macOS-TailRef-1.4.5-arm64.dmg": 3,
       "macOS-TailRef-1.4.5-x64.dmg": 4,
-      "SHA256SUMS.txt": 18,
+      "SHA256SUMS.txt": 19,
       "Windows-TailRef-1.4.5-Portable.exe": 1,
       "Windows-TailRef-1.4.5-Setup.exe": 3,
       "Windows-TailRef-1.4.5-Setup.exe.blockmap": 0,
@@ -177,22 +177,24 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-08T19:39:53.630Z"
+    "generated": "2026-12-09T18:24:57.538Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-08",
-    "end": "2026-12-08",
-    "pageviews": 6,
-    "events": 0,
+    "start": "2026-11-09",
+    "end": "2026-12-09",
+    "pageviews": 16,
+    "events": 1,
     "downloads": {
-      "total": 0,
-      "byKey": {},
+      "total": 1,
+      "byKey": {
+        "checksums": 1
+      },
       "byPlatform": {
         "windows": 0,
         "macos": 0,
         "linux": 0,
-        "other": 0
+        "other": 1
       }
     },
     "outbound": {
@@ -204,11 +206,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-08",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-09",
         "views": 0,
@@ -356,19 +353,54 @@
       },
       {
         "date": "2026-12-08",
-        "views": 6,
+        "views": 7,
         "clicks": 0
       },
       {
         "date": "2026-12-09",
+        "views": 9,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-10",
         "views": 0,
         "clicks": 0
       }
     ],
     "top": [
       {
+        "path": "/stats",
+        "count": 4,
+        "event": false
+      },
+      {
+        "path": "/",
+        "count": 3,
+        "event": false
+      },
+      {
         "path": "/ja",
         "count": 3,
+        "event": false
+      },
+      {
+        "path": "/de",
+        "count": 2,
+        "event": false
+      },
+      {
+        "path": "download/checksums",
+        "count": 1,
+        "event": true
+      },
+      {
+        "path": "/zh-cn",
+        "count": 1,
+        "event": false
+      },
+      {
+        "path": "/tr/pureref-alternative.html",
+        "count": 1,
         "event": false
       },
       {
@@ -378,11 +410,6 @@
       },
       {
         "path": "/tr",
-        "count": 1,
-        "event": false
-      },
-      {
-        "path": "/de",
         "count": 1,
         "event": false
       }
@@ -402,6 +429,12 @@
       "github": 207,
       "views": 6,
       "clicks": 0
+    },
+    {
+      "date": "2026-12-09",
+      "github": 207,
+      "views": 16,
+      "clicks": 1
     }
   ],
   "meta": {
