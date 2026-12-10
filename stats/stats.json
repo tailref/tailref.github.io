@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:24:57.540Z",
+  "generated": "2026-12-10T20:11:38.809Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.5",
         "date": "2026-12-08",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.5",
-        "downloads": 19,
+        "downloads": 28,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.5-amd64.deb",
@@ -16,7 +16,7 @@
           },
           {
             "name": "Linux-TailRef-1.4.5-x86_64.AppImage",
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "Linux-TailRef-1.4.5-x86_64.rpm",
@@ -24,7 +24,7 @@
           },
           {
             "name": "macOS-TailRef-1.4.5-arm64.dmg",
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "macOS-TailRef-1.4.5-x64.dmg",
@@ -32,11 +32,11 @@
           },
           {
             "name": "Windows-TailRef-1.4.5-Portable.exe",
-            "downloads": 1
+            "downloads": 3
           },
           {
             "name": "Windows-TailRef-1.4.5-Setup.exe",
-            "downloads": 3
+            "downloads": 8
           }
         ]
       },
@@ -141,25 +141,25 @@
         ]
       }
     ],
-    "total": 207,
-    "allFiles": 304,
+    "total": 216,
+    "allFiles": 319,
     "byPlatform": {
-      "windows": 83,
-      "macos": 49,
-      "linux": 75,
+      "windows": 90,
+      "macos": 50,
+      "linux": 76,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 71,
+      "latest.yml": 77,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
-      "Linux-TailRef-1.4.5-x86_64.AppImage": 3,
+      "Linux-TailRef-1.4.5-x86_64.AppImage": 4,
       "Linux-TailRef-1.4.5-x86_64.rpm": 2,
-      "macOS-TailRef-1.4.5-arm64.dmg": 3,
+      "macOS-TailRef-1.4.5-arm64.dmg": 4,
       "macOS-TailRef-1.4.5-x64.dmg": 4,
       "SHA256SUMS.txt": 19,
-      "Windows-TailRef-1.4.5-Portable.exe": 1,
-      "Windows-TailRef-1.4.5-Setup.exe": 3,
+      "Windows-TailRef-1.4.5-Portable.exe": 3,
+      "Windows-TailRef-1.4.5-Setup.exe": 8,
       "Windows-TailRef-1.4.5-Setup.exe.blockmap": 0,
       "Linux-TailRef-1.4.4-amd64.deb": 19,
       "Linux-TailRef-1.4.4-x86_64.AppImage": 23,
@@ -177,24 +177,27 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-09T18:24:57.538Z"
+    "generated": "2026-12-10T20:11:37.016Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-09",
-    "end": "2026-12-09",
-    "pageviews": 16,
-    "events": 1,
+    "start": "2026-11-10",
+    "end": "2026-12-10",
+    "pageviews": 26,
+    "events": 4,
     "downloads": {
-      "total": 1,
+      "total": 4,
       "byKey": {
+        "windows-portable": 1,
+        "windows-setup": 1,
+        "comparison-header": 1,
         "checksums": 1
       },
       "byPlatform": {
-        "windows": 0,
+        "windows": 2,
         "macos": 0,
         "linux": 0,
-        "other": 1
+        "other": 2
       }
     },
     "outbound": {
@@ -206,11 +209,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-09",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-10",
         "views": 0,
@@ -363,19 +361,24 @@
       },
       {
         "date": "2026-12-10",
+        "views": 10,
+        "clicks": 3
+      },
+      {
+        "date": "2026-12-11",
         "views": 0,
         "clicks": 0
       }
     ],
     "top": [
       {
-        "path": "/stats",
-        "count": 4,
+        "path": "/",
+        "count": 8,
         "event": false
       },
       {
-        "path": "/",
-        "count": 3,
+        "path": "/stats",
+        "count": 6,
         "event": false
       },
       {
@@ -384,8 +387,38 @@
         "event": false
       },
       {
+        "path": "/pureref-alternative.html",
+        "count": 2,
+        "event": false
+      },
+      {
+        "path": "/tr",
+        "count": 2,
+        "event": false
+      },
+      {
         "path": "/de",
         "count": 2,
+        "event": false
+      },
+      {
+        "path": "download/windows-portable",
+        "count": 1,
+        "event": true
+      },
+      {
+        "path": "download/windows-setup",
+        "count": 1,
+        "event": true
+      },
+      {
+        "path": "download/comparison-header",
+        "count": 1,
+        "event": true
+      },
+      {
+        "path": "/es",
+        "count": 1,
         "event": false
       },
       {
@@ -400,16 +433,6 @@
       },
       {
         "path": "/tr/pureref-alternative.html",
-        "count": 1,
-        "event": false
-      },
-      {
-        "path": "/pureref-alternative.html",
-        "count": 1,
-        "event": false
-      },
-      {
-        "path": "/tr",
         "count": 1,
         "event": false
       }
@@ -435,6 +458,12 @@
       "github": 207,
       "views": 16,
       "clicks": 1
+    },
+    {
+      "date": "2026-12-10",
+      "github": 216,
+      "views": 26,
+      "clicks": 4
     }
   ],
   "meta": {
