@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:11:38.809Z",
+  "generated": "2026-12-11T21:24:24.105Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.5",
         "date": "2026-12-08",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.5",
-        "downloads": 28,
+        "downloads": 31,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.5-amd64.deb",
@@ -16,7 +16,7 @@
           },
           {
             "name": "Linux-TailRef-1.4.5-x86_64.AppImage",
-            "downloads": 4
+            "downloads": 5
           },
           {
             "name": "Linux-TailRef-1.4.5-x86_64.rpm",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.5-Setup.exe",
-            "downloads": 8
+            "downloads": 10
           }
         ]
       },
@@ -141,26 +141,26 @@
         ]
       }
     ],
-    "total": 216,
-    "allFiles": 319,
+    "total": 219,
+    "allFiles": 328,
     "byPlatform": {
-      "windows": 90,
+      "windows": 92,
       "macos": 50,
-      "linux": 76,
+      "linux": 77,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 77,
+      "latest.yml": 82,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
-      "Linux-TailRef-1.4.5-x86_64.AppImage": 4,
+      "Linux-TailRef-1.4.5-x86_64.AppImage": 5,
       "Linux-TailRef-1.4.5-x86_64.rpm": 2,
       "macOS-TailRef-1.4.5-arm64.dmg": 4,
       "macOS-TailRef-1.4.5-x64.dmg": 4,
       "SHA256SUMS.txt": 19,
       "Windows-TailRef-1.4.5-Portable.exe": 3,
-      "Windows-TailRef-1.4.5-Setup.exe": 8,
-      "Windows-TailRef-1.4.5-Setup.exe.blockmap": 0,
+      "Windows-TailRef-1.4.5-Setup.exe": 10,
+      "Windows-TailRef-1.4.5-Setup.exe.blockmap": 1,
       "Linux-TailRef-1.4.4-amd64.deb": 19,
       "Linux-TailRef-1.4.4-x86_64.AppImage": 23,
       "Linux-TailRef-1.4.4-x86_64.rpm": 19,
@@ -177,13 +177,13 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-10T20:11:37.016Z"
+    "generated": "2026-12-11T21:24:22.467Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-10",
-    "end": "2026-12-10",
-    "pageviews": 26,
+    "start": "2026-11-11",
+    "end": "2026-12-11",
+    "pageviews": 32,
     "events": 4,
     "downloads": {
       "total": 4,
@@ -209,11 +209,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-10",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-11",
         "views": 0,
@@ -366,6 +361,11 @@
       },
       {
         "date": "2026-12-11",
+        "views": 6,
+        "clicks": 0
+      },
+      {
+        "date": "2026-12-12",
         "views": 0,
         "clicks": 0
       }
@@ -373,12 +373,12 @@
     "top": [
       {
         "path": "/",
-        "count": 8,
+        "count": 11,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 6,
+        "count": 9,
         "event": false
       },
       {
@@ -463,6 +463,12 @@
       "date": "2026-12-10",
       "github": 216,
       "views": 26,
+      "clicks": 4
+    },
+    {
+      "date": "2026-12-11",
+      "github": 219,
+      "views": 32,
       "clicks": 4
     }
   ],
