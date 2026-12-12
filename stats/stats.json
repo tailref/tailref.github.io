@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:24:24.105Z",
+  "generated": "2026-12-12T20:04:57.498Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.5",
         "date": "2026-12-08",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.5",
-        "downloads": 31,
+        "downloads": 36,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.5-amd64.deb",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.5-Setup.exe",
-            "downloads": 10
+            "downloads": 15
           }
         ]
       },
@@ -141,17 +141,17 @@
         ]
       }
     ],
-    "total": 219,
-    "allFiles": 328,
+    "total": 224,
+    "allFiles": 343,
     "byPlatform": {
-      "windows": 92,
+      "windows": 97,
       "macos": 50,
       "linux": 77,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 82,
+      "latest.yml": 92,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 5,
       "Linux-TailRef-1.4.5-x86_64.rpm": 2,
@@ -159,7 +159,7 @@
       "macOS-TailRef-1.4.5-x64.dmg": 4,
       "SHA256SUMS.txt": 19,
       "Windows-TailRef-1.4.5-Portable.exe": 3,
-      "Windows-TailRef-1.4.5-Setup.exe": 10,
+      "Windows-TailRef-1.4.5-Setup.exe": 15,
       "Windows-TailRef-1.4.5-Setup.exe.blockmap": 1,
       "Linux-TailRef-1.4.4-amd64.deb": 19,
       "Linux-TailRef-1.4.4-x86_64.AppImage": 23,
@@ -177,43 +177,41 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.5",
-    "generated": "2026-12-11T21:24:22.467Z"
+    "generated": "2026-12-12T20:04:57.412Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-11",
-    "end": "2026-12-11",
-    "pageviews": 32,
-    "events": 4,
+    "start": "2026-11-12",
+    "end": "2026-12-12",
+    "pageviews": 39,
+    "events": 6,
     "downloads": {
-      "total": 4,
+      "total": 5,
       "byKey": {
+        "hero-windows": 1,
         "windows-portable": 1,
         "windows-setup": 1,
         "comparison-header": 1,
         "checksums": 1
       },
       "byPlatform": {
-        "windows": 2,
+        "windows": 3,
         "macos": 0,
         "linux": 0,
         "other": 2
       }
     },
     "outbound": {
-      "total": 0,
-      "byKey": {}
+      "total": 1,
+      "byKey": {
+        "releases": 1
+      }
     },
     "demo": {
       "total": 0,
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-11",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-12",
         "views": 0,
@@ -366,6 +364,11 @@
       },
       {
         "date": "2026-12-12",
+        "views": 7,
+        "clicks": 2
+      },
+      {
+        "date": "2026-12-13",
         "views": 0,
         "clicks": 0
       }
@@ -373,22 +376,22 @@
     "top": [
       {
         "path": "/",
-        "count": 11,
+        "count": 13,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 9,
+        "count": 12,
+        "event": false
+      },
+      {
+        "path": "/pureref-alternative.html",
+        "count": 3,
         "event": false
       },
       {
         "path": "/ja",
         "count": 3,
-        "event": false
-      },
-      {
-        "path": "/pureref-alternative.html",
-        "count": 2,
         "event": false
       },
       {
@@ -400,6 +403,21 @@
         "path": "/de",
         "count": 2,
         "event": false
+      },
+      {
+        "path": "download/hero-windows",
+        "count": 1,
+        "event": true
+      },
+      {
+        "path": "/ru",
+        "count": 1,
+        "event": false
+      },
+      {
+        "path": "outbound/releases",
+        "count": 1,
+        "event": true
       },
       {
         "path": "download/windows-portable",
@@ -428,11 +446,6 @@
       },
       {
         "path": "/zh-cn",
-        "count": 1,
-        "event": false
-      },
-      {
-        "path": "/tr/pureref-alternative.html",
         "count": 1,
         "event": false
       }
@@ -470,6 +483,12 @@
       "github": 219,
       "views": 32,
       "clicks": 4
+    },
+    {
+      "date": "2026-12-12",
+      "github": 224,
+      "views": 39,
+      "clicks": 5
     }
   ],
   "meta": {
