@@ -1,14 +1,51 @@
 {
-  "generated": "2026-12-12T20:04:57.498Z",
+  "generated": "2026-12-13T19:30:13.893Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
+      {
+        "tag": "v1.4.6",
+        "name": "TailRef Studio v1.4.6",
+        "date": "2026-12-13",
+        "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
+        "downloads": 4,
+        "assets": [
+          {
+            "name": "Linux-TailRef-1.4.6-amd64.deb",
+            "downloads": 0
+          },
+          {
+            "name": "Linux-TailRef-1.4.6-x86_64.AppImage",
+            "downloads": 1
+          },
+          {
+            "name": "Linux-TailRef-1.4.6-x86_64.rpm",
+            "downloads": 0
+          },
+          {
+            "name": "macOS-TailRef-1.4.6-arm64.dmg",
+            "downloads": 0
+          },
+          {
+            "name": "macOS-TailRef-1.4.6-x64.dmg",
+            "downloads": 0
+          },
+          {
+            "name": "Windows-TailRef-1.4.6-Portable.exe",
+            "downloads": 2
+          },
+          {
+            "name": "Windows-TailRef-1.4.6-Setup.exe",
+            "downloads": 1
+          }
+        ]
+      },
       {
         "tag": "v1.4.5",
         "name": "TailRef Studio v1.4.5",
         "date": "2026-12-08",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.5",
-        "downloads": 36,
+        "downloads": 43,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.5-amd64.deb",
@@ -16,7 +53,7 @@
           },
           {
             "name": "Linux-TailRef-1.4.5-x86_64.AppImage",
-            "downloads": 5
+            "downloads": 9
           },
           {
             "name": "Linux-TailRef-1.4.5-x86_64.rpm",
@@ -32,11 +69,11 @@
           },
           {
             "name": "Windows-TailRef-1.4.5-Portable.exe",
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "Windows-TailRef-1.4.5-Setup.exe",
-            "downloads": 15
+            "downloads": 17
           }
         ]
       },
@@ -141,26 +178,34 @@
         ]
       }
     ],
-    "total": 224,
-    "allFiles": 343,
+    "total": 235,
+    "allFiles": 363,
     "byPlatform": {
-      "windows": 97,
+      "windows": 103,
       "macos": 50,
-      "linux": 77,
+      "linux": 82,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 92,
+      "latest.yml": 98,
+      "Linux-TailRef-1.4.6-amd64.deb": 0,
+      "Linux-TailRef-1.4.6-x86_64.AppImage": 1,
+      "Linux-TailRef-1.4.6-x86_64.rpm": 0,
+      "macOS-TailRef-1.4.6-arm64.dmg": 0,
+      "macOS-TailRef-1.4.6-x64.dmg": 0,
+      "SHA256SUMS.txt": 21,
+      "Windows-TailRef-1.4.6-Portable.exe": 2,
+      "Windows-TailRef-1.4.6-Setup.exe": 1,
+      "Windows-TailRef-1.4.6-Setup.exe.blockmap": 0,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
-      "Linux-TailRef-1.4.5-x86_64.AppImage": 5,
+      "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
       "Linux-TailRef-1.4.5-x86_64.rpm": 2,
       "macOS-TailRef-1.4.5-arm64.dmg": 4,
       "macOS-TailRef-1.4.5-x64.dmg": 4,
-      "SHA256SUMS.txt": 19,
-      "Windows-TailRef-1.4.5-Portable.exe": 3,
-      "Windows-TailRef-1.4.5-Setup.exe": 15,
-      "Windows-TailRef-1.4.5-Setup.exe.blockmap": 1,
+      "Windows-TailRef-1.4.5-Portable.exe": 4,
+      "Windows-TailRef-1.4.5-Setup.exe": 17,
+      "Windows-TailRef-1.4.5-Setup.exe.blockmap": 2,
       "Linux-TailRef-1.4.4-amd64.deb": 19,
       "Linux-TailRef-1.4.4-x86_64.AppImage": 23,
       "Linux-TailRef-1.4.4-x86_64.rpm": 19,
@@ -176,18 +221,19 @@
       "TailRef_Studio_Setup.exe": 15,
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
-    "latest": "v1.4.5",
-    "generated": "2026-12-12T20:04:57.412Z"
+    "latest": "v1.4.6",
+    "generated": "2026-12-13T19:30:12.018Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-12",
-    "end": "2026-12-12",
-    "pageviews": 39,
-    "events": 6,
+    "start": "2026-11-13",
+    "end": "2026-12-13",
+    "pageviews": 40,
+    "events": 7,
     "downloads": {
-      "total": 5,
+      "total": 6,
       "byKey": {
+        "linux-appimage": 1,
         "hero-windows": 1,
         "windows-portable": 1,
         "windows-setup": 1,
@@ -197,7 +243,7 @@
       "byPlatform": {
         "windows": 3,
         "macos": 0,
-        "linux": 0,
+        "linux": 1,
         "other": 2
       }
     },
@@ -212,11 +258,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-12",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-13",
         "views": 0,
@@ -369,6 +410,11 @@
       },
       {
         "date": "2026-12-13",
+        "views": 1,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-14",
         "views": 0,
         "clicks": 0
       }
@@ -376,7 +422,7 @@
     "top": [
       {
         "path": "/",
-        "count": 13,
+        "count": 14,
         "event": false
       },
       {
@@ -403,6 +449,11 @@
         "path": "/de",
         "count": 2,
         "event": false
+      },
+      {
+        "path": "download/linux-appimage",
+        "count": 1,
+        "event": true
       },
       {
         "path": "download/hero-windows",
@@ -443,11 +494,6 @@
         "path": "download/checksums",
         "count": 1,
         "event": true
-      },
-      {
-        "path": "/zh-cn",
-        "count": 1,
-        "event": false
       }
     ]
   },
@@ -489,6 +535,12 @@
       "github": 224,
       "views": 39,
       "clicks": 5
+    },
+    {
+      "date": "2026-12-13",
+      "github": 235,
+      "views": 40,
+      "clicks": 6
     }
   ],
   "meta": {
