@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reference Board Guide — Every Panel in TailRef Studio</title>
-<meta name="description" content="A visual guide to TailRef Studio's reference board: unlimited image and video imports, six clips playing at once, selection properties, crop and colour, text notes, palettes, groups, ArtStation panels, export and recovery.">
+<meta name="description" content="A visual guide to TailRef Studio's reference board: unlimited image and video imports, video playback, selection properties, crop and colour, text notes, palettes, groups, ArtStation panels, export and recovery.">
 <link rel="canonical" href="https://tailref.github.io/reference-board/">
 <link href="https://tailref.github.io/reference-board/" hreflang="en" rel="alternate">
 <link href="https://tailref.github.io/reference-board/" hreflang="x-default" rel="alternate">
@@ -44,7 +44,7 @@
       "@id": "https://tailref.github.io/reference-board/#page",
       "url": "https://tailref.github.io/reference-board/",
       "name": "Reference Board Guide — Every Panel in TailRef Studio",
-      "description": "A visual guide to the reference board in TailRef Studio: unlimited image and video imports, six clips playing at once, selection properties, the canvas menu, the image editor, text, video controls, palettes, groups, the four web panels, export, settings and recovery.",
+      "description": "A visual guide to the reference board in TailRef Studio: unlimited image and video imports, video playback, selection properties, the canvas menu, the image editor, text, video controls, palettes, groups, the four web panels, export, settings and recovery.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://tailref.github.io/#website"
@@ -68,7 +68,7 @@
       "@type": "TechArticle",
       "@id": "https://tailref.github.io/reference-board/#article",
       "headline": "The board, panel by panel.",
-      "description": "A visual guide to the reference board in TailRef Studio: unlimited image and video imports, six clips playing at once, selection properties, the canvas menu, the image editor, text, video controls, palettes, groups, the four web panels, export, settings and recovery.",
+      "description": "A visual guide to the reference board in TailRef Studio: unlimited image and video imports, video playback, selection properties, the canvas menu, the image editor, text, video controls, palettes, groups, the four web panels, export, settings and recovery.",
       "inLanguage": "en",
       "image": {
         "@id": "https://tailref.github.io/reference-board/#primaryimage"
@@ -226,7 +226,7 @@
           "name": "My video will not play.",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open the video with a double-click and read the player status. If it says the source is missing, press Relink and choose the file. If it is preparing, wait for the proxy progress bar, or press Try again. Only six videos can hold a player at once; opening a seventh stops the least recent one."
+            "text": "Open the video with a double-click and read the player status. If it says the source is missing, press Relink and choose the file. If it is preparing, wait for the proxy progress bar, or press Try again. If several clips are already playing, the oldest player may stop to make room; its item and poster stay on the board."
           }
         },
         {
@@ -483,7 +483,7 @@
         <ul class="takeaways">
           <li><b>One picker, images and video.</b> Images use the formats your system can decode. Video covers MP4, M4V, MOV, WebM, MKV, AVI, WMV, FLV, MPG/MPEG and 3GP.</li>
           <li><b>Unlimited imports.</b> The board has no import cap. Add as many clips as the project needs; each is a normal item you can move, group or export.</li>
-          <li><b>Six players at once.</b> Six videos can hold a decoder session. Open a seventh and the least recently used one stops, with a toast; its poster and board item stay exactly where they were.</li>
+          <li><b>Playback is the limit, not the board.</b> Keep as many videos as you like on the board; up to six can hold a decoder session at once. Open a seventh and the least recently used one stops, with a toast; its poster and board item stay exactly where they were.</li>
           <li><b>Codec safety net.</b> When the exact codec is not supported natively, TailRef prepares an H.264/AAC proxy in the background. The player shows progress while it works.</li>
           <li><b>A video is a poster until you open it.</b> Double-click the item to bring up the player. Close it and the poster frame is what stays on the board.</li>
         </ul>
@@ -765,7 +765,7 @@
             <ul class="takeaways">
               <li><b>Double-click to open.</b> A double-click on a video item brings up the player; <span class="kbd">Esc</span> or the close button dismisses it.</li>
               <li><b>One bar, several clips.</b> The bar follows the last video you touched. Other videos keep playing; double-click another to move the bar there.</li>
-              <li><b>Six sessions.</b> Opening a seventh video stops the least recently used player. The item, poster and settings stay on the board.</li>
+              <li><b>Posters stay put.</b> Closing a player, or opening another clip, never removes the item or its poster from the board.</li>
               <li><b>Scrub is precise.</b> Frame step and 0.25× speed are the tools for a pose, a turn or a contact point you want to draw.</li>
               <li><b>Make stills fast.</b> Add current frame drops the exact frame onto the board as a new image; set poster changes the item's cover without adding a file.</li>
             </ul>
@@ -1063,7 +1063,7 @@
 
           <details>
             <summary>My video will not play.</summary>
-            <div class="faq-a"><p>Open the video with a double-click and read the player status. If it says the source is missing, press <b>Relink</b> and choose the file. If it is preparing, wait for the proxy progress bar, or press <b>Try again</b>. Only six videos can hold a player at once; opening a seventh stops the least recent one.</p></div>
+            <div class="faq-a"><p>Open the video with a double-click and read the player status. If it says the source is missing, press <b>Relink</b> and choose the file. If it is preparing, wait for the proxy progress bar, or press <b>Try again</b>. If several clips are already playing, the oldest player may stop to make room; its item and poster stay on the board.</p></div>
           </details>
 
           <details>
