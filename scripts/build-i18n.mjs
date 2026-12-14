@@ -99,7 +99,7 @@ function localizeUrls(document, lang) {
     if (!value) return value;
     if (/^(?:[a-z]+:|\/\/|#|data:|\/)/i.test(value)) return value;
     if (value === "./") return lang.path;
-    if (value === "news/" || value === "3d-pose/" || value === "reference-board/" || value === "drawing/") return `/${value}`;
+    if (/^(?:news|3d-pose|reference-board|drawing)\//.test(value)) return `/${value}`;
     if (value.startsWith("assets/") || value.startsWith("news/")) return `/${value}`;
     if (value === "pureref-alternative.html") return `${lang.path}pureref-alternative.html`;
     if (/^(?:styles|main|nav|releases|analytics)\.(?:css|js)$/.test(value)) return `/${value}`;

@@ -5,6 +5,8 @@
 // Extract the English unit list after editing the template:
 //   node scripts/build-pureref.mjs --extract
 //
+// The English comparison page is hand-authored and skipped, so editing it is
+// never overwritten by a build. Localized pages still follow the template.
 // Unit order must match the template walk below. A mismatch stops the build
 // instead of shipping a page with English text leaking in.
 
@@ -297,7 +299,13 @@ if (process.argv.includes("--extract")) {
 /* ------------------------------------------------------------------ build */
 
 for (const lang of LANGS) {
-  if (lang.code !== "en" && !fs.existsSync(path.join(ROOT, "i18n", "pureref", `${lang.code}.json`))) {
+  if (lang.code === "en") {
+    // The English comparison page is hand-authored with the current copy,
+    // table, FAQ and support link. Never regenerate or overwrite it.
+    console.log("skip  en    -> pureref-alternative.html is hand-built, not generated");
+    continue;
+  }
+  if (!fs.existsSync(path.join(ROOT, "i18n", "pureref", `${lang.code}.json`))) {
     console.warn(`skip ${lang.code}: i18n/pureref/${lang.code}.json not found`);
     continue;
   }
