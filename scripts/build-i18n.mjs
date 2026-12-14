@@ -1,9 +1,10 @@
-// Builds the ten localized homepages from i18n/template.html and i18n/*.json.
+// Builds the nine localized homepages from the English index.html and i18n/*.json.
 // Run with: node scripts/build-i18n.mjs
 //
-// The translated JSON files are maintained in i18n/. Unit order must match the
-// extraction walk below; a mismatch stops the build instead of shipping a page
-// with English text leaking in.
+// The English homepage is the design source. Each locale JSON holds a `strings`
+// dictionary keyed by the exact inner HTML of a text unit. Missing keys keep the
+// English text and are reported, so a design change can never leave a locale on
+// an older layout and new copy never silently becomes a bad translation.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -12,9 +13,11 @@ import { parseHTML } from "linkedom";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://tailref.github.io";
-const TEMPLATE = path.join(ROOT, "i18n", "template.html");
+// The English homepage is the single source of truth. Localized pages are
+// generated from it, so a design or image change can never leave a locale on
+// an older layout. Only text is replaced, through each language's `strings`.
+const TEMPLATE = path.join(ROOT, "index.html");
 const LANGS = JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", "languages.json"), "utf8"));
-const EN = JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", "en.json"), "utf8"));
 
 const BLOCK = new Set(["H1","H2","H3","H4","H5","H6","P","LI","FIGCAPTION","BLOCKQUOTE","TD","TH","SUMMARY","DT","DD","BUTTON","A","SPAN","STRONG","EM","LABEL"]);
 const INLINE = new Set(["A","SPAN","STRONG","EM","CODE","BR","IMG","SVG","SUP","SUB","SMALL","B","I","U","MARK","TIME","ABBR","CITE","Q","S","DEL","INS","KBD","SAMP","VAR","WBR"]);
@@ -69,8 +72,6 @@ function plainText(html) {
   div.innerHTML = html;
   return clean(div.textContent);
 }
-const looseKey = (value) => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
-
 function setMeta(document, selector, value) {
   const el = document.querySelector(selector);
   if (el && value != null) el.setAttribute("content", value);
@@ -78,12 +79,6 @@ function setMeta(document, selector, value) {
 
 function replaceAllMeta(document, selector) {
   document.querySelectorAll(selector).forEach((el) => el.remove());
-}
-
-function assertUnits(name, elements, units) {
-  if (elements.length !== units.length) {
-    throw new Error(`${name}: template has ${elements.length} units but translation has ${units.length}`);
-  }
 }
 
 function structuralCheck(name, source, translated) {
@@ -104,7 +99,7 @@ function localizeUrls(document, lang) {
     if (!value) return value;
     if (/^(?:[a-z]+:|\/\/|#|data:|\/)/i.test(value)) return value;
     if (value === "./") return lang.path;
-    if (value === "news/") return "/news/";
+    if (value === "news/" || value === "3d-pose/" || value === "reference-board/" || value === "drawing/") return `/${value}`;
     if (value.startsWith("assets/") || value.startsWith("news/")) return `/${value}`;
     if (value === "pureref-alternative.html") return `${lang.path}pureref-alternative.html`;
     if (/^(?:styles|main|nav|releases|analytics)\.(?:css|js)$/.test(value)) return `/${value}`;
@@ -142,23 +137,7 @@ function localizeUrls(document, lang) {
   }
 }
 
-function addFooterLinks(document, lang) {
-  const columns = document.querySelectorAll(".foot-cols > div");
-  const project = columns[columns.length - 1];
-  if (!project) return;
-  const links = [
-    ["/stats/", lang.statsLabel],
-    ["/privacy.html", lang.privacyLabel],
-  ];
-  for (const [href, label] of links) {
-    const link = document.createElement("a");
-    link.setAttribute("href", href);
-    link.textContent = label;
-    project.appendChild(link);
-  }
-}
-
-function rewriteJsonLd(document, lang, data, unitMap) {
+function rewriteJsonLd(document, lang, data) {
   const script = document.querySelector('script[type="application/ld+json"]');
   if (!script) return;
   const json = JSON.parse(script.textContent);
@@ -184,6 +163,11 @@ function rewriteJsonLd(document, lang, data, unitMap) {
       node.featureList = data.meta.featureList;
       node.downloadUrl = `${pageUrl}#download`;
       node.installUrl = `${pageUrl}#download`;
+    }
+    if (node["@type"] === "VideoObject") {
+      node.inLanguage = lang.hreflang;
+      if (data.meta.videoName) node.name = data.meta.videoName;
+      if (data.meta.videoDescription) node.description = data.meta.videoDescription;
     }
   }
 
@@ -218,7 +202,7 @@ function rewriteJsonLd(document, lang, data, unitMap) {
 
 function buildLanguage(lang) {
   const isEnglish = lang.code === "en";
-  const data = isEnglish ? EN : JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", `${lang.code}.json`), "utf8"));
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", `${lang.code}.json`), "utf8"));
   let source = fs.readFileSync(TEMPLATE, "utf8");
   if (!isEnglish) source = source.replace(/<!-- redirect:start -->[\s\S]*?<!-- redirect:end -->\s*/, "");
 
@@ -227,18 +211,18 @@ function buildLanguage(lang) {
 
   const allElements = unitElements(document);
   const originals = [...new Set(allElements.map((el) => clean(el.innerHTML)))];
-  assertUnits(lang.code, originals, data.units);
+  const strings = data.strings || {};
 
-  const unitMap = new Map();
   const translatedByOriginal = new Map();
-  originals.forEach((original, index) => {
-    const translated = isEnglish ? original : data.units[index];
+  const missing = [];
+  originals.forEach((original) => {
+    const translated = isEnglish ? original : strings[original];
+    if (translated == null) {
+      missing.push(original);
+      return;
+    }
     translatedByOriginal.set(original, translated);
     if (!isEnglish) structuralCheck(lang.code, original, translated);
-    const key = plainText(original);
-    if (key && !unitMap.has(key)) unitMap.set(key, plainText(translated));
-    const loose = looseKey(plainText(original));
-    if (loose && !unitMap.has(`loose:${loose}`)) unitMap.set(`loose:${loose}`, plainText(translated));
   });
 
   if (!isEnglish) {
@@ -247,6 +231,9 @@ function buildLanguage(lang) {
       const translated = translatedByOriginal.get(original);
       if (translated != null) el.innerHTML = translated;
     });
+    if (missing.length) {
+      console.warn(`${lang.code}: ${missing.length} untranslated string(s), kept in English`);
+    }
   }
 
   const pageUrl = `${SITE}${lang.path}`;
@@ -333,8 +320,6 @@ function buildLanguage(lang) {
     }
   }
 
-  addFooterLinks(document, lang);
-
   if (!isEnglish) {
     const mainScript = [...document.querySelectorAll("script[src]")].find((el) => /\/?main\.js$/.test(el.getAttribute("src") || ""));
     if (mainScript) {
@@ -355,7 +340,7 @@ function buildLanguage(lang) {
     localizeUrls(document, lang);
   }
 
-  rewriteJsonLd(document, lang, data, unitMap);
+  rewriteJsonLd(document, lang, data);
 
   const outDir = isEnglish ? ROOT : path.join(ROOT, lang.path.replace(/^\/|\/$/g, ""));
   fs.mkdirSync(outDir, { recursive: true });

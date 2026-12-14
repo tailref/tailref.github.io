@@ -7,9 +7,9 @@
 <meta name="description" content="Sanatçılar için ücretsiz, açık kaynak referans panosu ve görsel görüntüleyici. Görsellerin üzerine çizin, 3D mankenle poz verin. Windows, macOS, Linux.">
 <link rel="canonical" href="https://tailref.github.io/tr/"><link href="https://tailref.github.io/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/" hreflang="x-default" rel="alternate">
 
-
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#fcfbf8">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
 <meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
 <meta name="author" content="Emre Melik Nameli">
 <meta name="color-scheme" content="light">
@@ -22,21 +22,28 @@
 <meta property="og:title" content="Sanatçılar için referans panosu — TailRef Studio">
 <meta property="og:description" content="Ücretsiz, açık kaynak referans panosu: görselleri sabitleyin, üzerine çizin ve 3D mankenle poz verin.">
 <meta property="og:url" content="https://tailref.github.io/tr/">
-<meta property="og:image" content="https://tailref.github.io/assets/og.png">
+<meta property="og:image" content="https://tailref.github.io/assets/og-video.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Referans panosu, paletler ve 3D pozlarla TailRef Studio çalışma alanı">
+<meta property="og:video" content="https://tailref.github.io/assets/video-board.mp4">
+<meta property="og:video:secure_url" content="https://tailref.github.io/assets/video-board.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sanatçılar için referans panosu — TailRef Studio">
 <meta name="twitter:description" content="Ücretsiz, açık kaynak referans panosu ve görsel görüntüleyici: üzerine çizin, 3D mankenle poz verin.">
-<meta name="twitter:image" content="https://tailref.github.io/assets/og.png">
+<meta name="twitter:image" content="https://tailref.github.io/assets/og-video.png">
 <meta name="twitter:image:alt" content="Paletler ve 3D pozu olan TailRef Studio referans panosu">
 
 <link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
 <link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/assets/fonts/instrument-serif-latin-italic.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" as="image" href="/assets/video-board-poster.webp" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/assets/hero.webp" type="image/webp" fetchpriority="high">
 
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -99,7 +106,7 @@
       "description": "TailRef Studio referans döngüsünün tamamını tek projede tutar: sonsuz panoda görseller, üzerlerinde basınca duyarlı mürekkep ve pozu kabaca kurmak için 3D manken.",
       "keywords": "referans panosu, referans görsel görüntüleyici, referans panosu uygulaması, poz referans aracı, referans görsellerin üzerine çizim, sanatçılar için ilham panosu, PureRef alternatifi",
       "datePublished": "2026-11-21",
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-12-14",
       "inLanguage": "tr",
       "softwareRequirements": "Windows 10/11 x64, macOS 12 or newer, or Linux x86_64 with GTK 3 and OpenGL",
       "memoryRequirements": "8 GB RAM recommended",
@@ -113,10 +120,11 @@
         "Çevrimdışı çalışır; projeler düz .tail dosyalarıdır"
       ],
       "screenshot": [
-        "https://tailref.github.io/assets/board.jpg",
-        "https://tailref.github.io/assets/draw.jpg",
-        "https://tailref.github.io/assets/pose.jpg",
-        "https://tailref.github.io/assets/editor.jpg"
+        "https://tailref.github.io/assets/video-references.webp",
+        "https://tailref.github.io/assets/board.webp",
+        "https://tailref.github.io/assets/draw.webp",
+        "https://tailref.github.io/assets/pose.webp",
+        "https://tailref.github.io/assets/editor.webp"
       ],
       "author": {
         "@id": "https://tailref.github.io/#organization"
@@ -128,6 +136,22 @@
         "https://github.com/Roxsmb/tailref",
         "https://roxsmb.itch.io/tailref"
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://tailref.github.io/#video-board",
+      "name": "Video references playing on one TailRef board",
+      "description": "A screen recording of TailRef Studio 1.4.6: video clips arranged on one reference board, playing together.",
+      "thumbnailUrl": [
+        "https://tailref.github.io/assets/video-board-poster.webp"
+      ],
+      "uploadDate": "2026-12-14",
+      "duration": "PT5S",
+      "contentUrl": "https://tailref.github.io/assets/video-board.mp4",
+      "encodingFormat": "video/mp4",
+      "width": 1280,
+      "height": 720,
+      "inLanguage": "tr"
     },
     {
       "@type": "FAQPage",
@@ -143,6 +167,30 @@
         },
         {
           "@type": "Question",
+          "name": "Video referansları içe aktarabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. MP4, M4V, MOV, WebM, MKV, AVI, WMV, FLV, MPEG ve 3GP dosyalarını menüden, sürükle-bırakla veya panoya yapıştırarak içe aktarın. Panoda tutabileceğiniz klip sayısında sınır yoktur ve her klip kare kare taranabilir, adımlanabilir ve incelenebilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir klibi kare kare inceleyebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Kare kare ilerleyin, ±1 veya ±5 saniye atlayın, hızı değiştirin, döngüye alın, sessize alın, %100'den %800'e yakınlaştırın ve geçerli kareyi PNG olarak panoya yakalayın. Herhangi bir kare poster yapılabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "TailRef bir video düzenleyici mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. TailRef referans toplamak ve incelemek için tasarlandı. Zaman çizelgesi, kırpma veya video dışa aktarma yoktur; görüntüleri kendi düzenleyicinizde kesip renklendirin, ardından kareleri veya klipleri TailRef'e getirin."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Çevrimdışı çalışır mı?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -151,7 +199,7 @@
         },
         {
           "@type": "Question",
-          "name": "Hangi biçimleri içe ve dışa aktarabilirim?",
+          "name": "Hangi görsel biçimlerini içe ve dışa aktarabilirim?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yaygın web ve baskı biçimlerindeki görseller ile Photoshop .abr fırça kütüphaneleri desteklenir. PNG, JPEG, WebP, AVIF, BMP, ICO veya PDF olarak dışa aktarın."
@@ -178,7 +226,7 @@
           "name": "PureRef'ten farkı ne?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "İkisi de görsellerinizi tek bir tuvalde tutar ve boyama uygulamanızın üstünde kalır. TailRef bunlara referans üzerine çizimi, palet kartlarını ve aynı projede 3D pozlandırmayı ekler. Tek amaçlı küçük bir görsel panosu istiyorsanız PureRef daha hafif seçenek — ayrıntılar için tam karşılaştırmaya göz atın."
+            "text": "İkisi de görsellerinizi tek bir tuvalde tutar ve boyama uygulamanızın üstünde kalır. TailRef aynı projede video referansları, referans üzerine çizim, palet kartları ve 3D pozlandırma ekler. Küçük, tek amaçlı bir sabitleme panosu istiyorsanız PureRef daha hafif seçenektir — ayrıntılar için tam karşılaştırma var."
           }
         },
         {
@@ -206,6 +254,17 @@
 <body>
 <a class="skip-link" href="#main">İçeriğe geç</a>
 
+<aside class="support-band" data-support-strip="" aria-label="Support TailRef">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRef herkes için ücretsiz.</strong><span>Abonelik yok, reklam yok. İşinize yarıyorsa geliştirmeyi destekleyebilirsiniz.</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">Projeyi destekleyin <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">Daha sonra hatırlat</button>
+  </div>
+</aside>
+
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="/tr/">
@@ -213,15 +272,15 @@
       <span class="brand-text">TailRef<em>Studio</em></span>
     </a>
 
-          <button class="nav-btn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="site-nav">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
-      </button>
+    <button class="nav-btn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
     <nav class="site-nav" id="site-nav" aria-label="Ana menü">
-      <a href="#features">Özellikler</a>
-      <a href="#screens">Ekran görüntüleri</a>
+      <a href="#features">Uygulama</a>
+      <a href="#motion">Hareket</a>
+      <a href="#screens">Ekranlar</a>
       <a href="#news">Haberler</a>
       <a href="#download">İndir</a>
-      <a href="#faq">SSS</a>
     </nav>
 
     <div class="head-actions">
@@ -232,206 +291,219 @@
       </details>
       <!-- lang-switch:end -->
       <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="GitHub'da kaynak kodu">
-        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
       </a>
-      <a class="head-link head-link-text" href="https://roxsmb.itch.io/tailref" rel="noopener" data-track="outbound/itch">itch.io</a>
-            <a class="head-link head-link-support" href="https://www.buymeacoffee.com/roxsmb" rel="noopener" data-track="outbound/support" aria-label="TailRef'i destekleyin — bana bir kahve ısmarlayın">
+      <a class="head-link head-link-support" href="/support/" aria-label="TailRef'i destekleyin — bana bir kahve ısmarlayın">
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
         <span class="support-text">Destek</span>
       </a>
-      <a class="btn btn-sm" href="#download" data-primary-download="">İndir</a>
+      <a class="btn btn-sm head-download" href="#download">İndir</a>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap hero-copy">
-      <p class="eyebrow">Ücretsiz ve açık kaynak · Windows, macOS, Linux</p>
-      <h1>Topla. Çiz. Poz ver.<span>Tek bir referans panosunda.</span></h1>
-      <p class="lede">Sanatçılar için ücretsiz, açık kaynak bir çalışma alanı: her referansı sonsuz bir panoda tutun, üzerine basınca duyarlı mürekkeple çizin ve pozu 3D mankenle kabaca kurun — hepsi kendi bilgisayarınızda.</p>
-
-      <div class="hero-cta">
-        <a class="btn btn-lg" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.6/Windows-TailRef-1.4.6-Setup.exe" data-primary-download="" data-os-label="" data-track="download/hero">Windows için indir</a>
-        <a class="btn btn-lg btn-ghost" href="#download">Tüm indirmeler</a>
+  <section class="hero hero-editorial">
+    <div class="wrap">
+      <div class="hero-topline">
+        <p class="kicker"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span> Ücretsiz ve açık kaynak · v1.4.6</p>
+        <p class="kicker">Windows · macOS · Linux</p>
       </div>
 
-      <p class="hero-meta">Sürüm <strong data-version="">1.4.6</strong> <span class="dot" aria-hidden="true"></span> <span data-os-size="">163 MB</span> <span class="dot" aria-hidden="true"></span> GPL-3.0 <span class="dot" aria-hidden="true"></span> Hesap gerekmez</p>
+      <h1 class="hero-title"><span class="hero-line">Topla. Çiz. Poz ver.</span> <span class="hero-line serif">Oynat.</span></h1>
+
+      <div class="hero-lower">
+        <p class="lede">Sanatçılar için video desteğiyle gelen bir referans panosu. Görselleri ve klipleri tek bir sonsuz tuvalde sabitleyin, üzerlerine basınca duyarlı mürekkeple çizin ve pozu 3D olarak kurun — hepsi kendi bilgisayarınızda.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lg" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.6/Windows-TailRef-1.4.6-Setup.exe" data-primary-download="" data-os-label="" data-track="download/hero">Windows için indir</a>
+          <a class="link-arrow" href="#download">Tüm indirmeler <span aria-hidden="true">→</span></a>
+          <p class="hero-meta">Sürüm <strong data-version="">1.4.6</strong> <span class="dot" aria-hidden="true"></span> <span data-os-size="">163 MB</span> <span class="dot" aria-hidden="true"></span> GPL-3.0 <span class="dot" aria-hidden="true"></span> Hesap gerekmez</p>
+        </div>
+      </div>
+
+      <figure class="hero-plate">
+        <div class="plate-head">
+          <span class="plate-live">Pano 01 · video</span>
+          <span>TailRef Studio 1.4.6</span>
+        </div>
+        <div class="hero-video is-paused">
+          <video data-hero-video="" muted loop playsinline preload="metadata" poster="/assets/video-board-poster.webp" width="1280" height="720" aria-label="Screen recording of video references playing on one TailRef board">
+            <source src="/assets/video-board.mp4" type="video/mp4">
+          </video>
+          <button class="video-toggle" type="button" data-video-toggle="" aria-label="Play the video">
+            <svg class="icon-pause" viewBox="0 0 12 12" width="11" height="11" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="3.2" height="10" /><rect x="7.8" y="1" width="3.2" height="10" /></svg>
+            <svg class="icon-play" viewBox="0 0 12 12" width="11" height="11" fill="currentColor" aria-hidden="true"><path d="M2.2 1.1v9.8L10.6 6 2.2 1.1Z" /></svg>
+            <span data-video-label="">Oynat</span>
+          </button>
+        </div>
+        <figcaption class="plate-foot"><span>İstediğiniz kadar klip içe aktarın. Kare kare inceleyin.</span> <span class="mono">00:05 · döngü</span></figcaption>
+      </figure>
     </div>
-
-    <figure class="hero-shot">
-      <div class="wrap">
-        <picture><source srcset="/assets/hero.webp" type="image/webp"><img src="/assets/hero.png" width="1600" height="878" alt="The TailRef Studio workspace: a reference board with palettes, 3D poses, a selection panel and a pomodoro timer" fetchpriority="high" decoding="async"></picture>
-      </div>
-    </figure>
   </section>
 
-  <section class="pillars" aria-label="TailRef neler yapar">
-    <div class="wrap pillars-grid">
-      <div class="pillar">
-        <h2>Topla</h2>
-        <p>Görselleri sonsuz bir panoya sürükleyip bırakın, gruplayın, paletlerini çıkarın ve notlarınızı ait oldukları referansın yanında tutun.</p>
+  <section class="spec-strip" aria-label="Video reference capabilities">
+    <div class="wrap spec-grid">
+      <div><span class="spec-label">Video içe aktarma</span><strong>Sınırsız</strong></div>
+      <div><span class="spec-label">Oynatma hızı</span><strong>0.25–2×</strong></div>
+      <div><span class="spec-label">Video biçimleri</span><strong>On</strong></div>
+      <div><span class="spec-label">Masaüstü platformları</span><strong>Üç</strong></div>
+    </div>
+  </section>
+
+  <section id="motion" class="motion">
+    <div class="wrap">
+      <div class="motion-top">
+        <p class="kicker">01 — Hareket</p>
+        <p class="kicker">Video referansları · 1.4.6'da yeni</p>
       </div>
-      <div class="pillar">
-        <h2>Çiz</h2>
-        <p>Katmanlar, maskeler, karışım modları ve Photoshop <code>.abr</code> fırça desteği sunan basınca duyarlı bir mürekkep motoru — doğrudan görselin üzerine çizin.</p>
-      </div>
-      <div class="pillar">
-        <h2>Poz ver</h2>
-        <p>Yerleşik mankenle pozu kabaca kurun, ışığı ayarlayın, ardından render'ı yakalayıp doğrudan panoya ekleyin.</p>
+
+      <div class="motion-grid">
+        <div class="motion-copy">
+          <h2>Hareketi inceleyin,<br><em class="serif">sadece kareyi değil.</em></h2>
+          <p class="motion-intro">Video artık panonun asli bir öğesi. Bir klibi tıpkı bir görsel gibi içeri bırakın, referanslarınızın yanına yerleştirin ve başka bir pencere açmadan oynatın. İstediğiniz kadar içe aktarın; pano hepsini saklar.</p>
+
+          <ul class="motion-list">
+            <li><span>Oynatma</span>Oynatın, duraklatın, ilerletin, döngüye alın, sessize alın; ses düzeyini ve hızı değiştirin.</li>
+            <li><span>İnceleme</span>Kare kare ilerleyin, ±1 veya ±5 saniye atlayın, %800'e yakınlaştırın ve gezinin.</li>
+            <li><span>Yakalama</span>Geçerli kareyi PNG olarak panoya gönderin veya herhangi bir kareyi poster yapın.</li>
+          </ul>
+
+          <p class="motion-formats"><span>Okur</span> MP4 · M4V · MOV · WebM · MKV · AVI · WMV · FLV · MPEG · 3GP</p>
+          <p class="motion-note">Oynayan her klip kendi kontrol çubuğunu alır. Panoyu referanslarla doldurun ve incelediğinizi açın; TailRef bir video düzenleyici değil — klibi boyamadan önce incelediğiniz yerdir.</p>
+
+          <div class="motion-cta">
+            <a class="btn btn-light" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.6/Windows-TailRef-1.4.6-Setup.exe" data-primary-download="" data-os-label="" data-track="download/motion">TailRef'i indirin</a>
+            <a class="link-arrow" href="#faq">Video soruları <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <figure class="motion-figure">
+          <div class="motion-shot">
+            <img src="/assets/video-references.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Video clips arranged in a grid on a TailRef reference board">
+          </div>
+          <figcaption><span>ŞEK. 01</span> Panoda video. TailRef Studio 1.4.6'da yakalandı.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
   <section id="what-is" class="section intro">
-    <div class="wrap intro-grid">
-      <div class="intro-copy">
-        <p class="eyebrow">TailRef Studio nedir?</p>
-        <h2 class="section-title">Bir referans panosu, bir çizim uygulaması ve bir 3D poz aracı — tek pencerede</h2>
-        <p>TailRef Studio, referanslarla çalışan sanatçılar için ücretsiz, açık kaynak bir masaüstü uygulaması. Bir görsel klasörü, bir ilham panosu sitesi, bir boyama uygulaması ve ayrı bir poz aracı arasında gidip gelmek yerine her şeyi kendi bilgisayarınızda tek bir <code>.tail</code> projesinde tutarsınız.</p>
-        <p>Görselleri sonsuz bir referans panosunda toplayın, basınca duyarlı fırçalarla doğrudan üzerlerine çizin veya notlar ekleyin, pozu yerleşik 3D mankenle kabaca kurun. Referans hazır olduğunda görsel ya da PDF olarak boyama uygulamanıza aktarın — ya da TailRef'te çizmeye devam edin.</p>
-        <p>Windows, macOS ve Linux'ta çalışır; hesap gerektirmez ve telemetri göndermez. Kaynak kodun tamamı GPL-3.0-or-later lisansıyla <a href="https://github.com/Roxsmb/tailref" rel="noopener">GitHub</a>'da.</p>
+    <div class="wrap">
+      <div class="intro-grid">
+        <div class="intro-head">
+          <p class="kicker">02 — Çalışma alanı</p>
+          <h2 class="section-title">Referans döngüsünün tamamı <em class="serif">tek pencerede.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p class="standfirst">TailRef Studio, referanslarla çalışan sanatçılar için ücretsiz, açık kaynak bir masaüstü uygulaması.</p>
+          <p>Bir görsel klasörü, ilham panosu sitesi, boyama uygulaması ve ayrı bir poz aracı arasında mekik dokumak yerine her şeyi kendi bilgisayarınızda tek bir <code>.tail</code> projesinde tutarsınız.</p>
+          <p>Görselleri ve videoları sonsuz bir panoda toplayın, basınca duyarlı fırçalarla doğrudan üzerlerine çizin veya notlar ekleyin, yerleşik 3D mankenle pozu kurun. Referans hazır olduğunda görsel veya PDF olarak boyama uygulamanıza aktarın — ya da TailRef'te çizmeye devam edin.</p>
+          <p>Windows, macOS ve Linux'ta çalışır; hesap gerektirmez ve telemetri göndermez. Kaynak kodun tamamı GPL-3.0-or-later lisansıyla <a href="https://github.com/Roxsmb/tailref" rel="noopener">GitHub</a>'da.</p>
+        </div>
       </div>
-      <aside class="intro-side">
-        <h3>Kimler için</h3>
-        <ul class="intro-list">
-          <li><strong>İllüstratörler</strong>: resme başlamadan önce referans toplayanlar</li>
-          <li><strong>Konsept sanatçıları</strong>: pozları ve ışığı hızla kuranlar</li>
-          <li><strong>Çizgi roman ve manga sanatçıları</strong>: panellerinde tutarlılığı koruyanlar</li>
-          <li><strong>Öğrenciler</strong>: anatomiyi fotoğraf referanslarından çalışanlar</li>
-          <li><strong>Hobi sanatçıları</strong>: beş ayrı uygulama yerine tek ücretsiz uygulama isteyenler</li>
+
+      <div class="intro-roles">
+        <p class="kicker">Kimler için</p>
+        <ul>
+          <li>İllüstratörler</li>
+          <li>Konsept sanatçıları</li>
+          <li>Çizgi roman ve manga sanatçıları</li>
+          <li>Öğrenciler</li>
+          <li>Hobi sanatçıları</li>
         </ul>
         <a class="link-arrow" href="#download">TailRef'i indir <span aria-hidden="true">→</span></a>
-      </aside>
-    </div>
-  </section>
-
-  <section id="news" class="section news">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">Haberler</h2>
-        <a class="btn btn-outline" href="/news/">Tüm güncellemeleri gör</a>
-      </div>
-
-      <div class="news-grid" data-news-list="" data-news-base="/news/" data-news-limit="4" data-news-feed="/news.json">
-        <article class="news-card" data-date="2026-11-24">
-          <h3><a href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">TailRef artık tarayıcınızda çalışıyor</a></h3>
-          <p class="news-date">24 Kasım 2026</p>
-          <p class="news-excerpt">Hiçbir şey kurmadan TailRef'i deneyin. itch.io sayfasında <em>Run tool</em> düğmesine basın; çalışma alanı doğrudan tarayıcıda açılır: referansları sürükleyip bırakın, panoyu düzenleyin, çizin.</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">Devamını oku<span class="sr-only">: TailRef artık tarayıcınızda çalışıyor</span></a>
-        </article>
-
-        <article class="news-card" data-release="1.4.4" data-date="2026-11-24">
-          <h3><a href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">TailRef Studio 1.4.4 yayında — artık macOS'ta</a></h3>
-          <p class="news-date">24 Kasım 2026</p>
-          <p class="news-excerpt">Windows ve Linux'takiyle aynı çalışma alanı; artık Apple silicon ve Intel sürümleri de var — referansları toplayın, üzerlerine çizin ve 3D modelleri tek pencerede pozlandırın.</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">Devamını oku<span class="sr-only">: TailRef Studio 1.4.4 yayında — artık macOS'ta</span></a>
-        </article>
-
-        <article class="news-card" data-release="1.4.3" data-date="2026-11-23">
-          <h3><a href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">TailRef Studio 1.4.3 yayında — artık Linux'ta</a></h3>
-          <p class="news-date">23 Kasım 2026</p>
-          <p class="news-excerpt">AppImage, deb ve rpm sürümleri geldi. Referans panosu, mürekkep motoru ve 3D poz aracı Linux'ta da tıpkı Windows'taki gibi çalışıyor.</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">Devamını oku<span class="sr-only">: TailRef Studio 1.4.3 yayında — artık Linux'ta</span></a>
-        </article>
-
-        <article class="news-card" data-release="1.4.2" data-date="2026-11-21">
-          <h3><a href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">TailRef Studio 1.4.2 yayında — ve artık kendini güncelliyor</a></h3>
-          <p class="news-date">21 Kasım 2026</p>
-          <p class="news-excerpt">TailRef artık itch.io'da. Uygulama içi güncelleyici sayesinde yeni sürümler kurulum dosyası aramadan geliyor. Ücretsiz, açık kaynak, hesap gerekmez.</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">Devamını oku<span class="sr-only">: TailRef Studio 1.4.2 yayında — ve artık kendini güncelliyor</span></a>
-        </article>
       </div>
     </div>
   </section>
 
-  <section id="features" class="section">
+  <section id="features" class="section doors">
     <div class="wrap">
-      <h2 class="section-title">Her şey tek projede</h2>
-      <p class="section-sub">Artık görsel görüntüleyici, ilham panosu, çizim uygulaması ve poz aracı arasında Alt+Tab yapmanız gerekmiyor.</p>
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">03 — Uygulamanın içinde</p>
+          <p class="kicker">Üç rehber · her panel</p>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">Aynı çalışma alanına açılan <em class="serif">üç kapı.</em></h2>
+          <p class="section-note">Açıklanmasını istediğiniz bölümü seçin. Her rehber bir odayı ele alır, tüm panelleri açar ve her kontrolün ne yaptığını sade bir dille gösterir.</p>
+        </div>
+      </header>
 
-      <article class="feature">
-        <div class="feature-media">
-          <picture><source srcset="/assets/board.webp" type="image/webp"><img src="/assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images, colour palettes and selected images" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>Referans panosu</h3>
-          <p>Toplamak için tasarlanmış sonsuz bir tuval. Dosyaları içine sürükleyin, düzenleyin ve gruplayın, yerinden oynamaması gerekenleri kilitleyin, paleti doğrudan görselden okuyun.</p>
-          <ul class="checks">
-            <li>Gruplar, notlar ve metinlerle sonsuz pano</li>
-            <li>Her görselden palet çıkarma</li>
-            <li>Korumalı alanda çalışan ArtStation ve Pinterest panelleri</li>
+      <div class="doors-grid">
+        <a class="door" href="/3d-pose/">
+          <span class="door-head">
+            <span class="door-index">01</span>
+            <span class="door-arrow" aria-hidden="true">↗</span>
+          </span>
+          <h3 class="door-name">3D Poz</h3>
+          <p class="door-title">Bir figüre <em class="serif">her açıdan poz verin.</em></p>
+          <p class="door-text">İki figürlü mankeni bir oyuncak bebek gibi hareket ettirin, kamerayı döndürün, ışığı ayarlayın ve ihtiyacınız olan geçişi yakalayın.</p>
+          <ul class="door-list">
+            <li>IK destekli iki figürlü manken</li>
+            <li>Kamera, lens ve beş görünüm</li>
+            <li>Ana, dolgu ve kontur ışığı</li>
+            <li>Beauty, alpha, derinlik, normal, wire</li>
           </ul>
-        </div>
-      </article>
+          <span class="door-link">3D rehberini açın <span class="door-link-arrow" aria-hidden="true">→</span></span>
+        </a>
 
-      <article class="feature reverse">
-        <div class="feature-media">
-          <picture><source srcset="/assets/draw.webp" type="image/webp"><img src="/assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference image with the brush engine and the FX stack" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>Referansın üzerine çiz</h3>
-          <p>Katmanlar, maskeler, karışım modları ve yumuşatmayla basınca duyarlı bir mürekkep motoru. Doğrudan görselin üzerine çizin, boyayın ya da notlar ekleyin — ve zaten kullandığınız Photoshop fırçalarını getirin.</p>
-          <ul class="checks">
-            <li>Katmanlar, maskeler, karışım modları, yumuşatma</li>
-            <li><code>.abr</code> fırça kütüphanelerini içe ve dışa aktarır</li>
-            <li>Her fırça için hazır ayarlar sunan yerleşik fırça düzenleyici</li>
+        <a class="door" href="/reference-board/">
+          <span class="door-head">
+            <span class="door-index">02</span>
+            <span class="door-arrow" aria-hidden="true">↗</span>
+          </span>
+          <h3 class="door-name">Referans</h3>
+          <p class="door-title">Her şeyi <em class="serif">tek yerde toplayın.</em></p>
+          <p class="door-text">Görselleri ve videoları tek bir sonsuz panoda tutun, ArtStation veya Pinterest'ten çalışmalar getirin ve paletleri doğrudan bir görselden okuyun.</p>
+          <ul class="door-list">
+            <li>Sonsuz pano, gruplar ve notlar</li>
+            <li>ArtStation ve Pinterest panelleri</li>
+            <li>Her görselden palet kartları</li>
+            <li>Sınırsız video içe aktarma, kare kare</li>
           </ul>
-        </div>
-      </article>
+          <span class="door-link">Referans rehberini açın <span class="door-link-arrow" aria-hidden="true">→</span></span>
+        </a>
 
-      <article class="feature">
-        <div class="feature-media">
-          <picture><source srcset="/assets/pose.webp" type="image/webp"><img src="/assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="Posing a 3D mannequin and capturing renders to the reference board" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>3D'de poz ver</h3>
-          <p>Yerleşik iki figürlü mankenle başlayın, ışığı ve HDR ortamını ayarlayın, ardından ihtiyacınız olan render geçişini yakalayıp doğrudan panoya ekleyin.</p>
-          <ul class="checks">
-            <li>Poz vermeye hazır, yerleşik iki figürlü manken</li>
-            <li>IK, gizmo'lar, ışıklandırma ve HDR ortamları</li>
-            <li>8K'ya kadar beauty, alpha, derinlik, normal ve wireframe geçişleri</li>
-            <li>Özel model içe aktarma <span class="soon">yapım aşamasında</span></li>
+        <a class="door" href="/drawing/">
+          <span class="door-head">
+            <span class="door-index">03</span>
+            <span class="door-arrow" aria-hidden="true">↗</span>
+          </span>
+          <h3 class="door-name">Çizim</h3>
+          <p class="door-title">Doğrudan <em class="serif">referansın üzerine çizin.</em></p>
+          <p class="door-text">Katmanlar, basınca duyarlı fırçalar, kendi Photoshop fırçalarınız, efektler ve fotoğraf renk ayarı — hepsi aynı pencerede.</p>
+          <ul class="door-list">
+            <li>Katmanlar, maskeler ve karışım modları</li>
+            <li>Fırça paketleri ve fırça düzenleyici</li>
+            <li>Photoshop <code>.abr</code> içe ve dışa aktarma</li>
+            <li>FX yığını, fotoğraf renk ayarı ve dışa aktarma</li>
           </ul>
-        </div>
-      </article>
-
-      <article class="feature reverse">
-        <div class="feature-media">
-          <picture><source srcset="/assets/editor.webp" type="image/webp"><img src="/assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor with crop, resize and adjustment tools" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>Yerinde renk ayarı ve düzenleme</h3>
-          <p>İstediğiniz sayıda referansı seçip birlikte renk ayarı yapın — doygunluk, parlaklık, kontrast, sıcaklık, döndürme, çevirme ve kırpma gibi hazır ayarlarla, yıkıcı olmayan bir FX yığını ve öncesi/sonrası önizlemesi eşliğinde.</p>
-          <ul class="checks">
-            <li>Tüm seçimde toplu renk ayarı</li>
-            <li>Hazır ayarlı, yıkıcı olmayan FX yığını</li>
-            <li>Uygulamadan çıkmadan kırpın, yeniden boyutlandırın ve dışa aktarın</li>
-          </ul>
-        </div>
-      </article>
+          <span class="door-link">Çizim rehberini açın <span class="door-link-arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section id="screens" class="section section-soft">
+  <section id="screens" class="section screens">
     <div class="wrap">
-      <h2 class="section-title">İçeriden bir bakış</h2>
-      <p class="section-sub">Temsili görseller değil, doğrudan uygulamadan alınmış kareler.</p>
-      <div class="look" data-look="" data-en-only="" lang="en">
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">04 — Görüntüler</p>
+          <p class="kicker">Temsili görsel yok</p>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">İçeriden <em class="serif">bir bakış.</em></h2>
+          <p class="section-note">Her kare çalışan uygulamadan alınmış bir görüntü. İki döngü kaydedildiği gibi oynar — temsili görsel yok, kompozit yok.</p>
+        </div>
+      </header>
+
+      <div class="look" data-look="">
         <div class="look-index" role="tablist" aria-label="Chapters inside TailRef Studio">
-          <button class="look-tab" type="button" role="tab" id="look-tab-1" aria-controls="look-panel-1" aria-selected="true" data-look-tab="">
-            <span class="look-tab-no">01</span><span class="look-tab-name">3D pose</span>
-          </button>
-          <button class="look-tab" type="button" role="tab" id="look-tab-2" aria-controls="look-panel-2" aria-selected="false" tabindex="-1" data-look-tab="">
-            <span class="look-tab-no">02</span><span class="look-tab-name">FX stack</span>
-          </button>
-          <button class="look-tab" type="button" role="tab" id="look-tab-3" aria-controls="look-panel-3" aria-selected="false" tabindex="-1" data-look-tab="">
-            <span class="look-tab-no">03</span><span class="look-tab-name">Reference board</span>
-          </button>
-          <button class="look-tab" type="button" role="tab" id="look-tab-4" aria-controls="look-panel-4" aria-selected="false" tabindex="-1" data-look-tab="">
-            <span class="look-tab-no">04</span><span class="look-tab-name">Drawing</span>
-          </button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-1" aria-controls="look-panel-1" aria-selected="true" data-look-tab=""><span class="look-tab-no">01</span><span class="look-tab-name">3D poz</span></button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-2" aria-controls="look-panel-2" aria-selected="false" tabindex="-1" data-look-tab=""><span class="look-tab-no">02</span><span class="look-tab-name">FX yığını</span></button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-3" aria-controls="look-panel-3" aria-selected="false" tabindex="-1" data-look-tab=""><span class="look-tab-no">03</span><span class="look-tab-name">Referans panosu</span></button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-4" aria-controls="look-panel-4" aria-selected="false" tabindex="-1" data-look-tab=""><span class="look-tab-no">04</span><span class="look-tab-name">Çizim</span></button>
         </div>
 
         <div class="look-stage">
@@ -446,8 +518,8 @@
               </button>
             </div>
             <figcaption class="look-caption">
-              <p>Two figures on one stage. Pose, orbit and capture to the board.</p>
-              <a class="look-link" href="/3d-pose/">Open the 3D guide<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>Tek sahnede iki figür. Poz verin, yörüngede döndürün ve panoya yakalayın.</p>
+              <a class="look-link" href="/3d-pose/">3D rehberini aç<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
 
@@ -462,8 +534,8 @@
               </button>
             </div>
             <figcaption class="look-caption">
-              <p>Halftone, dithering, contour. Twenty effects stacked on the base image.</p>
-              <a class="look-link" href="/drawing/#fx-h">Open the FX chapter<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>Yarım ton, dithering, kontur. Temel görselin üzerine yığılmış yirmi efekt.</p>
+              <a class="look-link" href="drawing/#fx-h">FX bölümünü aç<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
 
@@ -472,8 +544,8 @@
               <img src="/assets/guide-ref/hero.webp" width="2400" height="1500" decoding="async" alt="A reference board with a posed render, a silhouette and colour passes">
             </div>
             <figcaption class="look-caption">
-              <p>Renders, silhouettes and passes, pinned together on one board.</p>
-              <a class="look-link" href="/reference-board/">Open the reference guide<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>Render'lar, siluetler ve geçişler tek panoda bir arada.</p>
+              <a class="look-link" href="/reference-board/">Referans rehberini aç<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
 
@@ -482,8 +554,8 @@
               <img src="/assets/guide-draw/hero.webp" width="1920" height="1080" decoding="async" alt="The drawing workspace with the brush library, layers and colour panels">
             </div>
             <figcaption class="look-caption">
-              <p>Brush library, layers and colour beside the reference.</p>
-              <a class="look-link" href="/drawing/">Open the drawing guide<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>Referansın yanında fırça kütüphanesi, katmanlar ve renk.</p>
+              <a class="look-link" href="/drawing/">Çizim rehberini aç<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
         </div>
@@ -499,16 +571,59 @@
     </div>
   </section>
 
+  <section id="news" class="section news">
+    <div class="wrap">
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">05 — Günlük</p>
+          <a class="link-arrow" href="/news/">Tüm güncellemeler <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">Stüdyodan <em class="serif">notlar.</em></h2>
+          <p class="section-note">Sürümler, geliştirme günlükleri ve ara sıra küçük sapmalar.</p>
+        </div>
+      </header>
+
+      <div class="dispatch">
+        <div class="dispatch-stamp">
+          <span class="dispatch-label">Son sürüm</span>
+          <span class="dispatch-version">1.4.6</span>
+          <span class="dispatch-date"><time datetime="2026-12-13">13 Ara 2026</time> · GPL-3.0</span>
+        </div>
+        <div class="dispatch-body">
+          <p class="dispatch-tag">Sürüm notları</p>
+          <h3><a href="/news/release.html?tag=v1.4.6">Video referansları panoya geliyor.</a></h3>
+          <p>On video biçimini içe aktarın, kare kare inceleyin, hareketin içinde adım adım ilerleyin ve kareler yakalayın. Lansmandan bu yana en büyük güncelleme.</p>
+          <a class="link-arrow" href="/news/release.html?tag=v1.4.6">Sürüm notlarını oku <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="news-ledger">
+        <a class="news-row" href="https://roxsmb.itch.io/tailref/devlog/1859598/big-update-tailref-146-puts-video-on-the-reference-board" rel="noopener"><span class="news-row-meta"> <time datetime="2026-12-13">13 Ara 2026</time> <span class="news-tag">Geliştirme günlüğü</span> </span> <span class="news-row-main"> <strong>Büyük güncelleme: TailRef 1.4.6 videoyu referans panosuna taşıyor</strong> <span>Geliştirme günlüğü yeni oynatıcıyı, kare yakalama akışını ve güncellemenin referans toplama biçiminiz için ne anlama geldiğini anlatıyor.</span> </span> <span class="news-row-arrow" aria-hidden="true">↗</span></a>
+        <a class="news-row" href="/news/release.html?tag=v1.4.5"><span class="news-row-meta"> <time datetime="2026-12-08">8 Ara 2026</time> <span class="news-tag">Sürüm</span> </span> <span class="news-row-main"> <strong>TailRef Studio 1.4.5: ilk sürükleme çalışıyor</strong> <span>Poz düzeltmeleri, şeffaf 3D arka plan, daha iyi çizim kalıcılığı ve yerel simge sistemi.</span> </span> <span class="news-row-arrow" aria-hidden="true">→</span></a>
+        <a class="news-row" href="/news/tailref-studio-144-is-out-now-on-macos.html"><span class="news-row-meta"> <time datetime="2026-11-24">24 Kas 2026</time> <span class="news-tag">Sürüm</span> </span> <span class="news-row-main"> <strong>TailRef Studio 1.4.4 yayında — artık macOS'ta</strong> <span>Apple silicon ve Intel sürümleri geldi; çalışma alanı Windows ve Linux'takiyle aynı.</span> </span> <span class="news-row-arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
   <section id="download" class="section download">
     <div class="wrap">
-      <h2 class="section-title">TailRef'i indirin</h2>
-      <p class="section-sub">Sürüm <strong data-version="">1.4.6</strong> · ücretsiz, hesap gerekmez. <span class="os-hint" data-os-hint="" hidden></span></p>
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">06 — İndirme</p>
+          <p class="kicker" data-version="">v1.4.6</p>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">Onu <em class="serif">masanıza götürün.</em></h2>
+          <p class="section-note">Ücretsiz, hesap gerekmez. <span class="os-hint" data-os-hint="" hidden></span></p>
+        </div>
+      </header>
 
       <div class="os-grid">
         <article class="os-card" data-os="windows">
           <header class="os-head">
             <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.2L21 3v8.5h-9.4V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.6 0H21V21l-9.4-1.3v-7.2Z" /></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.2L21 3v8.5h-9.4V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.6 0H21V21l-9.4-1.3v-7.2Z" /></svg>
             </span>
             <div>
               <h3>Windows</h3>
@@ -522,7 +637,7 @@
         <article class="os-card" data-os="macos">
           <header class="os-head">
             <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.3 1.2 0 1.6-.7 3.1-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.7ZM14.2 5.4c.6-.8 1.1-1.9.9-3-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.9 1 .1 2-.5 2.7-1.3Z" /></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.3 1.2 0 1.6-.7 3.1-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.7ZM14.2 5.4c.6-.8 1.1-1.9.9-3-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.9 1 .1 2-.5 2.7-1.3Z" /></svg>
             </span>
             <div>
               <h3>macOS</h3>
@@ -536,7 +651,7 @@
         <article class="os-card" data-os="linux">
           <header class="os-head">
             <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 9.5 2.5 2.5L7 14.5" /><path d="M12.5 15H17" /></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 9.5 2.5 2.5L7 14.5" /><path d="M12.5 15H17" /></svg>
             </span>
             <div>
               <h3>Linux</h3>
@@ -573,61 +688,90 @@
     </div>
   </section>
 
-  <section id="foss" class="section section-soft foss">
+  <section id="foss" class="section foss">
     <div class="wrap">
-      <h2 class="section-title">Sonsuza dek ücretsiz ve açık kaynak</h2>
-      <p class="section-sub">TailRef, GPL-3.0-or-later lisansıyla sunulur ve geliştirme süreci herkese açıktır. Kullanın, inceleyin, değiştirin, onunla yaptığınız işleri yayınlayın — ticari olarak da.</p>
       <div class="foss-grid">
-        <div><h3>Hesap yok, telemetri yok</h3><p>İndirin ve çalışmaya başlayın. Arka planda hiçbir veri gönderilmez.</p></div>
-        <div><h3>Varsayılan olarak çevrimdışı</h3><p>Her şey yerel olarak çalışır; yalnızca isteğe bağlı referans panelleri ağı kullanır.</p></div>
-        <div><h3>Dosyalarınız sizin kalır</h3><p>Projeler, yedekleme ve kurtarma desteğiyle düz <code>.tail</code> dosyalarıdır.</p></div>
-        <div><h3>Kaynak kod GitHub'da</h3><p>Sorunlar, sürümler ve tüm geçmiş herkese açıktır.</p></div>
+        <div class="foss-head">
+          <p class="kicker">07 — Lisans</p>
+          <h2 class="section-title">Özgür yazılım,<br><em class="serif">bedava yazılım değil.</em></h2>
+          <p class="foss-lede">TailRef, GPL-3.0-or-later lisansıyla sunulur ve geliştirme süreci herkese açıktır. Kullanın, inceleyin, değiştirin, onunla yaptığınız işleri yayınlayın — ticari olarak da.</p>
+        </div>
+        <div class="foss-facts">
+          <div><h3>Hesap yok, telemetri yok</h3><p>İndirin ve çalışmaya başlayın. Arka planda hiçbir veri gönderilmez.</p></div>
+          <div><h3>Varsayılan olarak çevrimdışı</h3><p>Her şey yerel olarak çalışır; yalnızca isteğe bağlı referans panelleri ağı kullanır.</p></div>
+          <div><h3>Dosyalarınız sizin kalır</h3><p>Projeler, yedekleme ve kurtarma desteğiyle düz <code>.tail</code> dosyalarıdır.</p></div>
+          <div><h3>Kaynak kod GitHub'da</h3><p>Sorunlar, sürümler ve tüm geçmiş herkese açıktır.</p></div>
+        </div>
       </div>
       <p class="foss-cta"><a class="btn btn-ghost" href="https://github.com/Roxsmb/tailref" rel="noopener">Kaynağı görüntüle</a> <a class="btn btn-ghost" href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Lisansı oku</a></p>
     </div>
   </section>
 
   <section id="faq" class="section faq">
-    <div class="wrap">
-      <h2 class="section-title">Sorular</h2>
-      <details>
-        <summary>TailRef gerçekten ücretsiz mi?</summary>
-        <p>Evet. TailRef, GPL-3.0-or-later lisansıyla ücretsiz ve açık kaynaktır. Ücretli sürüm, abonelik veya hesap yok. Bağışlar isteğe bağlıdır.</p>
-      </details>
-      <details>
-        <summary>Çevrimdışı çalışır mı?</summary>
-        <p>Evet. Her şey kendi bilgisayarınızda çalışır ve projeler diskinizdeki düz <code>.tail</code> dosyalarıdır. Yalnızca isteğe bağlı ArtStation/Pinterest panelleri ve güncelleme kontrolleri interneti kullanır.</p>
-      </details>
-      <details>
-        <summary>Hangi biçimleri içe ve dışa aktarabilirim?</summary>
-        <p>Yaygın web ve baskı biçimlerindeki görseller ile Photoshop <code>.abr</code> fırça kütüphaneleri desteklenir. PNG, JPEG, WebP, AVIF, BMP, ICO veya PDF olarak dışa aktarın.</p>
-      </details>
-      <details>
-        <summary>Kendi 3D modellerimi kullanabilir miyim?</summary>
-        <p>Henüz değil. Yerleşik iki figürlü manken bugün poz çalışmalarının çoğunu karşılıyor; kendi FBX, GLTF/GLB ve OBJ dosyalarınızı yükleme özelliği şu anda geliştiriliyor ve bir güncellemeyle gelecek. Ne zaman yayınlanacağını görmek için <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">geliştirme günlüğünü</a> takip edin.</p>
-      </details>
-      <details>
-        <summary>Photoshop veya Clip Studio'nun yerini tutar mı?</summary>
-        <p>Hayır. TailRef, referans ve kaba taslak aşaması için tasarlandı: toplayın, notlar ekleyin, poz verin ve sonucu görsel ya da PDF olarak boyama uygulamanıza taşıyın.</p>
-      </details>
-      <details>
-        <summary>PureRef'ten farkı ne?</summary>
-        <p>İkisi de görsellerinizi tek bir tuvalde tutar ve boyama uygulamanızın üstünde kalır. TailRef bunlara referans üzerine çizimi, palet kartlarını ve aynı projede 3D pozlandırmayı ekler. Tek amaçlı küçük bir görsel panosu istiyorsanız PureRef daha hafif seçenek — ayrıntılar için <a href="/tr/pureref-alternative.html">tam karşılaştırmaya</a> göz atın.</p>
-      </details>
-      <details>
-        <summary>macOS ilk açılışta neden uyarıyor?</summary>
-        <p>Sürümler ad-hoc imzalıdır ancak Apple tarafından noter onaylı değildir. Uygulamaya bir kez sağ tıklayıp <em>Aç</em>'ı seçin; sonrasında normal şekilde açılır.</p>
-      </details>
-      <details>
-        <summary>Hata bildirimi veya özellik isteği için nereye başvurabilirim?</summary>
-        <p><a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a>'da bir sorun kaydı açın. Küçük bir örnekle yeniden üretip proje dosyasını eklemek, düzeltmeye ulaşmanın en hızlı yoludur.</p>
-      </details>
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="kicker">08 — Sorular</p>
+        <h2 class="section-title">Sorular,<br><em class="serif">yanıtlandı.</em></h2>
+        <p>Hâlâ merak mı ediyorsunuz? <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Bir sorun kaydı açın</a> veya <a href="https://github.com/Roxsmb/tailref" rel="noopener">kaynak kodu</a> okuyun.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>TailRef gerçekten ücretsiz mi?</summary>
+          <p>Evet. TailRef, GPL-3.0-or-later lisansıyla ücretsiz ve açık kaynaktır. Ücretli sürüm, abonelik veya hesap yok. Bağışlar isteğe bağlıdır.</p>
+        </details>
+        <details>
+          <summary>Video referansları içe aktarabilir miyim?</summary>
+          <p>Evet. MP4, M4V, MOV, WebM, MKV, AVI, WMV, FLV, MPEG ve 3GP dosyalarını menüden, sürükle-bırakla veya panoya yapıştırarak içe aktarın. Panoda tutabileceğiniz klip sayısında sınır yoktur ve her klip kare kare taranabilir, adımlanabilir ve incelenebilir.</p>
+        </details>
+        <details>
+          <summary>Bir klibi kare kare inceleyebilir miyim?</summary>
+          <p>Evet. Kare kare ilerleyin, ±1 veya ±5 saniye atlayın, hızı değiştirin, döngüye alın, sessize alın, %100'den %800'e yakınlaştırın ve geçerli kareyi PNG olarak panoya yakalayın. Herhangi bir kare poster yapılabilir.</p>
+        </details>
+        <details>
+          <summary>TailRef bir video düzenleyici mi?</summary>
+          <p>Hayır. TailRef referans toplamak ve incelemek için tasarlandı. Zaman çizelgesi, kırpma veya video dışa aktarma yoktur; görüntüleri kendi düzenleyicinizde kesip renklendirin, ardından kareleri veya klipleri TailRef'e getirin.</p>
+        </details>
+        <details>
+          <summary>Çevrimdışı çalışır mı?</summary>
+          <p>Evet. Her şey kendi bilgisayarınızda çalışır ve projeler diskinizdeki düz <code>.tail</code> dosyalarıdır. Yalnızca isteğe bağlı ArtStation/Pinterest panelleri ve güncelleme kontrolleri interneti kullanır.</p>
+        </details>
+        <details>
+          <summary>Hangi görsel biçimlerini içe ve dışa aktarabilirim?</summary>
+          <p>Yaygın web ve baskı biçimlerindeki görseller ile Photoshop <code>.abr</code> fırça kütüphaneleri desteklenir. PNG, JPEG, WebP, AVIF, BMP, ICO veya PDF olarak dışa aktarın.</p>
+        </details>
+        <details>
+          <summary>Kendi 3D modellerimi kullanabilir miyim?</summary>
+          <p>Henüz değil. Yerleşik iki figürlü manken bugün poz çalışmalarının çoğunu karşılıyor; kendi FBX, GLTF/GLB ve OBJ dosyalarınızı yükleme özelliği şu anda geliştiriliyor ve bir güncellemeyle gelecek. Ne zaman yayınlanacağını görmek için <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">geliştirme günlüğünü</a> takip edin.</p>
+        </details>
+        <details>
+          <summary>Photoshop veya Clip Studio'nun yerini tutar mı?</summary>
+          <p>Hayır. TailRef, referans ve kaba taslak aşaması için tasarlandı: toplayın, notlar ekleyin, poz verin ve sonucu görsel ya da PDF olarak boyama uygulamanıza taşıyın.</p>
+        </details>
+        <details>
+          <summary>PureRef'ten farkı ne?</summary>
+          <p>İkisi de görsellerinizi tek bir tuvalde tutar ve boyama uygulamanızın üstünde kalır. TailRef aynı projede video referansları, referans üzerine çizim, palet kartları ve 3D pozlandırma ekler. Küçük, tek amaçlı bir sabitleme panosu istiyorsanız PureRef daha hafif seçenektir — ayrıntılar için <a href="/tr/pureref-alternative.html">tam karşılaştırma</a> var.</p>
+        </details>
+        <details>
+          <summary>macOS ilk açılışta neden uyarıyor?</summary>
+          <p>Sürümler ad-hoc imzalıdır ancak Apple tarafından noter onaylı değildir. Uygulamaya bir kez sağ tıklayıp <em>Aç</em>'ı seçin; sonrasında normal şekilde açılır.</p>
+        </details>
+        <details>
+          <summary>Hata bildirimi veya özellik isteği için nereye başvurabilirim?</summary>
+          <p><a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a>'da bir sorun kaydı açın. Küçük bir örnekle yeniden üretip proje dosyasını eklemek, düzeltmeye ulaşmanın en hızlı yoludur.</p>
+        </details>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Topla. Çiz. Poz ver. Oynat.</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a class="brand brand-light" href="/tr/">
@@ -635,6 +779,7 @@
         <span class="brand-text">TailRef<em>Studio</em></span>
       </a>
       <p>Referanslarla çalışan sanatçılar için ücretsiz, açık kaynak bir çalışma alanı.</p>
+      <p class="foot-version">Sürüm <span data-version="">1.4.6</span> · GPL-3.0-or-later · Windows, macOS, Linux</p>
     </div>
 
     <nav class="foot-cols" aria-label="Alt bilgi">
@@ -649,8 +794,14 @@
         <h3>Topluluk</h3>
         <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io sayfası</a>
         <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Geliştirme günlüğü</a>
-        <a href="https://www.buymeacoffee.com/roxsmb" rel="noopener">Projeyi destekleyin</a>
+        <a href="/support/">Projeyi destekleyin</a>
         <a href="https://roxsmb.github.io" rel="noopener">Portfolyo</a>
+      </div>
+      <div>
+        <h3>Rehberler</h3>
+        <a href="/3d-pose/">3D Poz</a>
+        <a href="/reference-board/">Referans panosu</a>
+        <a href="/drawing/">Çizim</a>
       </div>
       <div>
         <h3>Proje</h3>
@@ -659,7 +810,9 @@
         <a href="/tr/pureref-alternative.html">PureRef ile karşılaştır</a>
         <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Lisans</a>
         <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Belgeler</a>
-      <a href="/stats/">İstatistikler</a><a href="/privacy.html">Gizlilik</a></div>
+        <a href="/stats/">İstatistikler</a>
+        <a href="/privacy.html">Gizlilik</a>
+      </div>
     </nav>
   </div>
 

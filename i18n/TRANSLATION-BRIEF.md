@@ -7,13 +7,41 @@ precise, friendly, no hype, no exclamation marks.
 
 ## Files
 
-- Source units: `i18n/en-units-debug.json` — 146 objects with `tag`, `cls`,
-  `inner` (English HTML), `text` (plain English).
-- English strings and metadata: `i18n/en.json`.
+- English source: `index.html` at the repo root. It is the design and copy
+  source for every locale: section order, images, video, links and layout all
+  come from this file.
+- Locale file: `i18n/<code>.json`.
+- Build: `node scripts/build-i18n.mjs` writes `<locale>/index.html` from the
+  English page. The English page itself is skipped so it is never overwritten.
 - App terms already used by the desktop app (authoritative for terminology):
   `C:\Users\namel\OneDrive\Belgeler\Varsayılan Proje\Tailref_New\locales\*.json`
   (use the file for your language when it exists).
 - Write your result to the exact path you were given, as UTF-8 JSON.
+
+## How strings work
+
+Each locale has a `strings` object. The key is the exact English inner HTML of
+one text unit; the value is the translated inner HTML.
+
+```json
+"strings": {
+  "Collect. Draw. Pose.": "Topla. Çiz. Poz ver.",
+  "<span class=\"hero-line\">Collect. Draw. Pose.</span> <span class=\"hero-line serif\">Press play.</span>": "<span class=\"hero-line\">Topla. Çiz. Poz ver.</span> <span class=\"hero-line serif\">Oynat.</span>"
+}
+```
+
+- A unit is a heading, paragraph, list item, caption, button or link whose
+  content has no block-level child. The build walks the English page and
+  collects these units; the list currently has 197 unique strings.
+- Keys use the exact `innerHTML` with whitespace collapsed to single spaces and
+  trimmed. Copy a key from the generated warning or from a small script rather
+  than retyping it.
+- If a key is missing, that unit stays in English and the build reports
+  `N untranslated string(s), kept in English`. New copy is never
+  machine-translated: add a key only when a human has translated it.
+- If English copy changes, its old key stops matching. Add the new translation,
+  then remove the stale key if it no longer appears on the page.
+- Do not edit the generated `<locale>/index.html` files by hand. Rebuild them.
 
 ## Output shape
 
@@ -40,6 +68,7 @@ precise, friendly, no hype, no exclamation marks.
     "mainNav": "...",
     "sourceCode": "...",
     "supportLabel": "...",
+    "support": "...",
     "languageLabel": "Language: <your language name>",
     "downloadWindows": "...",
     "downloadMacos": "...",
@@ -49,12 +78,12 @@ precise, friendly, no hype, no exclamation marks.
     "linux": "Linux",
     "osHint": "... {os} ..."
   },
-  "units": ["...", "..."]
+  "strings": {
+    "English inner HTML": "translated inner HTML"
+  }
 }
 ```
 
-- `units` MUST contain exactly 146 strings, in the same order as
-  `en-units-debug.json`. Each string replaces the English `inner` HTML.
 - `ui.osHint` must contain the literal placeholder `{os}`.
 - `ui.windows`, `ui.macos`, `ui.linux` are displayed after "Your system:"; use
   the normal platform names in your language (Windows/macOS/Linux usually stay).
@@ -79,15 +108,15 @@ precise, friendly, no hype, no exclamation marks.
 - Translate only human-readable text. Keep every HTML tag, attribute, class,
   `href`, `src`, `data-*`, `id`, `width`, `height`, `aria-hidden` and entity
   exactly as it is.
-- Keep inline elements such as `<a>`, `<strong>`, `<em>`, `<code>`, `<span>`
-  in the same place and with the same attributes. You may move the surrounding
+- Keep inline elements such as `<a>`, `<strong>`, `<em>`, `<code>`, `<span>` in
+  the same place and with the same attributes. You may move the surrounding
   words, but never drop a link or a `<span class="sr-only">`.
 - Keep product names: TailRef, TailRef Studio, Windows, macOS, Linux, GitHub,
   itch.io, Photoshop, ArtStation, Pinterest, PureRef, GPL-3.0, AppImage, deb,
   rpm, PNG, JPEG, WebP, AVIF, BMP, ICO, PDF, FBX, GLTF, GLB, OBJ, WebGL.
 - Keep file names and technical tokens unchanged: `.tail`, `.abr`,
-  `Windows-TailRef-...`, `SHA-256`, version numbers, sizes such as `121 MB`.
-- Keep the arrow entity/character in "Download TailRef →".
+  `Windows-TailRef-...`, `SHA-256`, version numbers, sizes such as `163 MB`.
+- Keep the arrow character in "Download TailRef →".
 - Do not add or remove list items, headings or buttons.
 - Use typographic punctuation natural to your language (e.g. « » in French,
   „ “ in German, 、。 in Japanese/Chinese) inside text. Do not change HTML.
@@ -120,13 +149,10 @@ that market actually search for.
 
 ## Validate before finishing
 
-Run a quick check in Node (adjust the path):
-
-```js
-const d = require("./i18n/xx.json");
-console.log(d.units.length); // must print 146
-console.log(new Set(d.units).size); // should be close to 146
+```sh
+node scripts/build-i18n.mjs
 ```
 
-If a unit is identical to English only because it is a proper noun or code,
-that is fine. Do not leave whole sentences in English.
+Every locale should print `built <code>` without a following
+`untranslated string(s), kept in English` line. Then check the generated page
+at `http://127.0.0.1:8777/<locale>/` on desktop and mobile widths.

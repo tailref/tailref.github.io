@@ -7,9 +7,9 @@
 <meta name="description" content="無料・オープンソースのリファレンスボード兼画像ビューアー。画像を貼り、上から描き、3Dマネキンでポーズ。Windows・macOS・Linux対応。">
 <link rel="canonical" href="https://tailref.github.io/ja/"><link href="https://tailref.github.io/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/" hreflang="x-default" rel="alternate">
 
-
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#fcfbf8">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
 <meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
 <meta name="author" content="Emre Melik Nameli">
 <meta name="color-scheme" content="light">
@@ -22,21 +22,28 @@
 <meta property="og:title" content="アーティストのためのリファレンスボード — TailRef Studio">
 <meta property="og:description" content="画像を集め、筆圧インクで上から描き、3Dマネキンでポーズ。無料・オープンソース、Windows・macOS・Linux。">
 <meta property="og:url" content="https://tailref.github.io/ja/">
-<meta property="og:image" content="https://tailref.github.io/assets/og.png">
+<meta property="og:image" content="https://tailref.github.io/assets/og-video.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="リファレンスボード、パレット、3Dポーズが並ぶTailRef Studioの画面">
+<meta property="og:video" content="https://tailref.github.io/assets/video-board.mp4">
+<meta property="og:video:secure_url" content="https://tailref.github.io/assets/video-board.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="リファレンスボード＆3Dポーズ — TailRef Studio">
 <meta name="twitter:description" content="無料・オープンソースの資料ボード。画像に直接描け、3Dマネキンでポーズも取れます。">
-<meta name="twitter:image" content="https://tailref.github.io/assets/og.png">
+<meta name="twitter:image" content="https://tailref.github.io/assets/og-video.png">
 <meta name="twitter:image:alt" content="パレットと3Dポーズを表示したTailRef Studioのリファレンスボード">
 
 <link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
 <link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/assets/fonts/instrument-serif-latin-italic.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" as="image" href="/assets/video-board-poster.webp" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/assets/hero.webp" type="image/webp" fetchpriority="high">
 
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -99,7 +106,7 @@
       "description": "TailRef Studioは、画像を無限ボードに集め、その上に筆圧対応のインクで描き、3Dマネキンでポーズを取るまでを1つのプロジェクトにまとめます。",
       "keywords": "リファレンスボード, 資料 画像 管理, 画像ビューアー, お絵かき 資料, ポーズ 参考, PureRef 代替, イラスト 参考資料, 3D ポーズ",
       "datePublished": "2026-11-21",
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-12-14",
       "inLanguage": "ja",
       "softwareRequirements": "Windows 10/11 x64, macOS 12 or newer, or Linux x86_64 with GTK 3 and OpenGL",
       "memoryRequirements": "8 GB RAM recommended",
@@ -113,10 +120,11 @@
         "オフラインで動作。プロジェクトはシンプルな.tailファイル"
       ],
       "screenshot": [
-        "https://tailref.github.io/assets/board.jpg",
-        "https://tailref.github.io/assets/draw.jpg",
-        "https://tailref.github.io/assets/pose.jpg",
-        "https://tailref.github.io/assets/editor.jpg"
+        "https://tailref.github.io/assets/video-references.webp",
+        "https://tailref.github.io/assets/board.webp",
+        "https://tailref.github.io/assets/draw.webp",
+        "https://tailref.github.io/assets/pose.webp",
+        "https://tailref.github.io/assets/editor.webp"
       ],
       "author": {
         "@id": "https://tailref.github.io/#organization"
@@ -128,6 +136,22 @@
         "https://github.com/Roxsmb/tailref",
         "https://roxsmb.itch.io/tailref"
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://tailref.github.io/#video-board",
+      "name": "Video references playing on one TailRef board",
+      "description": "A screen recording of TailRef Studio 1.4.6: video clips arranged on one reference board, playing together.",
+      "thumbnailUrl": [
+        "https://tailref.github.io/assets/video-board-poster.webp"
+      ],
+      "uploadDate": "2026-12-14",
+      "duration": "PT5S",
+      "contentUrl": "https://tailref.github.io/assets/video-board.mp4",
+      "encodingFormat": "video/mp4",
+      "width": 1280,
+      "height": 720,
+      "inLanguage": "ja"
     },
     {
       "@type": "FAQPage",
@@ -143,6 +167,30 @@
         },
         {
           "@type": "Question",
+          "name": "動画リファレンスをインポートできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。MP4、M4V、MOV、WebM、MKV、AVI、WMV、FLV、MPEG、3GPファイルをメニュー、ドラッグ＆ドロップ、またはクリップボードから貼り付けてインポートできます。ボードに保持できるクリップ数に制限はなく、各クリップはシーク、ステップ、フレーム単位の観察ができます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "クリップをフレーム単位で観察できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。フレーム単位で進み、±1秒または±5秒ジャンプし、速度変更、ループ、ミュート、100%から800%のズームができ、現在のフレームをPNGとしてボードにキャプチャできます。任意のフレームをポスターに設定できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "TailRefは動画編集ソフトですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。TailRefはリファレンスを集めて観察するために作られています。タイムライン、トリミング、動画書き出しはありません。編集ソフトで素材をカットしグレーディングしてから、静止画やクリップをTailRefに持ち込んでください。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "オフラインで使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -151,7 +199,7 @@
         },
         {
           "@type": "Question",
-          "name": "どの形式を読み込み・書き出しできますか？",
+          "name": "画像形式は何をインポート・エクスポートできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "一般的なWeb・印刷用画像形式とPhotoshop .abrブラシライブラリに対応。PNG、JPEG、WebP、AVIF、BMP、ICO、PDFで書き出せます。"
@@ -178,7 +226,7 @@
           "name": "PureRefとの違いは？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "どちらも画像を1つのキャンバスにまとめ、ペイントアプリの上に表示します。TailRefは資料への描画、パレットカード、3Dポーズを同じプロジェクトに追加します。小さな単機能のピンボードが欲しいならPureRefの方が軽量です。詳しくは比較ページをご覧ください。"
+            "text": "どちらも画像をひとつのキャンバスに保ち、ペイントアプリの上に表示されます。TailRefは同じプロジェクトに動画リファレンス、リファレンス上への描画、パレットカード、3Dポーズを追加します。小さな単目的のピンボードが欲しいならPureRefが軽い選択です — 詳細は完全比較をご覧ください。"
           }
         },
         {
@@ -206,6 +254,17 @@
 <body>
 <a class="skip-link" href="#main">コンテンツへスキップ</a>
 
+<aside class="support-band" data-support-strip="" aria-label="Support TailRef">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRefは誰でも無料です。</strong><span>サブスクリプションも広告もありません。仕事に役立つなら、開発を支援できます。</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">プロジェクトを支援 <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">後で通知</button>
+  </div>
+</aside>
+
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="/ja/">
@@ -213,15 +272,15 @@
       <span class="brand-text">TailRef<em>Studio</em></span>
     </a>
 
-          <button class="nav-btn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
-      </button>
+    <button class="nav-btn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
     <nav class="site-nav" id="site-nav" aria-label="メイン">
-      <a href="#features">機能</a>
-      <a href="#screens">スクリーンショット</a>
+      <a href="#features">アプリ</a>
+      <a href="#motion">モーション</a>
+      <a href="#screens">スクリーン</a>
       <a href="#news">ニュース</a>
       <a href="#download">ダウンロード</a>
-      <a href="#faq">FAQ</a>
     </nav>
 
     <div class="head-actions">
@@ -232,206 +291,219 @@
       </details>
       <!-- lang-switch:end -->
       <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="GitHubのソースコード">
-        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
       </a>
-      <a class="head-link head-link-text" href="https://roxsmb.itch.io/tailref" rel="noopener" data-track="outbound/itch">itch.io</a>
-            <a class="head-link head-link-support" href="https://www.buymeacoffee.com/roxsmb" rel="noopener" data-track="outbound/support" aria-label="TailRefを支援 — Buy Me a Coffee">
+      <a class="head-link head-link-support" href="/support/" aria-label="TailRefを支援 — Buy Me a Coffee">
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
         <span class="support-text">支援</span>
       </a>
-      <a class="btn btn-sm" href="#download" data-primary-download="">ダウンロード</a>
+      <a class="btn btn-sm head-download" href="#download">ダウンロード</a>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap hero-copy">
-      <p class="eyebrow">無料・オープンソース · Windows、macOS、Linux</p>
-      <h1>集める。描く。ポーズを取る。<span>ひとつのリファレンスボードで。</span></h1>
-      <p class="lede">アーティストのための無料オープンソース作業環境。すべての資料を無限ボードに置き、筆圧対応のインクで上から描き、3Dマネキンでポーズを決められます。すべて自分のマシン上で。</p>
-
-      <div class="hero-cta">
-        <a class="btn btn-lg" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.6/Windows-TailRef-1.4.6-Setup.exe" data-primary-download="" data-os-label="" data-track="download/hero">Windows版をダウンロード</a>
-        <a class="btn btn-lg btn-ghost" href="#download">すべてのダウンロード</a>
+  <section class="hero hero-editorial">
+    <div class="wrap">
+      <div class="hero-topline">
+        <p class="kicker"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span> 無料・オープンソース · v1.4.6</p>
+        <p class="kicker">Windows · macOS · Linux</p>
       </div>
 
-      <p class="hero-meta">バージョン <strong data-version="">1.4.6</strong> <span class="dot" aria-hidden="true"></span> <span data-os-size="">163 MB</span> <span class="dot" aria-hidden="true"></span> GPL-3.0 <span class="dot" aria-hidden="true"></span> アカウント不要</p>
+      <h1 class="hero-title"><span class="hero-line">集める。描く。ポーズを取る。</span> <span class="hero-line serif">再生する。</span></h1>
+
+      <div class="hero-lower">
+        <p class="lede">動画を組み込んだアーティスト向けのリファレンスボード。画像とクリップを無限のキャンバスにピン留めし、筆圧対応のインクで上から描き、3Dでポーズをブロックできます。すべて自分のマシン上で。</p>
+        <div class="hero-actions">
+          <a class="btn btn-lg" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.6/Windows-TailRef-1.4.6-Setup.exe" data-primary-download="" data-os-label="" data-track="download/hero">Windows版をダウンロード</a>
+          <a class="link-arrow" href="#download">すべてのダウンロード <span aria-hidden="true">→</span></a>
+          <p class="hero-meta">バージョン <strong data-version="">1.4.6</strong> <span class="dot" aria-hidden="true"></span> <span data-os-size="">163 MB</span> <span class="dot" aria-hidden="true"></span> GPL-3.0 <span class="dot" aria-hidden="true"></span> アカウント不要</p>
+        </div>
+      </div>
+
+      <figure class="hero-plate">
+        <div class="plate-head">
+          <span class="plate-live">ボード 01 · 動画</span>
+          <span>TailRef Studio 1.4.6</span>
+        </div>
+        <div class="hero-video is-paused">
+          <video data-hero-video="" muted loop playsinline preload="metadata" poster="/assets/video-board-poster.webp" width="1280" height="720" aria-label="Screen recording of video references playing on one TailRef board">
+            <source src="/assets/video-board.mp4" type="video/mp4">
+          </video>
+          <button class="video-toggle" type="button" data-video-toggle="" aria-label="Play the video">
+            <svg class="icon-pause" viewBox="0 0 12 12" width="11" height="11" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="3.2" height="10" /><rect x="7.8" y="1" width="3.2" height="10" /></svg>
+            <svg class="icon-play" viewBox="0 0 12 12" width="11" height="11" fill="currentColor" aria-hidden="true"><path d="M2.2 1.1v9.8L10.6 6 2.2 1.1Z" /></svg>
+            <span data-video-label="">再生</span>
+          </button>
+        </div>
+        <figcaption class="plate-foot"><span>必要なだけクリップをインポート。フレーム単位で観察できます。</span> <span class="mono">00:05 · ループ</span></figcaption>
+      </figure>
     </div>
-
-    <figure class="hero-shot">
-      <div class="wrap">
-        <picture><source srcset="/assets/hero.webp" type="image/webp"><img src="/assets/hero.png" width="1600" height="878" alt="The TailRef Studio workspace: a reference board with palettes, 3D poses, a selection panel and a pomodoro timer" fetchpriority="high" decoding="async"></picture>
-      </div>
-    </figure>
   </section>
 
-  <section class="pillars" aria-label="TailRefでできること">
-    <div class="wrap pillars-grid">
-      <div class="pillar">
-        <h2>集める</h2>
-        <p>画像を無限ボードにドロップし、グループ化し、パレットを抽出し、資料のそばにメモを残せます。</p>
+  <section class="spec-strip" aria-label="Video reference capabilities">
+    <div class="wrap spec-grid">
+      <div><span class="spec-label">動画のインポート</span><strong>無制限</strong></div>
+      <div><span class="spec-label">再生速度</span><strong>0.25–2×</strong></div>
+      <div><span class="spec-label">動画形式</span><strong>10</strong></div>
+      <div><span class="spec-label">デスクトップ対応</span><strong>3</strong></div>
+    </div>
+  </section>
+
+  <section id="motion" class="motion">
+    <div class="wrap">
+      <div class="motion-top">
+        <p class="kicker">01 — モーション</p>
+        <p class="kicker">動画リファレンス · 1.4.6の新機能</p>
       </div>
-      <div class="pillar">
-        <h2>描く</h2>
-        <p>レイヤー、マスク、描画モード、Photoshop <code>.abr</code> ブラシに対応した筆圧インクエンジン。画像の上に直接トレースできます。</p>
-      </div>
-      <div class="pillar">
-        <h2>ポーズ</h2>
-        <p>内蔵マネキンでポーズを決め、ライティングを整え、レンダーをボードに取り込みます。</p>
+
+      <div class="motion-grid">
+        <div class="motion-copy">
+          <h2>動きを観察する、<br><em class="serif">静止画だけでなく。</em></h2>
+          <p class="motion-intro">動画はボードの正式なアイテムになりました。画像をドロップするのと同じようにクリップを投入し、リファレンスの隣に並べ、別ウィンドウを開かずに再生できます。いくつでもインポートでき、ボードがすべて保持します。</p>
+
+          <ul class="motion-list">
+            <li><span>再生</span>再生、一時停止、シーク、ループ、ミュート、音量と速度の変更。</li>
+            <li><span>観察</span>フレーム単位で進む、±1秒または±5秒ジャンプ、800%までズーム、パン。</li>
+            <li><span>キャプチャ</span>現在のフレームをPNGとしてボードに送る、または任意のフレームをポスターに設定。</li>
+          </ul>
+
+          <p class="motion-formats"><span>対応</span> MP4 · M4V · MOV · WebM · MKV · AVI · WMV · FLV · MPEG · 3GP</p>
+          <p class="motion-note">再生中の各クリップには専用のコントロールバーがあります。リファレンスでいっぱいのボードを保ち、観察するものを開いてください。TailRefは動画編集ソフトではありません — 描く前にクリップを観察する場所です。</p>
+
+          <div class="motion-cta">
+            <a class="btn btn-light" href="https://github.com/Roxsmb/tailref/releases/download/v1.4.6/Windows-TailRef-1.4.6-Setup.exe" data-primary-download="" data-os-label="" data-track="download/motion">TailRefをダウンロード</a>
+            <a class="link-arrow" href="#faq">動画の質問 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <figure class="motion-figure">
+          <div class="motion-shot">
+            <img src="/assets/video-references.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Video clips arranged in a grid on a TailRef reference board">
+          </div>
+          <figcaption><span>FIG. 01</span> ボード上の動画。TailRef Studio 1.4.6で撮影。</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
   <section id="what-is" class="section intro">
-    <div class="wrap intro-grid">
-      <div class="intro-copy">
-        <p class="eyebrow">TailRef Studioとは？</p>
-        <h2 class="section-title">リファレンスボード、描画アプリ、3Dポーズツールを1つのウィンドウに</h2>
-        <p>TailRef Studioは、資料を見ながら制作するアーティスト向けの無料オープンソースデスクトップアプリです。画像フォルダ、ムードボードサイト、ペイントアプリ、別々のポーズツールを行き来する代わりに、すべてを自分のマシン上の1つの<code>.tail</code>プロジェクトにまとめます。</p>
-        <p>画像を無限のリファレンスボードに集め、筆圧ブラシで直接トレースや書き込みを行い、内蔵の3Dマネキンでポーズを決めます。資料ができたら画像またはPDFとしてペイントアプリへ書き出すか、TailRefで描き続けられます。</p>
-        <p>Windows、macOS、Linuxで動作し、アカウント不要、テレメトリーも送信しません。全ソースはGPL-3.0-or-laterで<a href="https://github.com/Roxsmb/tailref" rel="noopener">GitHub</a>に公開しています。</p>
+    <div class="wrap">
+      <div class="intro-grid">
+        <div class="intro-head">
+          <p class="kicker">02 — ワークスペース</p>
+          <h2 class="section-title">リファレンスの流れ全体を<em class="serif">ひとつのウィンドウで。</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p class="standfirst">TailRef Studioは、リファレンスを使って制作するアーティスト向けの、無料・オープンソースのデスクトップアプリです。</p>
+          <p>画像フォルダ、ムードボードサイト、ペイントアプリ、別のポーズツールを行き来する代わりに、すべてを自分のマシン上のひとつの<code>.tail</code>プロジェクトにまとめます。</p>
+          <p>画像と動画を無限のボードに集め、筆圧対応のブラシで直接トレースや注釈を入れ、内蔵の3Dマネキンでポーズをブロックします。リファレンスができたら、画像またはPDFとしてペイントアプリに書き出すか、TailRefで描き続けられます。</p>
+          <p>Windows、macOS、Linuxで動作し、アカウント不要、テレメトリーも送信しません。全ソースはGPL-3.0-or-laterで<a href="https://github.com/Roxsmb/tailref" rel="noopener">GitHub</a>に公開しています。</p>
+        </div>
       </div>
-      <aside class="intro-side">
-        <h3>こんな人に</h3>
-        <ul class="intro-list">
-          <li><strong>イラストレーター</strong>：制作前に資料を集める</li>
-          <li><strong>コンセプトアーティスト</strong>：ポーズとライティングを素早く固める</li>
-          <li><strong>コミック・マンガ家</strong>：コマの一貫性を保つ</li>
-          <li><strong>学生</strong>：写真資料から人体を学ぶ</li>
-          <li><strong>趣味で描く人</strong>：5つのアプリより無料の1つを選びたい</li>
+
+      <div class="intro-roles">
+        <p class="kicker">こんな人に</p>
+        <ul>
+          <li>イラストレーター</li>
+          <li>コンセプトアーティスト</li>
+          <li>コミック・マンガ家</li>
+          <li>学生</li>
+          <li>趣味の制作者</li>
         </ul>
         <a class="link-arrow" href="#download">TailRefをダウンロード <span aria-hidden="true">→</span></a>
-      </aside>
-    </div>
-  </section>
-
-  <section id="news" class="section news">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">ニュース</h2>
-        <a class="btn btn-outline" href="/news/">すべての更新を見る</a>
-      </div>
-
-      <div class="news-grid" data-news-list="" data-news-base="/news/" data-news-limit="4" data-news-feed="/news.json">
-        <article class="news-card" data-date="2026-11-24">
-          <h3><a href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">TailRefがブラウザで遊べるようになりました</a></h3>
-          <p class="news-date">2026年11月24日</p>
-          <p class="news-excerpt">インストール不要でTailRefを試せます。itch.ioページの<em>Run tool</em>を押すと、ワークスペースがブラウザで開きます。資料をドロップし、ボードを整え、描けます。</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-is-now-playable-in-your-browser.html" rel="noopener">続きを読む<span class="sr-only">: TailRefがブラウザで遊べるようになりました</span></a>
-        </article>
-
-        <article class="news-card" data-release="1.4.4" data-date="2026-11-24">
-          <h3><a href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">TailRef Studio 1.4.4公開 — macOSに対応</a></h3>
-          <p class="news-date">2026年11月24日</p>
-          <p class="news-excerpt">WindowsやLinuxと同じワークスペースが、Apple siliconとIntelのビルドで登場。資料を集め、上から描き、3Dモデルのポーズを1つのウィンドウで。</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-144-is-out-now-on-macos.html" rel="noopener">続きを読む<span class="sr-only">: TailRef Studio 1.4.4公開 — macOSに対応</span></a>
-        </article>
-
-        <article class="news-card" data-release="1.4.3" data-date="2026-11-23">
-          <h3><a href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">TailRef Studio 1.4.3公開 — Linuxに対応</a></h3>
-          <p class="news-date">2026年11月23日</p>
-          <p class="news-excerpt">AppImage、deb、rpmビルドが登場。リファレンスボード、インクエンジン、3DポーズツールはWindowsと同じようにLinuxで動作します。</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-143-is-out-now-on-linux.html" rel="noopener">続きを読む<span class="sr-only">: TailRef Studio 1.4.3公開 — Linuxに対応</span></a>
-        </article>
-
-        <article class="news-card" data-release="1.4.2" data-date="2026-11-21">
-          <h3><a href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">TailRef Studio 1.4.2公開 — 自動更新に対応</a></h3>
-          <p class="news-date">2026年11月21日</p>
-          <p class="news-excerpt">TailRefがitch.ioに登場。アプリ内アップデーターにより、インストーラーを探さずに新バージョンへ更新できます。無料・オープンソース、アカウント不要。</p>
-          <a class="btn btn-outline btn-xs" href="/news/tailref-studio-142-is-out-and-it-updates-itself-now.html" rel="noopener">続きを読む<span class="sr-only">: TailRef Studio 1.4.2公開 — 自動更新に対応</span></a>
-        </article>
       </div>
     </div>
   </section>
 
-  <section id="features" class="section">
+  <section id="features" class="section doors">
     <div class="wrap">
-      <h2 class="section-title">すべてを1つのプロジェクトに</h2>
-      <p class="section-sub">画像ビューアー、ムードボード、描画アプリ、ポーズツールの間でAlt+Tabを繰り返す必要はありません。</p>
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">03 — アプリの内部</p>
+          <p class="kicker">3つのガイド · すべてのパネル</p>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">同じワークスペースへ<em class="serif">3つの扉。</em></h2>
+          <p class="section-note">説明してほしい部分を選んでください。各ガイドはひとつの部屋を取り上げ、すべてのパネルを開き、各コントロールの働きを平易な言葉で示します。</p>
+        </div>
+      </header>
 
-      <article class="feature">
-        <div class="feature-media">
-          <picture><source srcset="/assets/board.webp" type="image/webp"><img src="/assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images, colour palettes and selected images" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>リファレンスボード</h3>
-          <p>集めるために作られた無限キャンバス。ファイルをドラッグし、並べ、グループ化し、動かしたくないものをロック。画像からパレットを直接読み取れます。</p>
-          <ul class="checks">
-            <li>グループ、メモ、テキスト付きの無限ボード</li>
-            <li>あらゆる画像からパレットを抽出</li>
-            <li>サンドボックス内のArtStation・Pinterestパネル</li>
+      <div class="doors-grid">
+        <a class="door" href="/3d-pose/">
+          <span class="door-head">
+            <span class="door-index">01</span>
+            <span class="door-arrow" aria-hidden="true">↗</span>
+          </span>
+          <h3 class="door-name">3Dポーズ</h3>
+          <p class="door-title">あらゆる角度から<em class="serif">ポーズを取らせる。</em></p>
+          <p class="door-text">2体のマネキンを人形のように動かし、カメラを周回させ、ライトを設定し、必要なパスをキャプチャします。</p>
+          <ul class="door-list">
+            <li>IK付き2体マネキン</li>
+            <li>カメラ、レンズ、5つのビュー</li>
+            <li>キー、フィル、リムライト</li>
+            <li>Beauty、アルファ、深度、ノーマル、ワイヤー</li>
           </ul>
-        </div>
-      </article>
+          <span class="door-link">3Dガイドを開く <span class="door-link-arrow" aria-hidden="true">→</span></span>
+        </a>
 
-      <article class="feature reverse">
-        <div class="feature-media">
-          <picture><source srcset="/assets/draw.webp" type="image/webp"><img src="/assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference image with the brush engine and the FX stack" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>資料の上に描く</h3>
-          <p>レイヤー、マスク、描画モード、手ブレ補正を備えた筆圧インクエンジン。画像の上でトレース、ペイント、書き込みができ、使い慣れたPhotoshopブラシも持ち込めます。</p>
-          <ul class="checks">
-            <li>レイヤー、マスク、描画モード、手ブレ補正</li>
-            <li><code>.abr</code>ブラシライブラリの読み込みと書き出し</li>
-            <li>ブラシごとのプリセットを備えたネイティブブラシエディター</li>
+        <a class="door" href="/reference-board/">
+          <span class="door-head">
+            <span class="door-index">02</span>
+            <span class="door-arrow" aria-hidden="true">↗</span>
+          </span>
+          <h3 class="door-name">リファレンス</h3>
+          <p class="door-title">すべてを<em class="serif">一か所に集める。</em></p>
+          <p class="door-text">画像と動画をひとつの果てしないボードに保ち、ArtStationやPinterestから作品を取り込み、画像から直接パレットを読み取ります。</p>
+          <ul class="door-list">
+            <li>無限ボード、グループ、ノート</li>
+            <li>ArtStation・Pinterestパネル</li>
+            <li>任意の画像からパレットカード</li>
+            <li>動画の無制限インポート、フレーム単位</li>
           </ul>
-        </div>
-      </article>
+          <span class="door-link">リファレンスガイドを開く <span class="door-link-arrow" aria-hidden="true">→</span></span>
+        </a>
 
-      <article class="feature">
-        <div class="feature-media">
-          <picture><source srcset="/assets/pose.webp" type="image/webp"><img src="/assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="Posing a 3D mannequin and capturing renders to the reference board" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>3Dでポーズ</h3>
-          <p>内蔵の2体マネキンから始め、ライティングとHDR環境を設定し、必要なパスをボードへ直接取り込みます。</p>
-          <ul class="checks">
-            <li>ポーズ可能な内蔵2体マネキン</li>
-            <li>IK、ギズモ、ライティング、HDR環境</li>
-            <li>8Kまでのビューティ、アルファ、深度、ノーマル、ワイヤーフレームパス</li>
-            <li>カスタムモデルの読み込み <span class="soon">開発中</span></li>
+        <a class="door" href="/drawing/">
+          <span class="door-head">
+            <span class="door-index">03</span>
+            <span class="door-arrow" aria-hidden="true">↗</span>
+          </span>
+          <h3 class="door-name">ドローイング</h3>
+          <p class="door-title"><em class="serif">リファレンスそのものに描く。</em></p>
+          <p class="door-text">レイヤー、筆圧対応ブラシ、自分のPhotoshopブラシ、エフェクト、写真グレーディング — すべて同じウィンドウで。</p>
+          <ul class="door-list">
+            <li>レイヤー、マスク、ブレンドモード</li>
+            <li>ブラシパックとブラシエディター</li>
+            <li>Photoshop <code>.abr</code>のインポートとエクスポート</li>
+            <li>FXスタック、写真グレーディング、書き出し</li>
           </ul>
-        </div>
-      </article>
-
-      <article class="feature reverse">
-        <div class="feature-media">
-          <picture><source srcset="/assets/editor.webp" type="image/webp"><img src="/assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor with crop, resize and adjustment tools" decoding="async"></picture>
-        </div>
-        <div class="feature-copy">
-          <h3>その場でグレーディングと編集</h3>
-          <p>複数の資料を選び、彩度、明るさ、コントラスト、暖かさ、回転、反転、トリミングのプリセットでまとめて調整。非破壊FXスタックとビフォーアフター表示付き。</p>
-          <ul class="checks">
-            <li>選択範囲全体の一括グレーディング</li>
-            <li>プリセット付き非破壊FXスタック</li>
-            <li>アプリを離れずにトリミング、リサイズ、書き出し</li>
-          </ul>
-        </div>
-      </article>
+          <span class="door-link">ドローイングガイドを開く <span class="door-link-arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section id="screens" class="section section-soft">
+  <section id="screens" class="section screens">
     <div class="wrap">
-      <h2 class="section-title">中を覗いてみる</h2>
-      <p class="section-sub">モックアップではなく、アプリから撮影。</p>
-      <div class="look" data-look="" data-en-only="" lang="en">
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">04 — キャプチャ</p>
+          <p class="kicker">モックアップなし</p>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">内部を<em class="serif">のぞく。</em></h2>
+          <p class="section-note">すべてのフレームは実際に動くアプリからのキャプチャです。2つのループは録画どおりに再生されます — モックアップも合成もありません。</p>
+        </div>
+      </header>
+
+      <div class="look" data-look="">
         <div class="look-index" role="tablist" aria-label="Chapters inside TailRef Studio">
-          <button class="look-tab" type="button" role="tab" id="look-tab-1" aria-controls="look-panel-1" aria-selected="true" data-look-tab="">
-            <span class="look-tab-no">01</span><span class="look-tab-name">3D pose</span>
-          </button>
-          <button class="look-tab" type="button" role="tab" id="look-tab-2" aria-controls="look-panel-2" aria-selected="false" tabindex="-1" data-look-tab="">
-            <span class="look-tab-no">02</span><span class="look-tab-name">FX stack</span>
-          </button>
-          <button class="look-tab" type="button" role="tab" id="look-tab-3" aria-controls="look-panel-3" aria-selected="false" tabindex="-1" data-look-tab="">
-            <span class="look-tab-no">03</span><span class="look-tab-name">Reference board</span>
-          </button>
-          <button class="look-tab" type="button" role="tab" id="look-tab-4" aria-controls="look-panel-4" aria-selected="false" tabindex="-1" data-look-tab="">
-            <span class="look-tab-no">04</span><span class="look-tab-name">Drawing</span>
-          </button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-1" aria-controls="look-panel-1" aria-selected="true" data-look-tab=""><span class="look-tab-no">01</span><span class="look-tab-name">3Dポーズ</span></button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-2" aria-controls="look-panel-2" aria-selected="false" tabindex="-1" data-look-tab=""><span class="look-tab-no">02</span><span class="look-tab-name">FXスタック</span></button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-3" aria-controls="look-panel-3" aria-selected="false" tabindex="-1" data-look-tab=""><span class="look-tab-no">03</span><span class="look-tab-name">リファレンスボード</span></button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-4" aria-controls="look-panel-4" aria-selected="false" tabindex="-1" data-look-tab=""><span class="look-tab-no">04</span><span class="look-tab-name">ドローイング</span></button>
         </div>
 
         <div class="look-stage">
@@ -446,8 +518,8 @@
               </button>
             </div>
             <figcaption class="look-caption">
-              <p>Two figures on one stage. Pose, orbit and capture to the board.</p>
-              <a class="look-link" href="/3d-pose/">Open the 3D guide<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>ひとつのステージに2体。ポーズを付け、周回させ、ボードにキャプチャ。</p>
+              <a class="look-link" href="/3d-pose/">3Dガイドを開く<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
 
@@ -462,8 +534,8 @@
               </button>
             </div>
             <figcaption class="look-caption">
-              <p>Halftone, dithering, contour. Twenty effects stacked on the base image.</p>
-              <a class="look-link" href="/drawing/#fx-h">Open the FX chapter<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>ハーフトーン、ディザリング、輪郭。ベース画像に20のエフェクトを重ねます。</p>
+              <a class="look-link" href="drawing/#fx-h">FXの章を開く<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
 
@@ -472,8 +544,8 @@
               <img src="/assets/guide-ref/hero.webp" width="2400" height="1500" decoding="async" alt="A reference board with a posed render, a silhouette and colour passes">
             </div>
             <figcaption class="look-caption">
-              <p>Renders, silhouettes and passes, pinned together on one board.</p>
-              <a class="look-link" href="/reference-board/">Open the reference guide<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>レンダー、シルエット、パスをひとつのボードにピン留め。</p>
+              <a class="look-link" href="/reference-board/">リファレンスガイドを開く<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
 
@@ -482,8 +554,8 @@
               <img src="/assets/guide-draw/hero.webp" width="1920" height="1080" decoding="async" alt="The drawing workspace with the brush library, layers and colour panels">
             </div>
             <figcaption class="look-caption">
-              <p>Brush library, layers and colour beside the reference.</p>
-              <a class="look-link" href="/drawing/">Open the drawing guide<span class="look-arrow" aria-hidden="true">→</span></a>
+              <p>リファレンスの隣にブラシライブラリ、レイヤー、カラー。</p>
+              <a class="look-link" href="/drawing/">ドローイングガイドを開く<span class="look-arrow" aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
         </div>
@@ -499,16 +571,59 @@
     </div>
   </section>
 
+  <section id="news" class="section news">
+    <div class="wrap">
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">05 — ジャーナル</p>
+          <a class="link-arrow" href="/news/">すべての更新 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">スタジオからの<em class="serif">ノート。</em></h2>
+          <p class="section-note">リリース、開発ログ、ときどき寄り道。</p>
+        </div>
+      </header>
+
+      <div class="dispatch">
+        <div class="dispatch-stamp">
+          <span class="dispatch-label">最新リリース</span>
+          <span class="dispatch-version">1.4.6</span>
+          <span class="dispatch-date"><time datetime="2026-12-13">2026年12月13日</time> · GPL-3.0</span>
+        </div>
+        <div class="dispatch-body">
+          <p class="dispatch-tag">リリースノート</p>
+          <h3><a href="/news/release.html?tag=v1.4.6">動画リファレンスがボードに登場。</a></h3>
+          <p>10の動画形式をインポートし、フレーム単位で観察し、動きを進め、静止画をキャプチャ。ローンチ以来最大のアップデート。</p>
+          <a class="link-arrow" href="/news/release.html?tag=v1.4.6">リリースノートを読む <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="news-ledger">
+        <a class="news-row" href="https://roxsmb.itch.io/tailref/devlog/1859598/big-update-tailref-146-puts-video-on-the-reference-board" rel="noopener"><span class="news-row-meta"> <time datetime="2026-12-13">2026年12月13日</time> <span class="news-tag">開発ログ</span> </span> <span class="news-row-main"> <strong>大型アップデート：TailRef 1.4.6が動画をリファレンスボードに載せます</strong> <span>開発ログでは、新しいプレーヤー、フレームキャプチャの流れ、そしてこの更新がリファレンスの集め方をどう変えるかを解説します。</span> </span> <span class="news-row-arrow" aria-hidden="true">↗</span></a>
+        <a class="news-row" href="/news/release.html?tag=v1.4.5"><span class="news-row-meta"> <time datetime="2026-12-08">2026年12月8日</time> <span class="news-tag">リリース</span> </span> <span class="news-row-main"> <strong>TailRef Studio 1.4.5：最初のドラッグが動く</strong> <span>ポーズの修正、透明な3D背景、描画の永続性向上、ネイティブアイコンシステム。</span> </span> <span class="news-row-arrow" aria-hidden="true">→</span></a>
+        <a class="news-row" href="/news/tailref-studio-144-is-out-now-on-macos.html"><span class="news-row-meta"> <time datetime="2026-11-24">2026年11月24日</time> <span class="news-tag">リリース</span> </span> <span class="news-row-main"> <strong>TailRef Studio 1.4.4登場 — macOSにも対応</strong> <span>Apple siliconとIntel版が登場。WindowsやLinuxと同じワークスペースです。</span> </span> <span class="news-row-arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
   <section id="download" class="section download">
     <div class="wrap">
-      <h2 class="section-title">TailRefをダウンロード</h2>
-      <p class="section-sub">バージョン <strong data-version="">1.4.6</strong> · 無料、アカウント不要。 <span class="os-hint" data-os-hint="" hidden></span></p>
+      <header class="section-masthead">
+        <div class="section-top">
+          <p class="kicker">06 — ダウンロード</p>
+          <p class="kicker" data-version="">v1.4.6</p>
+        </div>
+        <div class="section-body">
+          <h2 class="section-title">デスクへ<em class="serif">持ち帰る。</em></h2>
+          <p class="section-note">無料、アカウント不要。 <span class="os-hint" data-os-hint="" hidden></span></p>
+        </div>
+      </header>
 
       <div class="os-grid">
         <article class="os-card" data-os="windows">
           <header class="os-head">
             <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.2L21 3v8.5h-9.4V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.6 0H21V21l-9.4-1.3v-7.2Z" /></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.2L21 3v8.5h-9.4V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.6 0H21V21l-9.4-1.3v-7.2Z" /></svg>
             </span>
             <div>
               <h3>Windows</h3>
@@ -522,7 +637,7 @@
         <article class="os-card" data-os="macos">
           <header class="os-head">
             <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.3 1.2 0 1.6-.7 3.1-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.7ZM14.2 5.4c.6-.8 1.1-1.9.9-3-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.9 1 .1 2-.5 2.7-1.3Z" /></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.3 1.2 0 1.6-.7 3.1-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.7ZM14.2 5.4c.6-.8 1.1-1.9.9-3-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.9 1 .1 2-.5 2.7-1.3Z" /></svg>
             </span>
             <div>
               <h3>macOS</h3>
@@ -536,7 +651,7 @@
         <article class="os-card" data-os="linux">
           <header class="os-head">
             <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 9.5 2.5 2.5L7 14.5" /><path d="M12.5 15H17" /></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 9.5 2.5 2.5L7 14.5" /><path d="M12.5 15H17" /></svg>
             </span>
             <div>
               <h3>Linux</h3>
@@ -573,61 +688,90 @@
     </div>
   </section>
 
-  <section id="foss" class="section section-soft foss">
+  <section id="foss" class="section foss">
     <div class="wrap">
-      <h2 class="section-title">無料・オープンソースを、これからも</h2>
-      <p class="section-sub">TailRefはGPL-3.0-or-laterで公開され、オープンに開発されています。使う、学ぶ、変更する、作品を配布する——商用利用も自由です。</p>
       <div class="foss-grid">
-        <div><h3>アカウント不要、テレメトリーなし</h3><p>ダウンロードしてすぐ作業を始められます。外部への送信はありません。</p></div>
-        <div><h3>既定でオフライン</h3><p>すべてローカルで動作。ネットワークを使うのは任意の資料パネルだけです。</p></div>
-        <div><h3>ファイルはあなたのもの</h3><p>プロジェクトはバックアップと復元に対応したシンプルな<code>.tail</code>ファイルです。</p></div>
-        <div><h3>GitHubのソース</h3><p>Issue、リリース、全履歴を公開しています。</p></div>
+        <div class="foss-head">
+          <p class="kicker">07 — ライセンス</p>
+          <h2 class="section-title">フリーソフトウェア、<br><em class="serif">フリーウェアではありません。</em></h2>
+          <p class="foss-lede">TailRefはGPL-3.0-or-laterで公開され、オープンに開発されています。使う、学ぶ、変更する、作品を配布する——商用利用も自由です。</p>
+        </div>
+        <div class="foss-facts">
+          <div><h3>アカウント不要、テレメトリーなし</h3><p>ダウンロードしてすぐ作業を始められます。外部への送信はありません。</p></div>
+          <div><h3>既定でオフライン</h3><p>すべてローカルで動作。ネットワークを使うのは任意の資料パネルだけです。</p></div>
+          <div><h3>ファイルはあなたのもの</h3><p>プロジェクトはバックアップと復元に対応したシンプルな<code>.tail</code>ファイルです。</p></div>
+          <div><h3>GitHubのソース</h3><p>Issue、リリース、全履歴を公開しています。</p></div>
+        </div>
       </div>
       <p class="foss-cta"><a class="btn btn-ghost" href="https://github.com/Roxsmb/tailref" rel="noopener">ソースを見る</a> <a class="btn btn-ghost" href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">ライセンスを読む</a></p>
     </div>
   </section>
 
   <section id="faq" class="section faq">
-    <div class="wrap">
-      <h2 class="section-title">よくある質問</h2>
-      <details>
-        <summary>TailRefは本当に無料ですか？</summary>
-        <p>はい。TailRefはGPL-3.0-or-laterの無料オープンソースです。有料プラン、サブスクリプション、アカウントはありません。寄付は任意です。</p>
-      </details>
-      <details>
-        <summary>オフラインで使えますか？</summary>
-        <p>はい。すべてお使いのマシンで動作し、プロジェクトはディスク上の<code>.tail</code>ファイルです。インターネットを使うのは任意のArtStation/Pinterestパネルと更新確認だけです。</p>
-      </details>
-      <details>
-        <summary>どの形式を読み込み・書き出しできますか？</summary>
-        <p>一般的なWeb・印刷用画像形式とPhotoshop <code>.abr</code>ブラシライブラリに対応。PNG、JPEG、WebP、AVIF、BMP、ICO、PDFで書き出せます。</p>
-      </details>
-      <details>
-        <summary>自分の3Dモデルは使えますか？</summary>
-        <p>まだです。現在は内蔵の2体マネキンでほとんどのポーズ作業をまかなえます。FBX、GLTF/GLB、OBJの読み込みは開発中で、今後の更新で追加されます。<a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">開発ブログ</a>で時期を確認できます。</p>
-      </details>
-      <details>
-        <summary>PhotoshopやClip Studioの代わりになりますか？</summary>
-        <p>いいえ。TailRefは資料集めとポーズ固めの段階に特化しています。集めて、書き込み、ポーズを取り、結果を画像またはPDFとしてペイントアプリへ渡します。</p>
-      </details>
-      <details>
-        <summary>PureRefとの違いは？</summary>
-        <p>どちらも画像を1つのキャンバスにまとめ、ペイントアプリの上に表示します。TailRefは資料への描画、パレットカード、3Dポーズを同じプロジェクトに追加します。小さな単機能のピンボードが欲しいならPureRefの方が軽量です。詳しくは<a href="/ja/pureref-alternative.html">比較ページ</a>をご覧ください。</p>
-      </details>
-      <details>
-        <summary>macOSで初回起動時に警告が出るのはなぜ？</summary>
-        <p>ビルドはアドホック署名のみで、Appleの公証を受けていません。アプリを右クリックして<em>Open</em>を一度選べば、以後は通常どおり起動します。</p>
-      </details>
-      <details>
-        <summary>バグ報告や機能リクエストはどこへ？</summary>
-        <p><a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a>でIssueを開いてください。プロジェクトファイルを添えた小さな再現手順が最短です。</p>
-      </details>
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="kicker">08 — 質問</p>
+        <h2 class="section-title">質問に、<br><em class="serif">答えます。</em></h2>
+        <p>まだ知りたいことがありますか？ <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issueを開く</a>か、<a href="https://github.com/Roxsmb/tailref" rel="noopener">ソース</a>をお読みください。</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>TailRefは本当に無料ですか？</summary>
+          <p>はい。TailRefはGPL-3.0-or-laterの無料オープンソースです。有料プラン、サブスクリプション、アカウントはありません。寄付は任意です。</p>
+        </details>
+        <details>
+          <summary>動画リファレンスをインポートできますか？</summary>
+          <p>はい。MP4、M4V、MOV、WebM、MKV、AVI、WMV、FLV、MPEG、3GPファイルをメニュー、ドラッグ＆ドロップ、またはクリップボードから貼り付けてインポートできます。ボードに保持できるクリップ数に制限はなく、各クリップはシーク、ステップ、フレーム単位の観察ができます。</p>
+        </details>
+        <details>
+          <summary>クリップをフレーム単位で観察できますか？</summary>
+          <p>はい。フレーム単位で進み、±1秒または±5秒ジャンプし、速度変更、ループ、ミュート、100%から800%のズームができ、現在のフレームをPNGとしてボードにキャプチャできます。任意のフレームをポスターに設定できます。</p>
+        </details>
+        <details>
+          <summary>TailRefは動画編集ソフトですか？</summary>
+          <p>いいえ。TailRefはリファレンスを集めて観察するために作られています。タイムライン、トリミング、動画書き出しはありません。編集ソフトで素材をカットしグレーディングしてから、静止画やクリップをTailRefに持ち込んでください。</p>
+        </details>
+        <details>
+          <summary>オフラインで使えますか？</summary>
+          <p>はい。すべてお使いのマシンで動作し、プロジェクトはディスク上の<code>.tail</code>ファイルです。インターネットを使うのは任意のArtStation/Pinterestパネルと更新確認だけです。</p>
+        </details>
+        <details>
+          <summary>画像形式は何をインポート・エクスポートできますか？</summary>
+          <p>一般的なWeb・印刷用画像形式とPhotoshop <code>.abr</code>ブラシライブラリに対応。PNG、JPEG、WebP、AVIF、BMP、ICO、PDFで書き出せます。</p>
+        </details>
+        <details>
+          <summary>自分の3Dモデルは使えますか？</summary>
+          <p>まだです。現在は内蔵の2体マネキンでほとんどのポーズ作業をまかなえます。FBX、GLTF/GLB、OBJの読み込みは開発中で、今後の更新で追加されます。<a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">開発ブログ</a>で時期を確認できます。</p>
+        </details>
+        <details>
+          <summary>PhotoshopやClip Studioの代わりになりますか？</summary>
+          <p>いいえ。TailRefは資料集めとポーズ固めの段階に特化しています。集めて、書き込み、ポーズを取り、結果を画像またはPDFとしてペイントアプリへ渡します。</p>
+        </details>
+        <details>
+          <summary>PureRefとの違いは？</summary>
+          <p>どちらも画像をひとつのキャンバスに保ち、ペイントアプリの上に表示されます。TailRefは同じプロジェクトに動画リファレンス、リファレンス上への描画、パレットカード、3Dポーズを追加します。小さな単目的のピンボードが欲しいならPureRefが軽い選択です — 詳細は<a href="/ja/pureref-alternative.html">完全比較</a>をご覧ください。</p>
+        </details>
+        <details>
+          <summary>macOSで初回起動時に警告が出るのはなぜ？</summary>
+          <p>ビルドはアドホック署名のみで、Appleの公証を受けていません。アプリを右クリックして<em>Open</em>を一度選べば、以後は通常どおり起動します。</p>
+        </details>
+        <details>
+          <summary>バグ報告や機能リクエストはどこへ？</summary>
+          <p><a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">GitHub</a>でIssueを開いてください。プロジェクトファイルを添えた小さな再現手順が最短です。</p>
+        </details>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">集める。描く。ポーズを取る。再生する。</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a class="brand brand-light" href="/ja/">
@@ -635,6 +779,7 @@
         <span class="brand-text">TailRef<em>Studio</em></span>
       </a>
       <p>資料から制作するアーティストのための、無料オープンソース作業環境。</p>
+      <p class="foot-version">バージョン <span data-version="">1.4.6</span> · GPL-3.0-or-later · Windows, macOS, Linux</p>
     </div>
 
     <nav class="foot-cols" aria-label="フッター">
@@ -649,8 +794,14 @@
         <h3>コミュニティ</h3>
         <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.ioページ</a>
         <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">開発ブログ</a>
-        <a href="https://www.buymeacoffee.com/roxsmb" rel="noopener">プロジェクトを支援</a>
+        <a href="/support/">プロジェクトを支援</a>
         <a href="https://roxsmb.github.io" rel="noopener">ポートフォリオ</a>
+      </div>
+      <div>
+        <h3>ガイド</h3>
+        <a href="/3d-pose/">3Dポーズ</a>
+        <a href="/reference-board/">リファレンスボード</a>
+        <a href="/drawing/">ドローイング</a>
       </div>
       <div>
         <h3>プロジェクト</h3>
@@ -659,7 +810,9 @@
         <a href="/ja/pureref-alternative.html">PureRefと比較</a>
         <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">ライセンス</a>
         <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">ドキュメント</a>
-      <a href="/stats/">統計</a><a href="/privacy.html">プライバシー</a></div>
+        <a href="/stats/">統計</a>
+        <a href="/privacy.html">プライバシー</a>
+      </div>
     </nav>
   </div>
 
