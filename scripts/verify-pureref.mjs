@@ -72,9 +72,11 @@ for (const lang of LANGS) {
   if (!alternates.some((a) => a.hreflang === lang.hreflang && a.href === pageUrl)) issues.push(`${lang.code}: self alternate missing`);
   if (!alternates.some((a) => a.hreflang === "x-default" && a.href === `${SITE}/${PAGE}`)) issues.push(`${lang.code}: x-default wrong`);
   if (langLinks !== 10) issues.push(`${lang.code}: ${langLinks} language links`);
-  if (rows !== 12) issues.push(`${lang.code}: ${rows} table rows`);
-  if (faqVisible !== 7) issues.push(`${lang.code}: ${faqVisible} FAQ headings`);
-  if (faqSchema?.mainEntity?.length !== 7) issues.push(`${lang.code}: ${faqSchema?.mainEntity?.length} FAQ schema entries`);
+  const expectedRows = lang.code === "en" ? 13 : 12;
+  const expectedFaq = lang.code === "en" ? 8 : 7;
+  if (rows !== expectedRows) issues.push(`${lang.code}: ${rows} table rows (expected ${expectedRows})`);
+  if (faqVisible !== expectedFaq) issues.push(`${lang.code}: ${faqVisible} FAQ headings (expected ${expectedFaq})`);
+  if (faqSchema?.mainEntity?.length !== expectedFaq) issues.push(`${lang.code}: ${faqSchema?.mainEntity?.length} FAQ schema entries (expected ${expectedFaq})`);
   if (ogLocale !== lang.ogLocale) issues.push(`${lang.code}: og:locale ${ogLocale}`);
   if (!statsLabel || !privacyLabel) issues.push(`${lang.code}: footer labels missing`);
   if (downloadHref !== `${lang.path}#download`) issues.push(`${lang.code}: download href ${downloadHref}`);
