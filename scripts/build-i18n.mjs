@@ -380,19 +380,33 @@ for (const lang of LANGS) {
 
 /* ------------------------------------------------------------------ sitemap */
 
-function sitemapEntry({ loc, lastmod, changefreq, priority, alternates, xDefault = `${SITE}/` }) {
+function sitemapEntry({ loc, lastmod, changefreq, priority, alternates, images, xDefault = `${SITE}/` }) {
+  const xml = (value) =>
+    String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
   const lines = [
     "  <url>",
-    `    <loc>${loc}</loc>`,
+    `    <loc>${xml(loc)}</loc>`,
     `    <lastmod>${lastmod}</lastmod>`,
     `    <changefreq>${changefreq}</changefreq>`,
     `    <priority>${priority}</priority>`,
   ];
   if (alternates) {
     for (const alt of alternates) {
-      lines.push(`    <xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${alt.href}"/>`);
+      lines.push(`    <xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${xml(alt.href)}"/>`);
     }
-    lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${xDefault}"/>`);
+    lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${xml(xDefault)}"/>`);
+  }
+  if (images) {
+    for (const image of images) {
+      lines.push("    <image:image>");
+      lines.push(`      <image:loc>${xml(image.loc)}</image:loc>`);
+      if (image.title) lines.push(`      <image:title>${xml(image.title)}</image:title>`);
+      lines.push("    </image:image>");
+    }
   }
   lines.push("  </url>");
   return lines.join("\n");
@@ -413,9 +427,30 @@ const newsPages = [
 ];
 
 const guidePages = [
-  ["3d-pose", "0.8"],
-  ["reference-board", "0.8"],
-  ["drawing", "0.8"],
+  {
+    slug: "3d-pose",
+    priority: "0.8",
+    images: [
+      { loc: `${SITE}/assets/guide-3d/og-3d.jpg`, title: "A posed mannequin in TailRef Studio's 3D room" },
+      { loc: `${SITE}/assets/guide-3d/hero.webp`, title: "The full TailRef Studio 3D workspace" },
+    ],
+  },
+  {
+    slug: "reference-board",
+    priority: "0.8",
+    images: [
+      { loc: `${SITE}/assets/guide-ref/og-ref.jpg`, title: "TailRef Studio reference board with images and palettes" },
+      { loc: `${SITE}/assets/guide-ref/hero.webp`, title: "The TailRef Studio reference board" },
+    ],
+  },
+  {
+    slug: "drawing",
+    priority: "0.8",
+    images: [
+      { loc: `${SITE}/assets/guide-draw/og-draw.jpg`, title: "The TailRef Studio drawing desk" },
+      { loc: `${SITE}/assets/guide-draw/hero.webp`, title: "The TailRef Studio drawing workspace" },
+    ],
+  },
 ];
 
 const entries = [
@@ -428,18 +463,19 @@ const entries = [
       alternates,
     })
   ),
-  ...guidePages.map(([slug, priority]) =>
+  ...guidePages.map(({ slug, priority, images }) =>
     sitemapEntry({
       loc: `${SITE}/${slug}/`,
       lastmod: "2026-12-14",
       changefreq: "monthly",
       priority,
+      images,
     })
   ),
   ...LANGS.map((lang) =>
     sitemapEntry({
       loc: `${SITE}${lang.path}pureref-alternative.html`,
-      lastmod: "2026-12-08",
+      lastmod: lang.code === "en" ? "2026-12-14" : "2026-12-08",
       changefreq: "monthly",
       priority: lang.code === "en" ? "0.9" : "0.8",
       alternates: comparisonAlternates,
@@ -447,10 +483,10 @@ const entries = [
     })
   ),
   sitemapEntry({
-    loc: `${SITE}/stats/`,
-    lastmod: today,
-    changefreq: "daily",
-    priority: "0.6",
+    loc: `${SITE}/support/`,
+    lastmod: "2026-12-14",
+    changefreq: "yearly",
+    priority: "0.5",
   }),
   sitemapEntry({
     loc: `${SITE}/privacy.html`,
@@ -475,7 +511,7 @@ const entries = [
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${entries.join("\n")}
 </urlset>
 `;
