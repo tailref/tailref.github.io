@@ -5,8 +5,8 @@
   "use strict";
 
   const number = new Intl.NumberFormat("en-GB");
-  const dateLong = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
-  const dateShort = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
+  const dateLong = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const dateShort = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
 
   const $ = (id) => document.getElementById(id);
   const setText = (id, value) => {
@@ -19,23 +19,26 @@
     return Number.isNaN(date.getTime()) ? null : date;
   }
 
-  function lastNDays(days) {
+  function lastNDays(days, endValue) {
     const out = [];
-    const now = new Date();
-    now.setUTCHours(0, 0, 0, 0);
+    const end = parseDate(endValue);
+    const anchor = end
+      ? new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth(), end.getUTCDate()))
+      : new Date();
+    if (!end) anchor.setUTCHours(0, 0, 0, 0);
     for (let index = days - 1; index >= 0; index -= 1) {
-      const date = new Date(now.getTime() - index * 86400000);
+      const date = new Date(anchor.getTime() - index * 86400000);
       out.push(date.toISOString().slice(0, 10));
     }
     return out;
   }
 
-  function renderChart(series) {
+  function renderChart(series, endValue, windowDays) {
     const wrap = $("chart");
     if (!wrap) return;
 
     const data = new Map((series || []).map((entry) => [String(entry.date).slice(0, 10), entry]));
-    const days = lastNDays(30);
+    const days = lastNDays(Number(windowDays) || 30, endValue);
     const points = days.map((date) => ({
       date,
       views: Number(data.get(date)?.views) || 0,
@@ -59,7 +62,7 @@
     svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
     svg.setAttribute("class", "chart-svg");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Daily site visits and download clicks, last 30 days");
+    svg.setAttribute("aria-label", `Daily site visits and download clicks, ${dateShort.format(new Date(`${points[0].date}T00:00:00Z`))} to ${dateShort.format(new Date(`${points[points.length - 1].date}T00:00:00Z`))}`);
 
     const gridCount = 4;
     for (let index = 0; index <= gridCount; index += 1) {
@@ -71,7 +74,7 @@
       line.setAttribute("x2", String(width - pad.right));
       line.setAttribute("y1", String(y));
       line.setAttribute("y2", String(y));
-      line.setAttribute("stroke", "#e7e3da");
+      line.setAttribute("stroke", "#ded8cc");
       line.setAttribute("stroke-width", "1");
       svg.appendChild(line);
 
@@ -96,7 +99,7 @@
       viewsBar.setAttribute("width", String(barWidth));
       viewsBar.setAttribute("height", String(Math.max(viewsHeight, point.views ? 2 : 0)));
       viewsBar.setAttribute("rx", "2");
-      viewsBar.setAttribute("fill", "#1f6feb");
+      viewsBar.setAttribute("fill", "#1d4f9c");
       svg.appendChild(viewsBar);
 
       const clicksHeight = (point.clicks / max) * innerH;
@@ -106,7 +109,7 @@
       clicksBar.setAttribute("width", String(barWidth));
       clicksBar.setAttribute("height", String(Math.max(clicksHeight, point.clicks ? 2 : 0)));
       clicksBar.setAttribute("rx", "2");
-      clicksBar.setAttribute("fill", "#e0844a");
+      clicksBar.setAttribute("fill", "#a4472f");
       svg.appendChild(clicksBar);
 
       const title = document.createElementNS(NS, "title");
@@ -117,7 +120,8 @@
       group.appendChild(clicksBar);
       svg.appendChild(group);
 
-      if (index % 7 === 0 || index === points.length - 1) {
+      // Skip a weekly tick when it would sit next to the final date label.
+      if (index === points.length - 1 || (index % 7 === 0 && points.length - 1 - index >= 4)) {
         const label = document.createElementNS(NS, "text");
         label.setAttribute("x", String(center));
         label.setAttribute("y", String(height - 8));
@@ -230,12 +234,14 @@
     const demoClicks = Number(demo?.total) || 0;
 
     if (downloads !== null) {
+      card.hidden = false;
       setText("itch-total", number.format(downloads));
       setText("itch-note", itch.updated ? `Reported ${dateLong.format(new Date(`${itch.updated}T00:00:00Z`))}` : "Reported by the developer");
       return;
     }
 
     if (plays !== null) {
+      card.hidden = false;
       setText("itch-total", number.format(plays));
       const label = card.querySelector(".stat-label");
       if (label) label.textContent = "itch.io browser plays";
@@ -244,6 +250,7 @@
     }
 
     if (demoClicks > 0) {
+      card.hidden = false;
       setText("itch-total", number.format(demoClicks));
       const label = card.querySelector(".stat-label");
       if (label) label.textContent = "Demo link clicks";
@@ -272,7 +279,7 @@
       setText("site-clicks-note", `Buttons pressed on the site, last ${site.days} days`);
     }
 
-    renderChart(site.daily);
+    renderChart(site.daily, site.end, site.days);
     renderPlatforms(github.byPlatform);
     renderReleases(github.releases);
     renderItch(data.itch, site.demo);
@@ -280,8 +287,12 @@
 
   function showError() {
     setText("stamp", "The statistics snapshot could not be loaded. Please try again later.");
-    const chart = $("chart");
-    if (chart) chart.innerHTML = '<p class="chart-empty">Statistics are temporarily unavailable.</p>';
+    for (const id of ["chart", "platforms"]) {
+      const target = $(id);
+      if (target) target.innerHTML = '<p class="chart-empty">Statistics are temporarily unavailable.</p>';
+    }
+    const releases = $("releases");
+    if (releases) releases.innerHTML = '<tr><td colspan="4" class="chart-empty">Statistics are temporarily unavailable.</td></tr>';
   }
 
   fetch(`/stats/stats.json?ts=${Date.now()}`, { cache: "no-store" })

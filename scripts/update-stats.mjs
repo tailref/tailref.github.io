@@ -153,7 +153,8 @@ async function collectGoatCounter() {
     return null;
   }
 
-  const start = daysAgo(WINDOW_DAYS);
+  // WINDOW_DAYS is inclusive, so the first day is 29 days before today.
+  const start = daysAgo(WINDOW_DAYS - 1);
   const end = today;
   const apiStart = `${start}T00:00:00Z`;
   const apiEnd = `${end}T23:59:59Z`;
@@ -183,20 +184,25 @@ async function collectGoatCounter() {
   const events = Number(total.total_events) || 0;
   const views = Math.max(0, (Number(total.total) || 0) - events);
 
-  // Daily series: sum each day's counts across all paths.
+  // Daily series: visits plus download-button events only. Outbound and demo
+  // events are not download clicks and must not inflate the chart.
   const daily = new Map();
   for (const hit of pathList) {
     for (const stat of hit.stats || []) {
       if (!stat.day) continue;
       const day = String(stat.day).slice(0, 10);
       const bucket = daily.get(day) || { date: day, views: 0, clicks: 0 };
-      if (hit.event) bucket.clicks += Number(stat.daily) || 0;
-      else bucket.views += Number(stat.daily) || 0;
+      if (!hit.event) bucket.views += Number(stat.daily) || 0;
+      else if (isDownloadEvent(hit.path)) bucket.clicks += Number(stat.daily) || 0;
       daily.set(day, bucket);
     }
   }
 
-  const series = [...daily.values()].sort((a, b) => a.date.localeCompare(b.date));
+  // The API may return a day or two outside the requested window because of
+  // timezone boundaries; keep the chart and the totals on the same dates.
+  const series = [...daily.values()]
+    .filter((entry) => entry.date >= start && entry.date <= end)
+    .sort((a, b) => a.date.localeCompare(b.date));
 
   return {
     days: WINDOW_DAYS,
@@ -301,7 +307,7 @@ try {
 
 const siteBlock = site || previousSite || {
   days: WINDOW_DAYS,
-  start: daysAgo(WINDOW_DAYS),
+  start: daysAgo(WINDOW_DAYS - 1),
   end: today,
   pageviews: 0,
   events: 0,
