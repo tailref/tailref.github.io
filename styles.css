@@ -490,6 +490,10 @@ code{
   margin:0 0 40px;
 }
 .hero-line{display:block}
+/* Keep CJK hero lines on phrase boundaries instead of splitting a word. */
+.hero-title:lang(ja) .hero-line,
+.hero-title:lang(zh) .hero-line,
+.hero-title:lang(ko) .hero-line{word-break:keep-all}
 .hero-title .hero-line{color:var(--ink)}
 .hero-line.serif{
   font-size:1.02em;
@@ -1914,4 +1918,14 @@ a:focus-visible,summary:focus-visible,button:focus-visible{
   .video-toggle span{display:none}
   .video-toggle{padding:8px}
   .foss-cta{flex-direction:column;align-items:stretch}
+}
+
+/* The locale hero keeps a fixed 44px floor, so CJK phrases need a narrower
+   step on very small screens to stay inside the column. */
+@media (max-width:340px){
+  .hero .hero-title:lang(ja),
+  .hero .hero-title:lang(zh),
+  .hero .hero-title:lang(ko){
+    font-size:clamp(34px,11.8vw,42px);
+  }
 }
