@@ -55,4 +55,23 @@
   desktop.addEventListener("change", (event) => {
     if (event.matches) setOpen(false);
   });
+
+  // Support band: "Remind me later" hides it for 30 days.
+  const band = document.querySelector("[data-support-strip]");
+  if (band) {
+    const close = band.querySelector("[data-support-close]");
+    if (close) {
+      close.addEventListener("click", () => {
+        document.documentElement.classList.add("support-off");
+        try {
+          localStorage.setItem(
+            "tailref-support-band",
+            String(Date.now() + 30 * 24 * 60 * 60 * 1000)
+          );
+        } catch {
+          /* storage can be unavailable; the band still closes for this page */
+        }
+      });
+    }
+  }
 })();
