@@ -72,8 +72,8 @@ for (const lang of LANGS) {
   if (!alternates.some((a) => a.hreflang === lang.hreflang && a.href === pageUrl)) issues.push(`${lang.code}: self alternate missing`);
   if (!alternates.some((a) => a.hreflang === "x-default" && a.href === `${SITE}/${PAGE}`)) issues.push(`${lang.code}: x-default wrong`);
   if (langLinks !== 10) issues.push(`${lang.code}: ${langLinks} language links`);
-  const expectedRows = lang.code === "en" ? 13 : 12;
-  const expectedFaq = lang.code === "en" ? 8 : 7;
+  const expectedRows = 13;
+  const expectedFaq = 8;
   if (rows !== expectedRows) issues.push(`${lang.code}: ${rows} table rows (expected ${expectedRows})`);
   if (faqVisible !== expectedFaq) issues.push(`${lang.code}: ${faqVisible} FAQ headings (expected ${expectedFaq})`);
   if (faqSchema?.mainEntity?.length !== expectedFaq) issues.push(`${lang.code}: ${faqSchema?.mainEntity?.length} FAQ schema entries (expected ${expectedFaq})`);

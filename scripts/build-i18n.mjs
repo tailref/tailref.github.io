@@ -99,8 +99,10 @@ function localizeUrls(document, lang) {
     if (!value) return value;
     if (/^(?:[a-z]+:|\/\/|#|data:|\/)/i.test(value)) return value;
     if (value === "./") return lang.path;
-    if (/^(?:news|3d-pose|reference-board|drawing)\//.test(value)) return `/${value}`;
-    if (value.startsWith("assets/") || value.startsWith("news/")) return `/${value}`;
+    if (/^(?:3d-pose|reference-board|drawing)\//.test(value)) return `${lang.path}${value}`;
+    if (/^news\//.test(value)) return `/${value}`;
+    if (value.startsWith("assets/")) return `/${value}`;
+    if (value === "news/") return "/news/";
     if (value === "pureref-alternative.html") return `${lang.path}pureref-alternative.html`;
     if (/^(?:styles|main|nav|releases|analytics)\.(?:css|js)$/.test(value)) return `/${value}`;
     if (value === "feed.xml") return "/feed.xml";
@@ -437,6 +439,11 @@ const guidePages = [
     ],
   },
 ];
+const guideAlternates = (slug) =>
+  LANGS.map((lang) => ({
+    hreflang: lang.hreflang,
+    href: `${SITE}${lang.path === "/" ? "/" : lang.path}${slug}/`,
+  }));
 
 const entries = [
   ...LANGS.map((lang) =>
@@ -448,19 +455,23 @@ const entries = [
       alternates,
     })
   ),
-  ...guidePages.map(({ slug, priority, images }) =>
-    sitemapEntry({
-      loc: `${SITE}/${slug}/`,
-      lastmod: "2026-12-14",
-      changefreq: "monthly",
-      priority,
-      images,
-    })
+  ...LANGS.flatMap((lang) =>
+    guidePages.map(({ slug, priority, images }) =>
+      sitemapEntry({
+        loc: `${SITE}${lang.path === "/" ? "/" : lang.path}${slug}/`,
+        lastmod: "2026-12-14",
+        changefreq: "monthly",
+        priority,
+        alternates: guideAlternates(slug),
+        xDefault: `${SITE}/${slug}/`,
+        images,
+      })
+    )
   ),
   ...LANGS.map((lang) =>
     sitemapEntry({
       loc: `${SITE}${lang.path}pureref-alternative.html`,
-      lastmod: lang.code === "en" ? "2026-12-14" : "2026-12-08",
+      lastmod: "2026-12-14",
       changefreq: "monthly",
       priority: lang.code === "en" ? "0.9" : "0.8",
       alternates: comparisonAlternates,

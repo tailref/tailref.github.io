@@ -175,6 +175,17 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
     <image:image>
       <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
       <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
@@ -189,6 +200,17 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
     <image:image>
       <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
       <image:title>TailRef Studio reference board with images and palettes</image:title>
@@ -203,6 +225,692 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/tr/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/tr/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/tr/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/de/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/de/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/de/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/es/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/es/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/es/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/fr/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/fr/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/fr/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ja/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ja/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ja/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ko/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ko/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ko/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/pt-br/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/pt-br/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/pt-br/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ru/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ru/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/ru/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
+      <image:title>The TailRef Studio drawing desk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-draw/hero.webp</image:loc>
+      <image:title>The TailRef Studio drawing workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/zh-cn/3d-pose/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/3d-pose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/3d-pose/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/og-3d.jpg</image:loc>
+      <image:title>A posed mannequin in TailRef Studio's 3D room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-3d/hero.webp</image:loc>
+      <image:title>The full TailRef Studio 3D workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/zh-cn/reference-board/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/reference-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/reference-board/"/>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/og-ref.jpg</image:loc>
+      <image:title>TailRef Studio reference board with images and palettes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tailref.github.io/assets/guide-ref/hero.webp</image:loc>
+      <image:title>The TailRef Studio reference board</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tailref.github.io/zh-cn/drawing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tailref.github.io/tr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tailref.github.io/de/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tailref.github.io/es/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tailref.github.io/fr/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tailref.github.io/ja/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tailref.github.io/ko/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tailref.github.io/pt-br/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tailref.github.io/ru/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tailref.github.io/zh-cn/drawing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tailref.github.io/drawing/"/>
     <image:image>
       <image:loc>https://tailref.github.io/assets/guide-draw/og-draw.jpg</image:loc>
       <image:title>The TailRef Studio drawing desk</image:title>
@@ -231,7 +939,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/tr/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -248,7 +956,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/de/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -265,7 +973,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/es/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -282,7 +990,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/fr/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -299,7 +1007,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/ja/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -316,7 +1024,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/ko/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -333,7 +1041,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/pt-br/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -350,7 +1058,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/ru/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>
@@ -367,7 +1075,7 @@
   </url>
   <url>
     <loc>https://tailref.github.io/zh-cn/pureref-alternative.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://tailref.github.io/pureref-alternative.html"/>

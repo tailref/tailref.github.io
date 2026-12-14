@@ -22,7 +22,7 @@ const LANGS = JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", "languages.json
 const EN = JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", "pureref", "en.json"), "utf8"));
 const PAGE = "pureref-alternative.html";
 const PUBLISHED = "2026-11-25";
-const MODIFIED = "2026-12-08";
+const MODIFIED = "2026-12-14";
 
 const BLOCK = new Set(["H1","H2","H3","H4","H5","H6","P","LI","FIGCAPTION","BLOCKQUOTE","TD","TH","SUMMARY","DT","DD","BUTTON","A","SPAN","STRONG","EM","LABEL"]);
 const INLINE = new Set(["A","SPAN","STRONG","EM","CODE","BR","IMG","SVG","SUP","SUB","SMALL","B","I","U","MARK","TIME","ABBR","CITE","Q","S","DEL","INS","KBD","SAMP","VAR","WBR"]);
@@ -104,13 +104,22 @@ function structuralCheck(name, source, translated) {
 }
 
 function localizeHomeLinks(document, lang) {
+  // Keep support, news, privacy and stats in English; localize every link
+  // that has a translated destination.
+  const guidePaths = ["/3d-pose/", "/reference-board/", "/drawing/"];
+  const localize = (value) => {
+    if (!value) return value;
+    if (value === "/" || value === "/index.html") return lang.path;
+    if (value.startsWith("/#")) return `${lang.path}${value.slice(1)}`;
+    if (value.startsWith("/index.html#")) return `${lang.path}${value.slice("/index.html".length)}`;
+    if (value === `/${PAGE}`) return `${lang.path}${PAGE}`;
+    if (guidePaths.includes(value)) return `${lang.path}${value.slice(1)}`;
+    return value;
+  };
   for (const el of document.querySelectorAll("[href]")) {
     const value = el.getAttribute("href");
     if (!value) continue;
-    if (value === "/index.html") el.setAttribute("href", lang.path);
-    else if (value.startsWith("/index.html#")) {
-      el.setAttribute("href", `${lang.path}${value.slice("/index.html".length)}`);
-    }
+    el.setAttribute("href", localize(value));
   }
 }
 
@@ -218,6 +227,10 @@ function rewriteJsonLd(document, lang, data, pageUrl) {
       })),
     });
   }
+
+  // The English template carries its own JSON-LD; localized pages get a fresh
+  // graph with localized URLs and copy.
+  document.querySelectorAll('script[type="application/ld+json"]').forEach((el) => el.remove());
 
   const script = document.createElement("script");
   script.setAttribute("type", "application/ld+json");

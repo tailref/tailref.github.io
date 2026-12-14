@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D poz rehberi — TailRef Studio'daki her panel</title>
+<meta name="description" content="TailRef Studio 3D poz odasının görsel rehberi: iki figürlü manken, kamera ve görünümler, ışıklar, seçili eklem, sahne parçaları, yakalama geçişleri ve düzeltmeler.">
+  <link rel="canonical" href="https://tailref.github.io/tr/3d-pose/"><link href="https://tailref.github.io/3d-pose/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/3d-pose/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/3d-pose/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/3d-pose/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/3d-pose/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/3d-pose/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/3d-pose/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/3d-pose/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/3d-pose/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/3d-pose/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/3d-pose/" hreflang="x-default" rel="alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio haberleri" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR"><meta content="en_US" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="ru_RU" property="og:locale:alternate"><meta content="zh_CN" property="og:locale:alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="3D poz rehberi — TailRef Studio'daki her panel">
+<meta property="og:description" content="İki figürlü mankeni pozlayın, kamerayı döndürün, üç ışığı ayarlayın, kapalı tüm panelleri açın ve ihtiyacınız olan geçişi yakalayın.">
+<meta property="og:url" content="https://tailref.github.io/tr/3d-pose/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta property="og:image:alt" content="TailRef Studio'nun 3D odasında, poz panelleri açıkken poz verilmiş bir manken">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Rehberler">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D poz rehberi — TailRef Studio'daki her panel">
+<meta name="twitter:description" content="Sade bir dille 3D poz odasının görsel turu: manken, kamera, ışıklar, eklem düzenleyici, sahne parçaları ve çekim geçişleri.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta name="twitter:image:alt" content="TailRef Studio'nun 3D odasındaki pozlu manken">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-3d/render-beauty.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/tr/3d-pose/#page",
+      "url": "https://tailref.github.io/tr/3d-pose/",
+      "name": "3D poz rehberi — TailRef Studio'daki her panel",
+      "description": "TailRef Studio'daki 3D poz odasına görsel bir rehber: iki figürlü manken, kamera ve görünümler, ana, dolgu ve kenar ışıkları, seçili eklem, araç görünümü, sahne parçaları, gelişmiş ayarlar, çekim geçişleri ve düzeltmeler.",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/tr/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/tr/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/tr/3d-pose/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/tr/3d-pose/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/tr/3d-pose/#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://tailref.github.io/tr/3d-pose/#article",
+      "headline": "3D oda, panel panel.",
+      "description": "TailRef Studio'daki 3D poz odasına görsel bir rehber: iki figürlü manken, kamera ve görünümler, ana, dolgu ve kenar ışıkları, seçili eklem, araç görünümü, sahne parçaları, gelişmiş ayarlar, çekim geçişleri ve düzeltmeler.",
+      "inLanguage": "tr",
+      "image": {
+        "@id": "https://tailref.github.io/tr/3d-pose/#primaryimage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io",
+        "sameAs": [
+          "https://github.com/Roxsmb",
+          "https://roxsmb.itch.io"
+        ]
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/tr/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://tailref.github.io/tr/3d-pose/#page"
+      },
+      "isPartOf": {
+        "@id": "https://tailref.github.io/tr/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/tr/#app"
+      },
+      "articleSection": "Rehberler",
+      "hasPart": {
+        "@id": "https://tailref.github.io/tr/3d-pose/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/tr/3d-pose/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "TailRef Studio'nun 3D odasındaki pozlu manken",
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/tr/3d-pose/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TailRef Studio",
+          "item": "https://tailref.github.io/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3D Poz rehberi",
+          "item": "https://tailref.github.io/tr/3d-pose/"
+        }
+      ],
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/tr/3d-pose/#howto",
+      "name": "Bir figürü pozlayın ve TailRef Studio'da panoya gönderin",
+      "description": "Boş bir 3D odadan referans panosundaki pozlu bir görüntüye götüren beş hamle.",
+      "inLanguage": "tr",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Daireleri açın.",
+          "text": "POSE kartında Kontroller'i açın. Her ana eklemde bir tutma dairesi belirir: omuzlar, dirsekler, dizler, bilekler."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bir daireyi sürükleyin.",
+          "text": "Eklem, sürüklediğiniz yönde döner. Daha hassas hareket için Ctrl tuşunu basılı tutun. Ctrl+Z bir adım geri alır."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Modelin değil, görünümün etrafında dönün.",
+          "text": "Alt+sürükleme kamerayı döndürür. Alt+orta tuşla sürükleme kaydırır; tekerlek yakınlaştırır. Figürü kaybettiğinizde F'ye, her şeyi sığdırmak için 0'a basın."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "İstediklerinizi kaydedin.",
+          "text": "KAYDET bölümünde bir ad yazıp Kaydet'e basın. Daha sonra kayıtlı bir satırda Yükle'ye bastığınızda iki figür de o poza döner."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Panoya gönderin.",
+          "text": "Yakala'yı açın (Ctrl+Shift+S), Önizleme'yi işaretleyin, ardından Tahtaya ekle'ye basın. Ctrl+Shift+Alt+S iletişim kutusunu atlar ve doğrudan tahtaya yakalar."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/tr/3d-pose/#faq",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Model kırıldı veya bir eklem tuhaf bir yere atladı. Şimdi ne yapmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POSE kartında Sıfırla tuşuna basın. Bu, her iki rig'i de başlangıç pozuna döndürür ve ezilmiş eklem konumlarını kurtarır. Tüm sahne yanlışsa GÖRSEL → Gelişmiş → Her şeyi sıfırla yolunu izleyin. Bu ayrıca kamerayı, görünürlüğü ve tutamaç boyutunu sıfırlar; kayıtlı pozlarınızı korur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rig sürüklediğimde hareket etmiyor.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Üç şeyi kontrol edin: Kontroller POSE kartında açık mı, araç kilitli bir eksen yerine Taşı veya Döndür mü, sürüklediğiniz figür Karakterler içinde etkin olan mı? Önce bir eklem dairesine tıklayın; gizmo o ekleme bağlanır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kontrol daireleri kayboldu.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POSE kartında Kontroller'i tekrar açın. Araç görünümü'nün aynı şeyi denetleyen ikinci bir Kontrolleri gizle düğmesi vardır; ikisini de kontrol edin. Tüm rig gizliyse karakterin adının yanındaki gözü kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kontroller tutulamayacak kadar küçük.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sol şeritte Boyutlar'ı açıp Kontrol değerini yükseltin veya görünüm alanında R tuşuna basarak tutamaçları 150'den 200, 250 ve 300'e büyütün. Gizmo, eksen tutamacı için ayrı bir kaydırıcıdır. Daha hassas hareket için sürüklerken Ctrl tuşunu basılı tutun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bu kılavuzdaki bir ayar eksik.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çoğu kart daralır: açmak için kart başlığına tıklayın. Bazı satırlar yalnızca bağlama göre görünür. Orto ölçeği, Orto görünümünde Lens'in yerini alır; konum alanları yalnızca kök eklem için görünür. GÖRSEL adlı kart ışıkları barındırır, bir görüntü dosyasını değil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hiçbir şey hareket etmiyor, kamera bile.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3D odanın etkin olduğundan emin olmak için Ctrl+3 tuşuna basın veya üst mod çubuğunda 3D Poz'a tıklayın. Yakalama iletişim kutusu açıksa Esc ile kapatın. Ardından rig'e odaklanmak için F tuşuna basın; hâlâ kayıpsa 0 tüm sahneyi sığdırır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Karakter yok.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Karakterler kartını açıp Kız veya Erkek'in yanındaki gözü kontrol edin; kapalı göz o figürün gizli olduğu anlamına gelir. Etkin rig'i ortaya getirmek için F, tüm figürleri sığdırmak için 0 tuşuna basın. 0.2× boyut da figürü ilk başta kayıp gibi gösterebilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Poz karmakarışık oldu ve başlangıca dönmek istiyorum.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POSE kartında Sıfırla tuşuna basarak iki figürü de başlangıç pozuna döndürün. T-pose ve A-pose yalnızca kolları sıfırlar. Ctrl+Z poz geçmişinde geri gider; Her şeyi sıfırla ise kayıtlı poz kütüphanesini korur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D panel kapandı ve bulamıyorum.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Üst mod çubuğunda 3D Poz'a tıklayın veya Ctrl+3 tuşlarına basın. Uygulama içi yardım hâlâ “3D'ye tıklayın” diyor; oysa düğmede “3D Poz” yazıyor. Pano ve çizim odaları yerlerinde kalır."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<aside class="support-band" data-support-strip="" aria-label="TailRef'i destekleyin">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRef herkes için ücretsiz.</strong><span>Abonelik yok, reklam yok. İşinize yarıyorsa geliştirmeyi destekleyebilirsiniz.</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">Projeyi destekleyin <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">Daha sonra hatırlat</button>
+  </div>
+</aside>
+
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/tr/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <a href="/tr/3d-pose/" aria-current="page">3D Poz</a>
+      <a href="/tr/reference-board/">Referans</a>
+      <a href="/tr/drawing/">Çizim</a>
+      <a href="/tr/#download">İndir</a>
+    </nav>
+
+    <div class="head-actions">
+      <details class="lang-switch">
+        <summary aria-label="Dil: Türkçe"><span class="lang-code" aria-hidden="true">TR</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/3d-pose/">English</a><a aria-current="true" data-lang="tr" lang="tr" hreflang="tr" href="/tr/3d-pose/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/3d-pose/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/3d-pose/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/3d-pose/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/3d-pose/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/3d-pose/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/3d-pose/">Português (Brasil)</a><a data-lang="ru" lang="ru" hreflang="ru" href="/ru/3d-pose/">Русский</a><a data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/3d-pose/">简体中文</a></div>
+      </details>
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="GitHub'da kaynak kodu">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-support" href="/support/" aria-label="TailRef'i destekleyin">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">Destek</span>
+      </a>
+      <a class="btn btn-sm head-download" href="/tr/#download">İndir</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="Sayfa yolu">
+      <ol>
+        <li><a href="/tr/"> TailRef Studio </a></li>
+        <li><span aria-current="page">3D Poz rehberi</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>Alan rehberi 01</span><span>3D Poz</span></p>
+        <h1 class="guide-title">3D oda, <em>panel panel.</em></h1>
+        <p class="guide-lede">İki manken, bir kamera, üç ışık ve ihtiyacınız olan ayarları gizleyen bir kart yığını. Bu rehber hepsini açar; varlıklarından haberdar olana kadar kapalı kalan panelleri de.</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">Beş adımla başlayın</a>
+          <a class="link-arrow" href="#faq"><span aria-hidden="true">→</span> düzeltmelerine atla</a>
+        </div>
+        <div class="guide-meta">
+          <span>12 bölüm</span>
+          <span>Her panel</span>
+          <span>Güncellendi 14 Aralık 2026</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Beauty geçişi render'ını büyüt">
+            <img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" alt="Bir dizini bükerek ve kollarını rahat tutarak poz veren gri bir manken, TailRef Studio'nun 3D odasında sol önden ışıklandırılmış." fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no">Şekil 01</span><span>Güzellik geçişi, doğrudan uygulamadan. Tek figür, üç ışık, kompozit yok.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="Rehber içeriği">
+      <div class="rail-head"><b>Contents</b><span>12 bölüm</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>Beş hamle, tek poz</a></li>
+        <li><a href="#room"><span>02</span>Odaya bir bakış</a></li>
+        <li><a href="#characters"><span>03</span>İki figür, bir sahne</a></li>
+        <li><a href="#left-strip"><span>04</span>Sol şerit</a></li>
+        <li><a href="#camera"><span>05</span>Kamera ve görünümler</a></li>
+        <li><a href="#lights"><span>06</span>Işık laboratuvarı</a></li>
+        <li><a href="#joint"><span>07</span>Seçili eklem</a></li>
+        <li><a href="#tool-view"><span>08</span>Araç görünümü</a></li>
+        <li><a href="#scene-parts"><span>09</span>Sahne parçaları</a></li>
+        <li><a href="#advanced"><span>10</span>Gelişmiş</a></li>
+        <li><a href="#capture"><span>11</span>Yakalama geçişleri</a></li>
+        <li><a href="#saving"><span>12</span>Pozlar ve anahtarlar</a></li>
+        <li><a href="#faq"><span>—</span>Bir şey kırılırsa</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/tr/#download"><span aria-hidden="true">→</span>İndir</a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>İçindekiler · 12 bölüm</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>Beş hamle, tek poz</a></li>
+          <li><a href="#room"><b>02</b>Odaya bir bakış</a></li>
+          <li><a href="#characters"><b>03</b>İki figür, bir sahne</a></li>
+          <li><a href="#left-strip"><b>04</b>Sol şerit</a></li>
+          <li><a href="#camera"><b>05</b>Kamera ve görünümler</a></li>
+          <li><a href="#lights"><b>06</b>Işık laboratuvarı</a></li>
+          <li><a href="#joint"><b>07</b>Seçili eklem</a></li>
+          <li><a href="#tool-view"><b>08</b>Araç görünümü</a></li>
+          <li><a href="#scene-parts"><b>09</b>Sahne parçaları</a></li>
+          <li><a href="#advanced"><b>10</b>Gelişmiş</a></li>
+          <li><a href="#capture"><b>11</b>Yakalama geçişleri</a></li>
+          <li><a href="#saving"><b>12</b>Pozlar ve anahtarlar</a></li>
+          <li><a href="#faq"><b>—</b>Bir şey kırılırsa</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> İlk poz <em>· beş adım</em></p>
+          <h2 id="start-h">Beş hamle ve <em>poz veriyorsunuz.</em></h2>
+          <p class="chapter-lede">Burada önce bir kılavuza gerek yok. Bu beş şeyi bir kez yapın, oda bir daha kokpit gibi hissettirmez.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure chapter-figure--sticky">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Nasıl kullanılır iletişim kutusunu büyüt">
+                <img src="/assets/guide-3d/howto.webp" width="720" height="549" loading="lazy" decoding="async" alt="TailRef Studio'daki Nasıl kullanılır iletişim kutusu; bir figürü pozlama ve tahtaya gönderme adımlarını beş maddede listeler.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 02</span><span>Uygulama içindeki Nasıl kullanılır kartı. Sol şeridin üst kısmında durur.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">Daireleri açın.</b><p>POSE kartında <b>Kontroller</b>'i açın. Her ana eklemde bir tutma dairesi belirir: omuzlar, dirsekler, dizler, bilekler.</p></div></li>
+              <li class="step"><div><b class="step-t">Bir daireyi sürükleyin.</b><p>Eklem, sürüklediğiniz yönde döner. Daha hassas hareket için <span class="kbd">Ctrl</span> tuşunu basılı tutun. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> bir adım geri alır.</p></div></li>
+              <li class="step"><div><b class="step-t">Modelin değil, görünümün etrafında dönün.</b><p><span class="kbd">Alt</span>+sürükleme kamerayı döndürür. <span class="kbd">Alt</span>+orta tuşla sürükleme kaydırır; tekerlek yakınlaştırır. Figürü kaybettiğinizde <span class="kbd">F</span>'ye, her şeyi sığdırmak için <span class="kbd">0</span>'a basın.</p></div></li>
+              <li class="step"><div><b class="step-t">İstediklerinizi kaydedin.</b><p>KAYDET bölümünde bir ad yazıp <b>Kaydet</b>'e basın. Daha sonra kayıtlı bir satırda <b>Yükle</b>'ye bastığınızda iki figür de o poza döner.</p></div></li>
+              <li class="step"><div><b class="step-t">Panoya gönderin.</b><p><b>Yakala</b>'yı açın (<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span>), <b>Önizleme</b>'yi işaretleyin, ardından <b>Tahtaya ekle</b>'ye basın. <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> iletişim kutusunu atlar ve doğrudan tahtaya yakalar.</p></div></li>
+            </ol>
+            <p class="guide-note"><b>Blender alışkanlıklarınız mı var?</b> Ayarlar → 3D Poz, kamera düzenini orta tuşla yörüngeye, Shift+orta tuşla kaydırmaya ve Ctrl+orta tuşla yakınlaştırmaya çevirir. Varsayılan düzen Alt+sol tuşla yörüngede kalır.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> Çalışma alanı</p>
+          <h2 id="room-h">Üç alan, <em>bir oda.</em></h2>
+          <p class="chapter-lede">3D oda, iki çalışma sütunu olan bir görünüm alanıdır. Dokunduğunuz her şey üç yerden birinde bulunur.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Tam 3D çalışma alanını büyüt">
+              <img src="/assets/guide-3d/hero.webp" width="2400" height="1500" loading="lazy" decoding="async" alt="TailRef Studio'nun tam 3D çalışma alanı: sol kontrol şeridi, görünüm alanında ortalanmış bir manken ve sağ sütunda Görsel, Kamera ve Poz kartları.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Şekil 03</span><span>Tek figürlü tüm oda, eklem daireleri ve sağ sütun açık. Sol şerit solda, sahne ortada, kartlar sağda.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Sol şerit</h3>
+            <p>Nasıl kullanılır, Poz, Boyutlar, Araçlar, Kaydet ve Arkaplan. Poz verdiğiniz, boyutlandırdığınız, kaydettiğiniz ve yakaladığınız yer burasıdır.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Sahne</h3>
+            <p>Görünüm alanı. Poz vermek için bir daire sürükleyin; döndürmek için Alt tuşuna basılı tutarak sürükleyin. Üstteki küçük çipler kamerayı ve durumu gösterir.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>Sağ sütun</h3>
+            <p>Kamera, Görsel ve Poz. Sahne parçaları ve Gelişmiş, ışık kaydırıcılarının altındaki Görsel içinde gizlidir.</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Her kart kapanabilir.</b> Açmak veya kapatmak için başlık satırına tıklayın. Kapalı bir kart, eksik bir özellik değildir.</li>
+          <li><b>Üst mod çubuğu geri dönüş yoludur.</b> <b>3D Poz</b>'a tıklayın veya <span class="kbd">Ctrl</span>+<span class="kbd">3</span> tuşuna basın. Uygulama içi yardım hâlâ “3D” diyor; düğmede “3D Poz” yazıyor.</li>
+          <li><b>İki görünüm kontrolü ayrıdır.</b> Görünüm alanı başlığı sunum modunu (<span class="kbd">Esc</span> çıkar), büyütmeyi, tam ekranı (<span class="kbd">Shift</span>+<span class="kbd">F</span>) ve kapatmayı taşır. Paneli kapatmak güvenlidir; <b>3D Poz</b> veya <span class="kbd">Ctrl</span>+<span class="kbd">3</span> geri getirir.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="characters" aria-labelledby="characters-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> Karakterler</p>
+          <h2 id="characters-h">İki figür, <em>tek sahne.</em></h2>
+          <p class="chapter-lede">Kız ve Erkek aynı sahnede ayrı rig'lerdir. Aynı anda yalnızca biri aktiftir; ikisi de siz birini gizleyene kadar görünür kalır.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Karakterler kartını büyüt">
+                <img src="/assets/guide-3d/characters.webp" width="560" height="923" loading="lazy" decoding="async" alt="Kız ve Erkek'i listeleyen Karakterler kartı; her birinde bir göz düğmesi ve bir boyut kaydırıcısı var.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 04</span><span>Karakterler. Ad bir rig seçer; göz gizler; kaydırıcı boyutunu ayarlar.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Ad seçer.</b> Kız veya Erkek'e tıklayın; poz kontrolleri o rig'e bağlanır. Etkin ad vurgulanır.</li>
+              <li><b>Göz gizler.</b> Hangi rig'in etkin olduğunu değiştirmeden o figürü gösterir veya gizler. Listenin altındaki notta adın görünümü değiştirdiği yazar; pratikte bu işi göz yapar.</li>
+              <li><b>Boyut her figür için ayrıdır.</b> Her kaydırıcı 0.2× ile 5× arasında çalışır. Bir çocuğu yetişkinin, bir devi kahramanın yanına koymak için kullanın.</li>
+              <li><b>Kaydetme ortaktır.</b> Tek bir Kaydet iki figürü birlikte yazar. O pozu yüklemek ikisini de geri getirir; böylece yanlışlıkla yalnızca yarısını kaydedemezsiniz.</li>
+            </ul>
+            <p class="guide-note"><b>Temel poz:</b> T-pozu ve A-pozu, poz vermeden önce kolları başlangıç konumuna getirir. T-pozu kolları tamamen yatay açar; A-pozu yaklaşık 45° aşağı indirir. Kayıtlı pozlar tabanın üzerine uygulanır.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="left-strip" aria-labelledby="left-strip-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> Sol şerit</p>
+          <h2 id="left-strip-h">Sol şerit, <em>üstten alta.</em></h2>
+          <p class="chapter-lede">Burası poz kokpiti: tek sütunda altı kart, gizli menü yok. İşte her birinin neyi değiştirdiği.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--panel">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Tam sol şeridi büyüt">
+                <img src="/assets/guide-3d/strip.webp" width="500" height="2255" loading="lazy" decoding="async" alt="TailRef Studio'daki tam sol şerit: Nasıl kullanılır, Poz, Boyutlar, Araçlar, Kaydet ve Arkaplan kartları.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 05</span><span>Sol şerit sırasıyla: Nasıl kullanılır, Poz, Boyutlar, Araçlar, Kaydet, Arkaplan. Uzun kart, büyütüldüğünde daha kolay okunur.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Nasıl kullanılır</dt>
+                <dd>Hızlı başlangıçtaki beş adımlı kartı yeniden açar. Bu bir hatırlatıcıdır, sıfırlama değildir; buna basmak sahnede hiçbir şeyi değiştirmez.</dd>
+              </div>
+              <div>
+                <dt>Poz</dt>
+                <dd><b>Sıfırla</b> her iki rig'i de başlangıç pozuna döndürür ve ezilmiş eklem konumlarını geri getirir. <b>Kontroller</b> eklem dairelerini gösterir veya gizler.</dd>
+              </div>
+              <div>
+                <dt>Boyutlar</dt>
+                <dd><b>Kontrol</b> eklem dairesinin boyutudur (5–300, varsayılan 150). <b>Gizmo</b> eksen tutamacının boyutudur (20–100). <b>Lineart</b> ise kontur kalınlığıdır (2–300).</dd>
+              </div>
+              <div>
+                <dt>ARAÇLAR</dt>
+                <dd><b>W</b> Taşı, <b>E</b> Döndür, <b>R</b> tutamaçları büyütür. <b>Odak</b>: F; <b>Yakalama</b>: Ctrl+Shift+S. <b>Yerel</b>, eklemin kendi eksenlerini kullanır; <b>Global</b>, sahne eksenlerini.</dd>
+              </div>
+              <div>
+                <dt>Kaydet</dt>
+                <dd>Bir ad yazın, ardından <b>Kaydet</b>'e basın. Arama kütüphaneyi filtreler; kayıtlı her satırda bir küçük resim, bir <b>Yükle</b> düğmesi ve silme kontrolü bulunur.</dd>
+              </div>
+              <div>
+                <dt>Arkaplan</dt>
+                <dd><b>Gradyan</b>, <b>Düz renk</b>, <b>Saydam</b> veya <b>HDRI</b>. Bir .hdr dosyası yükleyin, ardından Dönüş, Bulanıklık ve Güç değerlerini ayarlayın; <b>Kaldır</b> temizler. <b>Zemin ızgarası</b> zemini açar veya kapatır.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>Sağ sütundaki Poz kartı</b>, Geri Al ve Yinele'yi tekrarlar; Seçili eklem, Karakterler, T-poz/A-poz ve kütüphanenin Dışa Aktar/İçe Aktar düğmelerini barındırır. Sol şerit hızlı işlem sütunudur.</p>
+
+            <ul class="takeaways">
+              <li><b>Kontrol ve Gizmo farklı boyutlardadır.</b> Kontrol tuttuğunuz dairedir; Gizmo eksen tutamacıdır. Biri küçükse diğeri yine de sorunsuz olabilir.</li>
+              <li><b>R tutamaç adımları</b> 150 → 200 → 250 → 300 → 150. Kesin bir değer için Boyutlar kaydırıcısını kullanın.</li>
+              <li><b>İki sıfırlama, iki iş.</b> Poz kartındaki Sıfırla kamerayı, görünürlüğü ve kayıtlı kütüphaneyi korur. Gelişmiş'teki Her şeyi sıfırla ise bunları da fabrika ayarlarına döndürür.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="camera" aria-labelledby="camera-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> Kamera</p>
+          <h2 id="camera-h">Kamera, lens, <em>üç görünüm.</em></h2>
+          <p class="chapter-lede">Kamerayı döndürmek için sürükleyin; figür poz verdiğiniz yerde kalır. Kamera kartı, enstantane ile çekim arasındaki farkı anlatır.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Kamera kartını büyüt">
+                <img src="/assets/guide-3d/camera.webp" width="560" height="724" loading="lazy" decoding="async" alt="Persp ve Orto düğmeleri, 38 mm lens kaydırıcısı, Ön, Yan, Üst ve Tümünü sığdır düğmeleri ile bir kompozisyon kılavuzu menüsü içeren Kamera kartı.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 06</span><span>Persp görünümünde kamera. Orto, Lens kaydırıcısını Orto ölçeğiyle değiştirir.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Persp veya Orto.</b> Perspektif derinlik verir; Orto, profil, plan ve dönüşler için paralel teknik bir görünüm sunar. Orto ölçeği bu görünümün genişliğini belirler.</li>
+              <li><b>Lens 14–400 mm aralığında çalışır.</b> 24–35 mm geniş ve dramatik, 50 mm doğal, 85 mm ve üzeri özellikleri sıkıştırır, 400 mm ise sıkı bir kırpmadır.</li>
+              <li><b>Ön, Yan ve Üst kamerayı hizalar.</b> <span class="kbd">Numpad 1</span>, <span class="kbd">3</span> ve <span class="kbd">7</span> aynı işi yapar; karşı taraf için <span class="kbd">Ctrl</span> tuşunu basılı tutun. <span class="kbd">0</span> veya Tümünü sığdır, her figürü çerçeveye alır.</li>
+              <li><b>Kompozisyon kılavuzları</b> üçte bir kuralını, altın oranı veya orta artıyı bindirir. Bu bir çerçeveleme yardımcısıdır; görüntüde olmasını istiyorsanız Yakalama bölümünde <b>Kılavuzları dahil et</b> seçeneğini işaretleyin.</li>
+              <li><b>Gezinti:</b> <span class="kbd">Alt</span>+sürükle döndürme, <span class="kbd">Alt</span>+orta tuşla sürükleme kaydırma, tekerlek yakınlaştırma. Perspektif ↔ Orto için <span class="kbd">5</span> veya <span class="kbd">Numpad 5</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="lights" aria-labelledby="lights-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> Işıklar</p>
+          <h2 id="lights-h">GÖRSEL kartı <em>bir ışık laboratuvarıdır.</em></h2>
+          <p class="chapter-lede">GÖRSEL bir resim yüklemez. Render için üç ışığı, pozlamayı ve Lineart'ı tutar.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Görsel ışık kartını büyüt">
+                <img src="/assets/guide-3d/image.webp" width="560" height="1600" loading="lazy" decoding="async" alt="Ana, Dolgu ve Kenar ışık düğmeleri; yoğunluk, sıcaklık, yön, yükseklik, gölgeler, ton eşleme, pozlama, kontrast ve Lineart içeren GÖRSEL kartı.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 07</span><span>GÖRSEL, görüntü yükleyici değil; aydınlatma ve renk derecelendirme kartıdır. Uzun kart, büyütüldüğünde daha kolay okunur.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Bir ışık seçin, sonra düzenleyin.</b> Ana ışık ana aydınlatmadır, dolgu ışığı gölge tarafını aydınlatır, arka/kenar ışığı arka kenarı çizer. Aşağıdaki her kaydırıcı seçili ışığa uygulanır.</li>
+              <li><b>Yoğunluk, Sıcaklık ve yön.</b> Sıcaklık 2000–12000 K arasında, mum kırmızısından buz mavisine kadar değişir. Yatay yön ışığı figürün çevresinde döndürür; Yükseklik ise ışığı ufuktan tam tepeye doğru eğer.</li>
+              <li><b>Gölgeler ve zemin gölgesi.</b> Gölgeler, ana ışığın düşen gölgesini değiştirir. Zemin gölgesi, figürün altına yumuşak bir temas gölgesi yerleştirir.</li>
+              <li><b>Ton eşleme, Pozlama, Kontrast.</b> Bunlar görünüm alanını ve Beauty (güzellik) geçişini derecelendirir. ACES Filmic sinematiktir; AgX daha yumuşaktır; Linear ve Off teknik görünüm seçenekleridir.</li>
+              <li><b>Lineart</b>, tüm figürlerin üzerine 3D mürekkep konturu çizer. Beauty render'ının bir parçasıdır; ayrı bir geçiş değildir.</li>
+            </ul>
+            <p class="guide-note"><b>Burada iki kart gizlidir.</b> Sahne parçaları ve Gelişmiş, bu kaydırıcıların altında GÖRSEL içinde bulunur. Sağ sütunda kendi kartları yoktur.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="joint" aria-labelledby="joint-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> Seçili eklem</p>
+          <h2 id="joint-h">Daraltılmış kart, <em>size her şeyi anlatır.</em></h2>
+          <p class="chapter-lede">Seçili eklem, bir eklem dairesine tıklayana kadar sessiz kalır. Ardından kemiği adlandırır ve kesin değerleri gösterir.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Seçili eklem kartını büyüt">
+                <img src="/assets/guide-3d/selected-joint.webp" width="560" height="878" loading="lazy" decoding="async" alt="Pelvis'i, 12, -8 ve 0 derecelik dönüş alanlarını, sıfır konum alanlarını ve ayna düğmelerini gösteren Seçili eklem kartı.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 08</span><span>Pelvis seçili. Dönüş derece cinsinden gösterilir; kök eklem için konum görünür.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Önce bir daireye tıklayın.</b> Kart, kemik adıyla ve X, Y, Z üzerindeki yerel dönüşüyle dolar. O zamana kadar “Bir eklem seç” yazar.</li>
+              <li><b>Sayılar mutlaktır.</b> Eklemi tam olarak ayarlamak için bir değer girin; görünüm alanı girişte güncellenir. Sürükleme görecelidir, bu yüzden alanlar kesin değeri verir.</li>
+              <li><b>Konum yalnızca kök içindir.</b> Kök kemiği seçiliyken Pos X/Y/Z görünür; böylece tüm figürü kaydırabilirsiniz. Diğer eklemler döner, kaymaz.</li>
+              <li><b>Bu eklemi sıfırla</b> yalnızca o kemiği geri getirir. <b>L → R</b>, <b>R → L</b> ve <b>Tarafları değiştir</b> yalnızca seçili eklemi değil, tüm pozu aynalar.</li>
+              <li><b>Hiçbir şey bağlı değil mi?</b> Gizmo'yu ayırmak için <span class="kbd">Q</span> tuşuna basın, sonra tekrar bağlamak için bir daireye tıklayın. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> ve <span class="kbd">Ctrl</span>+<span class="kbd">Y</span> poz düzenlemelerini geri alır ve yeniden uygular.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tool-view" aria-labelledby="tool-view-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> Araç görünümü</p>
+          <h2 id="tool-view-h">Araç görünümü: <em>derinin altındaki iskelet.</em></h2>
+          <p class="chapter-lede">Tutamaçlar, kemikler veya yakalama engel olduğunda başvuracağınız bir tanılama kartı. POSE içinde katlanmıştır.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Araç görünümü kartını büyüt">
+                <img src="/assets/guide-3d/tool-view.webp" width="560" height="1238" loading="lazy" decoding="async" alt="Rigi göster, Kontrolleri gizle, Tüm kemikler, gizmo eksenleri, Hassas ve Serbest hassasiyet ile yakalama ayarlarını içeren Araç görünümü kartı.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 09</span><span>Araç görünümü açık. İskelet kafesi ve yakalama kontrolleri burada bulunur.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Rigi göster</b>, iskelet kafesini yeşil çizgilerle çizer. <b>Tüm kemikler</b>, ana eklemlerden her kemiğe ve parmağa kadar geçiş yapar.</li>
+              <li><b>Kontrolleri gizle</b>, POSE kartındaki Kontroller ile aynı anahtardır. Hiçbir şeyi tutamıyorsanız iki kartı da kontrol edin.</li>
+              <li><b>Gizmo düğmesi Döndür ile Taşı arasında geçiş yapar.</b> <span class="kbd">W</span> ve <span class="kbd">E</span> doğrudan o araçlara geçer; <span class="kbd">R</span> tutamaçları büyütür.</li>
+              <li><b>Bir seferde bir eksen.</b> <span class="kbd">X</span>, <span class="kbd">Y</span> ve <span class="kbd">Z</span> gizmo'yu kısıtlar; XYZ serbest bırakır. <span class="kbd">A</span> tüm eksenleri sıfırlar, <span class="kbd">Q</span> gizmo'yu ayırır.</li>
+              <li><b>Fine, Free ve Snap.</b> Ctrl ve Shift, sürükleme sırasında hassasiyeti değiştirir. Snap, Açı yakalama (15°) ve Izgara yakalama (0,1) değerlerine kilitlenir; iki değer de düzenlenebilir.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="scene-parts" aria-labelledby="scene-parts-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> Sahne parçaları</p>
+          <h2 id="scene-parts-h">Sahne parçaları: <em>aslında orada olanlar.</em></h2>
+          <p class="chapter-lede">Sahnedeki her mesh grubunun bir listesi, her birinin bir gözü ve bir izole düğmesi.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Sahne parçaları kartını büyüt">
+                <img src="/assets/guide-3d/scene-parts.webp" width="560" height="500" loading="lazy" decoding="async" alt="Göz düğmesi ve yalıtım düğmesi olan tek bir Group33585 satırı gösteren Sahne parçaları kartı.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 10</span><span>Sahne parçaları. Hazır mankenlerde ham ağ adları normaldir.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Ham adlar normaldir.</b> Hazır Kız ve Erkek mankenlerinin her biri tek bir ağ grubu olarak içe aktarılır; bu yüzden liste <code>Group33585</code> gibi bir ad gösterebilir. Bu bozuk bir içe aktarma değildir.</li>
+              <li><b>Göz gizler; çerçeve yalıtır.</b> Göz, bir parçayı sahneden gizler. Çerçeve yalnızca o parçayı gösterir; <span class="kbd">Esc</span> veya <b>Görünürlüğü geri al</b> her şeyi geri getirir.</li>
+              <li><b>Liste etkin karakteri izler.</b> Satırlar yanlış figüre ait görünüyorsa önce Karakterler'den doğru adı seçin.</li>
+              <li><b>Arkaplanlar burada değildir.</b> Gradyan, düz renk, saydam ve HDRI seçenekleri sol şeritteki Arkaplan kartındadır.</li>
+            </ul>
+            <p class="guide-note"><b>Neden tek satır?</b> Hazır mankenlerin her biri tek bir deri ağıdır; ayrı uzuv setleri yoktur. İçe aktarılan çok parçalı sahnelerde Sahne parçaları daha kullanışlı olur.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="advanced" aria-labelledby="advanced-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> Gelişmiş</p>
+          <h2 id="advanced-h">Gelişmiş ayarlar, <em>tahmin yürütmeden.</em></h2>
+          <p class="chapter-lede">Gölge kalitesi, vinyet, alan derinliği, ortam gölgelemesi ve çok işe yarar bir sıfırlama düğmesi. GÖRSEL içinde katlanmıştır.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Gelişmiş kartı büyüt">
+                <img src="/assets/guide-3d/advanced.webp" width="560" height="1432" loading="lazy" decoding="async" alt="Gölge haritası, vinyet, alan derinliği kontrolleri, SSAO, kalite ve Her şeyi sıfırla içeren Gelişmiş kart.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 11</span><span>Gelişmiş. Alan derinliği ve SSAO kapalı başlar; Her şeyi sıfırla en altta bulunur.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Gölge haritası</b> gölge çözünürlüğünü belirler: Düşük 1024, Orta 2048, Yüksek 4096. Yüksek varsayılandır ve en temiz sonucu verir; düşük değer daha hızlıdır.</li>
+              <li><b>Vinyet</b> çerçeve kenarlarını karartır. <b>Alan derinliği</b> bulanıklık ekler; Odak uzaklıktır, Diyafram f/1.4–f/22 aralığında çalışır ve Hedefe odak kamerayı hedefe kilitler.</li>
+              <li><b>SSAO</b> kıvrımlara temas gölgesi ekler. <b>Kalite</b>, görünüm alanının ve yakalamanın maliyetini belirler.</li>
+              <li><b>Her şeyi sıfırla</b> rig'leri, geçmişi, parça görünürlüğünü, gizli figürleri, tutamaç boyutunu ve kamera çerçevesini fabrika durumuna döndürür. Kayıtlı poz kütüphanesi korunur.</li>
+              <li><b>Yakalama yumuşak mı?</b> Dışa aktarıcıyı suçlamadan önce alan derinliğini ve kaliteyi kontrol edin. İkisi de kameranın render ettiğini değiştirir.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="capture" aria-labelledby="capture-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Yakalama</p>
+          <h2 id="capture-h">Beş geçiş, <em>her biri tek tık.</em></h2>
+          <p class="chapter-lede">Yakalama PNG yazar. İhtiyacınız olanı seçin, önizlemeyi kontrol edin, ardından panoya veya doğrudan diske gönderin.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Yakalama iletişim kutusunu büyüt">
+              <img src="/assets/guide-3d/capture-dialog.webp" width="800" height="901" loading="lazy" decoding="async" alt="1x, 2x, 4x, 4K ve 8K çözünürlük, renderlanmış önizleme, arka plan ve geçiş düğmeleri ile Kopyala, Tahtaya ekle ve Diske kaydet işlemlerini içeren yakalama iletişim kutusu.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Şekil 12</span><span>Yakalama iletişim kutusu: beş geçiş, üç arka plan, üç hedef.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+        </figure>
+
+        <div class="pass-strip">
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Beauty geçişini büyüt"><img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Beauty geçişi: ışık, gölge, kontur ve gradyan arka planla tamamen gölgelendirilmiş bir manken."></button></div>
+            <figcaption><span class="fig-no">Şekil 13</span>Güzellik · Son kare</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Alfa geçişini büyüt"><img src="/assets/guide-3d/pass-alpha.webp" width="720" height="450" loading="lazy" decoding="async" alt="Alfa geçişi: beyaz üzerinde poz verilmiş mankenin tamamen siyah silueti."></button></div>
+            <figcaption><span class="fig-no"> Şekil 14</span>Alfa · Silüet</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Derinlik geçişini büyüt"><img src="/assets/guide-3d/pass-depth.webp" width="720" height="450" loading="lazy" decoding="async" alt="Derinlik geçişi: gri tonlarda manken, kameraya yakın yerler daha parlak."></button></div>
+            <figcaption><span class="fig-no"> Şekil 15</span>Derinlik · 8-bit gri</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Normal geçişi büyüt"><img src="/assets/guide-3d/pass-normal.webp" width="720" height="450" loading="lazy" decoding="async" alt="Normal geçişi: manken, macenta, mavi ve yeşil yüzey normalleri."></button></div>
+            <figcaption><span class="fig-no"> Şekil 16</span>Normal · yüzey renkleri</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Wire geçişini büyüt"><img src="/assets/guide-3d/pass-wireframe.webp" width="720" height="450" loading="lazy" decoding="async" alt="Wire geçişi: siyah zemin üzerinde camgöbeği üçgen kenarlardan oluşan manken."></button></div>
+            <figcaption><span class="fig-no">Şekil 17</span>Tel kafes · üçgen kenarlar</figcaption>
+          </figure>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Çözünürlük.</b> 1×, 2×, 4×, 4K veya 8K; varsayılan 2×'tir. Bilgi satırı son piksel boyutunu gösterir. Çıktı PNG'dir.</li>
+          <li><b>Geçişler.</b> Beauty (son), Alpha (siyah siluet), Depth (8-bit gri), Normal (yüzey renkleri) ve Wire (tel kafes). Bir set dışa aktarmak için birkaçını seçin; en az bir geçiş açık kalmalıdır.</li>
+          <li><b>Arka plan.</b> Sahne, Saydam veya Beyaz. Alfa seçiliyken <b>Alfa geçişi beyaz zemin</b> üzerinde görünür. <b>Kılavuzları dahil et</b>, kompozisyon katmanını ekler.</li>
+          <li><b>Önce önizleyin.</b> Önizleme render'ı çerçeveyi kontrol eder. Görüntüyü kopyala, Tahtaya ekle veya Diske kaydet, görüntüyü istediğiniz yere gönderir.</li>
+          <li><b>Kısayollar.</b> <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span> bu iletişim kutusunu açar. <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> doğrudan tahtaya yakalar. Derinlik 8 bittir, 16 bit değil.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="saving" aria-labelledby="saving-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> Kaydetme ve anahtarlar</p>
+          <h2 id="saving-h">Pozu koruyun. <em>Anahtarları saklayın.</em></h2>
+          <p class="chapter-lede">Kayıtlı bir poz; bir küçük resim, bir ad ve iki figürden oluşur. Kütüphane Her şeyi sıfırla'dan sonra da kalır ve JSON olarak dışa aktarılır.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Kaydet kartını büyüt">
+                <img src="/assets/guide-3d/left-save.webp" width="560" height="625" loading="lazy" decoding="async" alt="Bir poz adı alanı, Kaydet düğmesi, bir arama alanı ve boş kütüphane mesajı ile Kaydet kartı.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Şekil 18</span><span>Henüz poz kaydedilmemişken Kaydet kartı. Kayıtlı satırlar arama alanının altında görünür.</span><span class="fig-hint">Büyütmek için tıklayın</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Ad verin, sonra Kaydet.</b> Boş ad otomatik bir ad alır. Kütüphane en fazla 20 poz tutar.</li>
+              <li><b>Yükle iki figürü de geri getirir.</b> Her satırda bir küçük resim vardır; silme satırı kaldırır. Kayıtlı pozlar tek bir karaktere bağlı değildir.</li>
+              <li><b>Dışa Aktar ve İçe Aktar</b>, tüm kütüphaneyi bir .json dosyasına yazar ve geri okur. Yedek olarak ya da pozları başka bir makineye taşımak için kullanın.</li>
+              <li><b>Her şeyi sıfırla kütüphaneyi korur.</b> Rig'leri ve görünümü sıfırlar; kaydedilmiş çalışmanızı değil.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">W</span></td><td>Taşıma gizmosu</td></tr>
+              <tr><td><span class="kbd">E</span></td><td>Döndürme gizmosu</td></tr>
+              <tr><td><span class="kbd">R</span></td><td>Tutamaç boyutunu büyüt, 150 → 300 → 150</td></tr>
+              <tr><td><span class="kbd">Q</span></td><td>Gizmo'yu eklemden ayır</td></tr>
+              <tr><td><span class="kbd">X</span> <span class="kbd">Y</span> <span class="kbd">Z</span></td><td>Gizmo'yu tek eksene sınırla</td></tr>
+              <tr><td><span class="kbd">A</span></td><td>Tüm eksenler serbest (XYZ)</td></tr>
+              <tr><td><span class="kbd">F</span></td><td>Seçili rig'e odaklan</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">Numpad 0</span></td><td>Tüm sahneyi sığdır</td></tr>
+              <tr><td><span class="kbd">5</span> / <span class="kbd">Numpad 5</span></td><td>Persp ↔ Orto</td></tr>
+              <tr><td><span class="kbd">Numpad 1</span> <span class="kbd">3</span> <span class="kbd">7</span></td><td>Ön, Yan, Üst (karşıtı için Ctrl)</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>Pozu geri al / yinele</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span></td><td>Yakalama iletişim kutusunu aç</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span></td><td>Doğrudan tahtaya yakala</td></tr>
+              <tr><td><span class="kbd">Shift</span>+<span class="kbd">F</span> / <span class="kbd">Esc</span></td><td>Tam ekran / yalıtımı geri al</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>Düzeltmeler</span> En çok sorulan sorular</p>
+          <h2 id="faq-h">Bir şey <em>anlamını yitirmeye başlarsa.</em></h2>
+          <p>İnsanların önce sorduğu dokuz soru, gerçekten düzelten kontrolle yanıtlandı. Aşağıdaki yolların hepsi uygulamada; bu sayfada değil.</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Model kırıldı veya bir eklem tuhaf bir yere atladı. Şimdi ne yapmalı?</summary>
+            <div class="faq-a"><p>POSE kartında <b>Sıfırla</b> tuşuna basın. Bu, her iki rig'i de başlangıç pozuna döndürür ve ezilmiş eklem konumlarını kurtarır. Tüm sahne yanlışsa <b>GÖRSEL → Gelişmiş → Her şeyi sıfırla</b> yolunu izleyin. Bu ayrıca kamerayı, görünürlüğü ve tutamaç boyutunu sıfırlar; kayıtlı pozlarınızı korur.</p></div>
+          </details>
+
+          <details>
+            <summary>Rig sürüklediğimde hareket etmiyor.</summary>
+            <div class="faq-a"><p>Üç şeyi kontrol edin: <b>Kontroller</b> POSE kartında açık mı, araç kilitli bir eksen yerine <b>Taşı</b> veya <b>Döndür</b> mü, sürüklediğiniz figür <b>Karakterler</b> içinde etkin olan mı? Önce bir eklem dairesine tıklayın; gizmo o ekleme bağlanır.</p></div>
+          </details>
+
+          <details>
+            <summary>Kontrol daireleri kayboldu.</summary>
+            <div class="faq-a"><p>POSE kartında <b>Kontroller</b>'i tekrar açın. <b>Araç görünümü</b>'nün aynı şeyi denetleyen ikinci bir <b>Kontrolleri gizle</b> düğmesi vardır; ikisini de kontrol edin. Tüm rig gizliyse karakterin adının yanındaki gözü kullanın.</p></div>
+          </details>
+
+          <details>
+            <summary>Kontroller tutulamayacak kadar küçük.</summary>
+            <div class="faq-a"><p>Sol şeritte <b>Boyutlar</b>'ı açıp <b>Kontrol</b> değerini yükseltin veya görünüm alanında <span class="kbd">R</span> tuşuna basarak tutamaçları 150'den 200, 250 ve 300'e büyütün. <b>Gizmo</b>, eksen tutamacı için ayrı bir kaydırıcıdır. Daha hassas hareket için sürüklerken <span class="kbd">Ctrl</span> tuşunu basılı tutun.</p></div>
+          </details>
+
+          <details>
+            <summary>Bu kılavuzdaki bir ayar eksik.</summary>
+            <div class="faq-a"><p>Çoğu kart daralır: açmak için kart başlığına tıklayın. Bazı satırlar yalnızca bağlama göre görünür. <b>Orto ölçeği</b>, Orto görünümünde Lens'in yerini alır; konum alanları yalnızca kök eklem için görünür. <b>GÖRSEL</b> adlı kart ışıkları barındırır, bir görüntü dosyasını değil.</p></div>
+          </details>
+
+          <details>
+            <summary>Hiçbir şey hareket etmiyor, kamera bile.</summary>
+            <div class="faq-a"><p>3D odanın etkin olduğundan emin olmak için <span class="kbd">Ctrl</span>+<span class="kbd">3</span> tuşuna basın veya üst mod çubuğunda <b>3D Poz</b>'a tıklayın. Yakalama iletişim kutusu açıksa <span class="kbd">Esc</span> ile kapatın. Ardından rig'e odaklanmak için <span class="kbd">F</span> tuşuna basın; hâlâ kayıpsa <span class="kbd">0</span> tüm sahneyi sığdırır.</p></div>
+          </details>
+
+          <details>
+            <summary>Karakter yok.</summary>
+            <div class="faq-a"><p><b>Karakterler</b> kartını açıp Kız veya Erkek'in yanındaki gözü kontrol edin; kapalı göz o figürün gizli olduğu anlamına gelir. Etkin rig'i ortaya getirmek için <span class="kbd">F</span>, tüm figürleri sığdırmak için <span class="kbd">0</span> tuşuna basın. 0.2× boyut da figürü ilk başta kayıp gibi gösterebilir.</p></div>
+          </details>
+
+          <details>
+            <summary>Poz karmakarışık oldu ve başlangıca dönmek istiyorum.</summary>
+            <div class="faq-a"><p>POSE kartında <b>Sıfırla</b> tuşuna basarak iki figürü de başlangıç pozuna döndürün. <b>T-pose</b> ve <b>A-pose</b> yalnızca kolları sıfırlar. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> poz geçmişinde geri gider; <b>Her şeyi sıfırla</b> ise kayıtlı poz kütüphanesini korur.</p></div>
+          </details>
+
+          <details>
+            <summary>3D panel kapandı ve bulamıyorum.</summary>
+            <div class="faq-a"><p>Üst mod çubuğunda <b>3D Poz</b>'a tıklayın veya <span class="kbd">Ctrl</span>+<span class="kbd">3</span> tuşlarına basın. Uygulama içi yardım hâlâ “3D'ye tıklayın” diyor; oysa düğmede “3D Poz” yazıyor. Pano ve çizim odaları yerlerinde kalır.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">Sıradaki rehber</p>
+        <h2 id="next-h">Şimdi <em>panoya bir şey koyun.</em></h2>
+        <p>Referans rehberi sonsuz tuvali, görsel ve video içe aktarmayı, grupları, paletleri, notları ve hepsini besleyen ArtStation panelini kapsar.</p>
+        <a class="next-link" href="/tr/reference-board/">Referans rehberini açın <span aria-hidden="true">→</span></a>
+        <div class="next-alt">
+          <a href="/tr/drawing/">Çizim rehberi</a>
+          <a href="/tr/3d-pose/">3D poz rehberi</a>
+          <a href="/tr/#download">TailRef'i indirin</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Topla. Çiz. Poz ver. Oynat.</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/tr/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>Referanslarla çalışan sanatçılar için ücretsiz, açık kaynak bir çalışma alanı.</p>
+      <p class="foot-version">Sürüm 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Alt bilgi">
+      <div>
+        <h3>Yazılım</h3>
+        <a href="/tr/#download">İndir</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Sürümler</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Kaynak kodu</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Sorunlar</a>
+      </div>
+      <div>
+        <h3>Topluluk</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io sayfası</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Geliştirme günlüğü</a>
+        <a href="/support/">Projeyi destekleyin</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Portfolyo</a>
+      </div>
+      <div>
+        <h3>Rehberler</h3>
+        <a href="/tr/3d-pose/">3D Poz</a>
+        <a href="/tr/reference-board/">Referans panosu</a>
+        <a href="/tr/drawing/">Çizim</a>
+      </div>
+      <div>
+        <h3>Proje</h3>
+        <a href="/news/">Haberler</a>
+        <a href="/tr/#faq">SSS</a>
+        <a href="/tr/pureref-alternative.html">PureRef ile karşılaştır</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Lisans</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Belgeler</a>
+        <a href="/stats/">İstatistikler</a>
+        <a href="/privacy.html">Gizlilik</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">TailRef, Adobe, Autodesk veya Pinterest ile bağlantılı değildir.</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Büyütülmüş figür" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="Büyütülmüş figürü kapat">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

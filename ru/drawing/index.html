@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Руководство по рисованию — каждая панель в TailRef Studio</title>
+<meta name="description" content="Визуальное руководство по рисованию в TailRef Studio: слои, чувствительные к нажиму кисти, свои кисти, цвет, FX-эффекты, рисование по фото и экспорт.">
+  <link rel="canonical" href="https://tailref.github.io/ru/drawing/"><link href="https://tailref.github.io/drawing/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/drawing/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/drawing/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/drawing/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/drawing/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/drawing/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/drawing/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/drawing/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/drawing/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/drawing/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/drawing/" hreflang="x-default" rel="alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio новости" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="zh_CN" property="og:locale:alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="Руководство по рисованию — каждая панель в TailRef Studio">
+<meta property="og:description" content="Каждая панель в комнате для рисования: инструменты, библиотека кистей, пользовательские кисти, цвет, слои, двадцать FX эффектов, рисование поверх фотографии, экспорт и восстановление.">
+<meta property="og:url" content="https://tailref.github.io/ru/drawing/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-draw/og-draw.jpg">
+<meta property="og:image:alt" content="Рабочее пространство для рисования в TailRef Studio с фотографией манекена, библиотекой кистей, цветовым кругом и стеком слоев">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Руководства">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Руководство по рисованию — каждая панель в TailRef Studio">
+<meta name="twitter:description" content="Тур по рабочей комнате рисования простыми словами: кисти, давление, слои, FX, трассировка по фото, экспорт и исправления, о которых люди спрашивают в первую очередь.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-draw/og-draw.jpg">
+<meta name="twitter:image:alt" content="Рабочее пространство рисования TailRef Studio">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-draw/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/ru/drawing/#page",
+      "url": "https://tailref.github.io/ru/drawing/",
+      "name": "Руководство по рисованию — каждая панель в TailRef Studio",
+      "description": "Визуальное руководство по рабочей комнате рисования TailRef Studio: слои, кисти с чувствительностью к давлению, пользовательские кисти, цвет, двадцать FX эффектов, рисование поверх фото, экспорт, настройки и восстановление.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/ru/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/ru/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/ru/drawing/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/ru/drawing/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/ru/drawing/#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://tailref.github.io/ru/drawing/#article",
+      "headline": "Стол, панель за панелью.",
+      "description": "Визуальное руководство по рабочей комнате рисования TailRef Studio: слои, кисти с чувствительностью к давлению, пользовательские кисти, цвет, двадцать FX эффектов, рисование поверх фото, экспорт, настройки и восстановление.",
+      "inLanguage": "ru",
+      "image": {
+        "@id": "https://tailref.github.io/ru/drawing/#primaryimage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io",
+        "sameAs": [
+          "https://github.com/Roxsmb",
+          "https://roxsmb.itch.io"
+        ]
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/ru/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://tailref.github.io/ru/drawing/#page"
+      },
+      "isPartOf": {
+        "@id": "https://tailref.github.io/ru/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/ru/#app"
+      },
+      "articleSection": "Руководства",
+      "hasPart": {
+        "@id": "https://tailref.github.io/ru/drawing/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/ru/drawing/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-draw/og-draw.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-draw/og-draw.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "Рабочее пространство рисования TailRef Studio с фотографией манекена, библиотекой кистей, цветовым кругом и стеком слоёв",
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/ru/drawing/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TailRef Studio",
+          "item": "https://tailref.github.io/ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Руководство по рисованию",
+          "item": "https://tailref.github.io/ru/drawing/"
+        }
+      ],
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/ru/drawing/#howto",
+      "name": "Рисование поверх референса в TailRef Studio",
+      "description": "Пять шагов, которые приведут вас от фотографии или пустого холста к экспортированному рисунку.",
+      "inLanguage": "ru",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Выберите поверхность.",
+          "text": "Выберите фото на доске и нажмите Начать рисовать в свойствах выбора, или создайте пустой холст из Новый холст рисования панели «Референс». Фото сохраняет обрезку и становится Слой 1; пустой холст открывается в выбранном вами размере, до 8192 пикселей."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Выберите кисть.",
+          "text": "Нажмите B, затем кликните по карте кисти в БИБЛИОТЕКА КИСТЕЙ. Оранжевая рамка обозначает активную кисть. [ и ] уменьшают и увеличивают размер наконечника, не оставляя следа на холсте."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Установите цвет и интенсивность.",
+          "text": "Нажмите C для цветового круга, X для обмена двух образцов и I для выбора цвета с холста. Размер, Непрозрачность и Сглаживание находятся на панели параметров под инструментами."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Выберите слой.",
+          "text": "Добавьте слой с помощью + на панели Слои. Оставьте фотографию на Слой 1; рисуйте эскиз на Эскиз и наложение теней на Тени выше него. Активная строка имеет оранжевую рамку."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Отделка и экспорт.",
+          "text": "Кнопка PNG на панели инструментов быстро записывает PNG. Ctrl+E открывает полное диалоговое окно экспорта для формата, масштаба и фона. Завершить в строке состояния покидает гостиную, не закрывая доску."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Начните с доски.",
+          "text": "Выберите фото и нажмите Начать рисовать. Редактор откроется с фото на Слое 1, обрезанным по рамке."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Добавьте слой для эскиза.",
+          "text": "Нажмите + в слоях и нарисуйте конструктивные линии на новом слое. Уменьшите непрозрачность Слоя 1, если фото слишком сильно видно под линиями."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Добавьте слой затенения.",
+          "text": "Добавьте еще один слой поверх скетча. Установите его режим смешивания на Умножение и создайте проход тени; фото и линии остаются под ним."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 9,
+          "name": "Используйте референс.",
+          "text": "Левая доска с референсами остается активной. Масштабируйте и перемещайте её, не покидая холст, или добавьте второе изображение для руки или цветовой заметки."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 10,
+          "name": "Закончите, когда рисунок будет держаться.",
+          "text": "Рисунок сохраняется с доской. Завершить покидает рабочее пространство рисования; Ctrl+2 возвращает к референсу, где предмет ждёт."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/ru/drawing/#faq",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Кисть не работает.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сначала проверьте активный слой: он должен быть видимым с глазиком, разблокированным и выбранным с оранжевой рамкой. Блокировка альфы на панели инструментов также блокирует новые пиксели. Поднимите Размер и Непрозрачность на панели параметров; [ и ] меняют размер. Если активен Ластик, нажмите B, чтобы вернуться к кисти."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Давление моего планшета не работает.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Откройте Настройки → Ввод и планшет. Установите Кривая нажима на Линейный и отметьте Обнаруженный указатель; если отображается Мышь, планшет не подключается к приложению. Включайте Нажим мыши только при рисовании мышью. Если Сглаживание слишком высоко, уменьшите его, чтобы снова почувствовать диапазон давления."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Цвет не изменится.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Панель Цвета редактирует образец переднего плана; сначала нажмите на передний образец. X меняет местами два образца, а I выбирает цвет с холста. Если режим смешивания слоя Цветовой тон, Насыщенность, ЦВЕТ или Свечение, краска смешивается иначе; установите его на Обычный для проверки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Панель исчезла.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите Tab один раз, чтобы скрыть или показать все панели. Если какая-то панель все еще отсутствует, откройте Настройки → Рисование и снова включите эту панель; Сбросить панели возвращает все панели на их стандартные места. Заголовок панели также имеет кнопки свернуть, вывести в отдельное окно и закрыть."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Эффект FX ничего не делает.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FX обрабатывает изображение под рисунком, так что выбранный слой с чернилами не имеет значения; меняется базовое фото или холст. Добавьте эффект из браузера, убедитесь, что его строка видна, затем проверьте Enabled / Visible, Непрозрачность и собственные разделы эффекта. Полностью прозрачный холст не имеет пикселей, которые эффект мог бы считывать."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Моя пользовательская кисть исчезла.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Смотрите под Свои кисти, а не в наборе, с которого вы начали. Создатель сохраняет новые кисти там. Импортирование только наконечника.abr загружает сам наконечник; вам всё равно нужно назвать его и нажать Создать кисть в создателе."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Я не могу отменить удаление слоя.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите Ctrl+Z в пределах лимита отмены. Лимит указан в Настройки → Производительность → Лимит шагов отмены; он варьируется от 5 до 200, а значение по умолчанию в редакторе — 30. Как только история превысит этот лимит, проверьте Хранилище и резервные копии на наличие сохранения или резервной копии."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Холст крошечный, и я не вижу фото.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите 0, чтобы вписать рисунок в окно, и 1 для фактического размера. Перемещайте с помощью инструмента Панорама, когда вы увеличены. Колесо масштабирует вокруг курсора; Настройки → Рисунок имеет Масштаб с привязкой к курсору, если вы предпочитаете центр холста."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Экспорт пуст или прозрачный.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сначала проверьте Охват: Только выделение требует выделения, Видимая область экспортирует только то, что на экране, а Вся доска экспортирует доску. Отключите Прозрачный, если хотите доску или белый фон. Только рисунки предназначено для удаления фото и оставления штрихов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Рисунок выглядит низкого разрешения при экспорте.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Откройте Экспорт и увеличьте Масштаб до 2x, 3x или 4x, или используйте Пользовательский. Следите за размером пикселя в превью перед нажатием Экспорт. DPI записывает поле разрешения печати; Масштаб изменяет количество пикселей."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">Пропустить и перейти к содержимому</a>
+
+<aside class="support-band" data-support-strip="" aria-label="Поддержать TailRef">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRef бесплатен для всех.</strong><span>Без подписки и рекламы. Если он помогает вам в работе, вы можете поддержать разработку.</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">Поддержать проект <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">Напомнить позже</button>
+  </div>
+</aside>
+
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/ru/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Главная">
+      <a href="/ru/3d-pose/">3D-поза</a>
+      <a href="/ru/reference-board/">Референсы</a>
+      <a href="/ru/drawing/" aria-current="page">Рисование</a>
+      <a href="/ru/#download">Скачать</a>
+    </nav>
+
+    <div class="head-actions">
+      <details class="lang-switch">
+        <summary aria-label="Язык: Русский"><span class="lang-code" aria-hidden="true">RU</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/drawing/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/drawing/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/drawing/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/drawing/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/drawing/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/drawing/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/drawing/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/drawing/">Português (Brasil)</a><a aria-current="true" data-lang="ru" lang="ru" hreflang="ru" href="/ru/drawing/">Русский</a><a data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/drawing/">简体中文</a></div>
+      </details>
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="Исходный код на GitHub">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-support" href="/support/" aria-label="Поддержать TailRef">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">Поддержка</span>
+      </a>
+      <a class="btn btn-sm head-download" href="/ru/#download">Скачать</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="Хлебные крошки">
+      <ol>
+        <li><a href="/ru/"> TailRef Studio </a></li>
+        <li><span aria-current="page"> Руководство по рисованию</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span> Практическое руководство 03</span><span>Рисование</span></p>
+        <h1 class="guide-title">Стол, <em>панель за панелью. </em></h1>
+        <p class="guide-lede">Слои, давление, кисти, которые вы создаёте сами, и стопка эффектов печати. Это руководство открывает каждую панель в комнате для рисования, включая те, что за свернутым заголовком.</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">Начните с пяти шагов</a>
+          <a class="link-arrow" href="#faq">Перейти к исправлениям <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>12 глав</span>
+          <span>Каждая панель</span>
+          <span>Обновлено 14 декабря 2026 года</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Увеличьте рабочее пространство для рисования">
+            <img src="/assets/guide-draw/hero.webp" width="2400" height="1350" alt="Рабочее пространство для рисования TailRef Studio: фотография манекена на холсте, библиотека кистей и доска для ссылок слева, цвета и слои справа." fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no"> Рис. 01</span><span>Чистый стол. Референс слева, холст посередине, цвет и слои справа. </span> <span class="fig-hint"> Нажмите, чтобы увеличить</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="Содержание руководства">
+      <div class="rail-head"><b>Contents</b><span>12 глав</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>Пять ходов, один рисунок</a></li>
+        <li><a href="#room"><span>02</span>Комната для рисования</a></li>
+        <li><a href="#tools"><span>03</span>Инструменты и панель кистей</a></li>
+        <li><a href="#library"><span>04</span>Библиотека кистей</a></li>
+        <li><a href="#pressure"><span>05</span>Давление и сглаживание</a></li>
+        <li><a href="#custom"><span>06</span>Создайте собственную кисть</a></li>
+        <li><a href="#colour"><span>07</span>Цвет</a></li>
+        <li><a href="#layers"><span>08</span>Слои</a></li>
+        <li><a href="#fx"><span>09</span>FX и печатная графика</a></li>
+        <li><a href="#photo"><span>10</span>Рисование поверх фото</a></li>
+        <li><a href="#export"><span>11</span>Экспорт</a></li>
+        <li><a href="#settings"><span>12</span>Настройки и восстановление</a></li>
+        <li><a href="#faq"><span>—</span>Если что-то сломается</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/ru/#download">Скачать <span aria-hidden="true">→</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>Содержание · 12 глав</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>Пять ходов, один рисунок</a></li>
+          <li><a href="#room"><b>02</b>Комната для рисования</a></li>
+          <li><a href="#tools"><b>03</b>Инструменты и панель кистей</a></li>
+          <li><a href="#library"><b>04</b>Библиотека кистей</a></li>
+          <li><a href="#pressure"><b>05</b>Давление и сглаживание</a></li>
+          <li><a href="#custom"><b>06</b>Создайте собственную кисть</a></li>
+          <li><a href="#colour"><b>07</b>Цвет</a></li>
+          <li><a href="#layers"><b>08</b>Слои</a></li>
+          <li><a href="#fx"><b>09</b>FX и печатная графика</a></li>
+          <li><a href="#photo"><b>10</b>Рисование поверх фото</a></li>
+          <li><a href="#export"><b>11</b>Экспорт</a></li>
+          <li><a href="#settings"><b>12</b>Настройки и восстановление</a></li>
+          <li><a href="#faq"><b>—</b>Если что-то сломается</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> Первый штрих <em>· пять шагов</em></p>
+          <h2 id="start-h">Пять движений, и <em>вы рисуете.</em></h2>
+          <p class="chapter-lede">Мастера проекта нет. Фото, кисть и один слой — достаточно, чтобы изучить комнату; пустой холст доступен нажатием одной кнопки.</p>
+        </header>
+
+        <div class="chapter-copy chapter-copy--wide">
+          <ol class="steps">
+            <li class="step"><div><b class="step-t">Выберите поверхность.</b><p>Выберите фото на доске и нажмите <b>Начать рисовать</b> в свойствах выбора, или создайте пустой холст из <b>Новый холст рисования</b> панели «Референс». Фото сохраняет обрезку и становится <b>Слой 1</b>; пустой холст открывается в выбранном вами размере, до 8192 пикселей.</p></div></li>
+            <li class="step"><div><b class="step-t">Выберите кисть.</b><p>Нажмите <span class="kbd">B</span>, затем кликните по карте кисти в <b>БИБЛИОТЕКА КИСТЕЙ</b>. Оранжевая рамка обозначает активную кисть. <span class="kbd">[</span> и <span class="kbd">]</span> уменьшают и увеличивают размер наконечника, не оставляя следа на холсте.</p></div></li>
+            <li class="step"><div><b class="step-t">Установите цвет и интенсивность.</b><p>Нажмите <span class="kbd">C</span> для цветового круга, <span class="kbd">X</span> для обмена двух образцов и <span class="kbd">I</span> для выбора цвета с холста. <b>Размер</b>, <b>Непрозрачность</b> и <b>Сглаживание</b> находятся на панели параметров под инструментами.</p></div></li>
+            <li class="step"><div><b class="step-t">Выберите слой.</b><p>Добавьте слой с помощью <b>+</b> на панели Слои. Оставьте фотографию на <b>Слой 1</b>; рисуйте эскиз на <b>Эскиз</b> и наложение теней на <b>Тени</b> выше него. Активная строка имеет оранжевую рамку.</p></div></li>
+            <li class="step"><div><b class="step-t">Отделка и экспорт.</b><p>Кнопка <b>PNG</b> на панели инструментов быстро записывает PNG. <span class="kbd"> Ctrl</span>+<span class="kbd">E</span> открывает полное диалоговое окно экспорта для формата, масштаба и фона. <b>Завершить</b> в строке состояния покидает гостиную, не закрывая доску.</p></div></li>
+          </ol>
+          <p class="guide-note"><b> Начало рисования обрезывается к фотографии. </b> Редактор сохраняет холст внутри рамки фотографии, поэтому вы не можете рисовать на окружающую доску. Используйте пустой холст, если рисунку нужно больше места, чем референс.</p>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> Комната для рисования</p>
+          <h2 id="room-h">Три зоны, <em>один стол. </em></h2>
+          <p class="chapter-lede">Комната для рисования хранит референс-доску, холст и элементы управления живописью в одном окне. Ничто не открывает отдельный документ.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте рабочую комнату для рисования с открытыми настройками кисти">
+              <img src="/assets/guide-draw/room-brush-settings.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="Полная рабочая комната для рисования TailRef Studio с доской для ссылок, библиотекой кистей, холстом, цветовым кругом и стеком слоёв.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 02</span><span>Комната с открытыми настройками кисти. Слева — референс и кисти; в центре — холст; справа — цвет и слои.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Левая панель</h3>
+            <p><b>Референс-доска</b> и <b>БИБЛИОТЕКА КИСТЕЙ</b>. Оба можно свернуть, вынести или закрыть через их заголовки.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Холст и две панели</h3>
+            <p>Холст заполняет центр. Панель инструментов и панель контекстных опций плавают над ним и могут скрываться.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>Правая панель</h3>
+            <p><b>Цвет</b> и <b>СЛОИ</b> используют правую колонку. Прокручивайте список слоев, когда стек становится большим.</p>
+          </div>
+        </div>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличьте закреплённую доску для ссылок">
+                <img src="/assets/guide-draw/reference-panel.webp" width="600" height="785" loading="lazy" decoding="async" alt="Закреплённая панель доски для ссылок, показывающая четыре рендера манекена и элементы управления масштабированием.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 03</span><span>Опорная доска остаётся закреплённой, пока вы рисуете. Это та же доска, с которой вы собираете.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Двигаются панели, а не документы.</b> Перетащите внешнюю границу любого дока, чтобы изменить его размер. Кнопки заголовка разворачивают, выдвигают и закрывают панель; <b>Настройки → Рисование → Сброс панелей</b> возвращает всё на место.</li>
+              <li><b>Tab скрывает все панели.</b> Одна клавиша дает вам весь холст; нажмите её снова, чтобы вернуть рабочее место. <b>Скрыть панели</b> в Настройки → Рисование — это тот же переключатель.</li>
+              <li><b>Справочная доска активна.</b> Масштабируйте, перемещайтесь, добавляйте изображение или откройте второе, не покидая холст. Ваши доски из режима Справка — это те же доски здесь.</li>
+              <li><b>Панель режима — это путь назад.</b> <b>3D-поза</b>, <b>Референс</b> и <b>Рисование</b> находятся в правом верхнем углу. <span class="kbd">Ctrl</span>+<span class="kbd">1</span> входит в Рисование; <span class="kbd">Ctrl</span>+<span class="kbd">2</span> возвращает в Справку.</li>
+              <li><b>Быстрые элементы управления на краю.</b> <b>Полосы кромки холста</b> размещает размер и прозрачность на левом краю холста. По умолчанию они выключены; включите их в Настройки → Рисование.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tools" aria-labelledby="tools-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> Инструменты и панель кистей</p>
+          <h2 id="tools-h">Инструмент, который вам нужен, <em>в один клик.</em></h2>
+          <p class="chapter-lede">Плавающая панель сохраняет инструменты в одном и том же порядке, а панель под ней изменяется в зависимости от выбранного инструмента. Выучите два ряда один раз, и остальное последует.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте панель инструментов рисования и панель опций">
+              <img src="/assets/guide-draw/toolbar.webp" width="1400" height="231" loading="lazy" decoding="async" alt="Панель инструментов рисования TailRef с инструментами Выбор, Кисть, Ластик, Заливка, Размазывание, Градиент и Панорама, а также панель опций кисти с размером, непрозрачностью и сглаживанием.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 04</span><span>Панель инструментов и панель опций кисти на 100%. Оранжевый инструмент активен.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+        </figure>
+
+        <div class="chapter-split">
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Выделение</dt>
+                <dd><b>V</b> перемещает слой или выделение. Маленький треугольник открывает прямоугольное выделение (<b>M</b>) и лассо (<b>L</b>); панель опций следует за активным режимом.</dd>
+              </div>
+              <div>
+                <dt>КИСТЬ</dt>
+                <dd><b>B</b>. Размер от 1 до 400 пикселей, непрозрачность и сглаживание; наконечник берётся из библиотеки кистей. Курсор кисти показывает её размер на холсте.</dd>
+              </div>
+              <div>
+                <dt>Карандаш</dt>
+                <dd><b>P</b>. Более жёсткий, ровный край, чем у кисти, со своим собственным размером, непрозрачностью и сглаживанием. Полезно для строительных линий и аккуратной штриховки.</dd>
+              </div>
+              <div>
+                <dt>Ластик</dt>
+                <dd><b>E</b>. Размер, непрозрачность, жёсткость и сглаживание. Стирает только на активном слое, поэтому можно отдельно очистить эскиз и проход затенения.</dd>
+              </div>
+              <div>
+                <dt>Заливка</dt>
+                <dd><b>Ведро с краской.</b> Заполняет текущим цветом; на панели параметров можно настроить непрозрачность и допуск. Выделение ограничивает область заливки.</dd>
+              </div>
+              <div>
+                <dt>Палец</dt>
+                <dd><b>Перетаскивание цвета.</b> Размер, сила и сглаживание. Оно перемещает уже присутствующие на слое пиксели, поэтому это инструмент смешивания, а не кисть.</dd>
+              </div>
+              <div>
+                <dt>Градиент</dt>
+                <dd><b>G</b>. Рисует от цвета переднего плана к прозрачному. На панели параметров находятся ползунок остановки, непрозрачность и тип градиента: стрелка, прямоугольник или эллипс.</dd>
+              </div>
+              <div>
+                <dt>Фигура</dt>
+                <dd><b>U</b>, когда инструмент формы включен. Прямоугольник, эллипс и стрелка с управляющими элементами заливки и обводки. Это быстрый способ заблокировать кадр или указатель.</dd>
+              </div>
+              <div>
+                <dt>Текст</dt>
+                <dd><b>T</b>. Добавляет текстовую заметку на рисунок; инспектор текста управляет шрифтом, размером и цветом. Текст остаётся элементом, а не запечёнными пикселями.</dd>
+              </div>
+              <div>
+                <dt>Пипетка</dt>
+                <dd><b>I</b>. Выбирает цвет с холста в образец переднего плана. Удобно, когда необходимо подобрать цвет к фотографии.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="chapter-copy">
+            <p>На правом конце панели: <b>Панорама</b> для перемещения увеличенного холста, увеличения и уменьшения масштаба, <b>Блокировка альфы</b>, отмены и повтора, быстрой <b>PNG</b> экспорта и стрелки, которая сворачивает панель.</p>
+            <ul class="takeaways">
+              <li><b>Панель опций контекстная.</b> Она показывает только те элементы управления, которые использует активный инструмент. Если ползунок исчезает, переключитесь на другой инструмент, и он вернется с нужным.</li>
+              <li><b>Блокировка альфа-канала останавливает прозрачность.</b>Замок на панели блокирует альфа-канал активного слоя, так что краска попадает только на уже существующие пиксели. Это самый быстрый способ перекрасить линию, не выходя за её пределы.</li>
+              <li><b> Отмена локальна для рисунка. </b> <span class="kbd"> Ctrl</span>+<span class="kbd">Z</span> и <span class="kbd">Ctrl</span>+<span class="kbd">Y</span> просматривают историю чертежа. Ограничение находится в настройках → производительности.</li>
+              <li><b> Кнопка PNG не является полным экспортом. </b> Она сразу же записывает PNG; <span class="kbd"> Ctrl</span>+<span class="kbd">E</span> открывает диалог с областью, масштабом и фоном.</li>
+              <li><b> Размер распределён между инструментами кистей. </b> <span class="kbd"> [</span> и <span class="kbd">] </span> изменяйте его во время рисования, и на панели параметров отображается число в пикселях.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="library" aria-labelledby="library-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> Библиотека кистей</p>
+          <h2 id="library-h">Сто кистей, <em>одна библиотека. </em></h2>
+          <p class="chapter-lede">Левая панель — это настоящая библиотека, а не выпадающий список. Паки — слева, кисти — посередине, а настройки кисти складываются внизу.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте Библиотеку кистей с открытыми настройками кисти">
+              <img src="/assets/guide-draw/brush-settings.webp" width="660" height="1085" loading="lazy" decoding="async" alt="Библиотека кистей TailRef с категориями, карточками кистей, звёздочками избранного и раскрытыми настройками кисти.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 05</span><span>Библиотека кистей с открытыми настройками кисти. Звезда сохраняет избранное; две другие кнопки импортируют.abr наконечник или открывают создатель кистей.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Категории</dt>
+            <dd><b>ИЗБРАННОЕ</b>, <b>Набор «Тушь»</b>, <b>Набор «Графит»</b>, <b>Набор «Уголь»</b>, <b>Набор «Мел»</b>, <b>Набор «Аэрограф»</b>, <b>Набор «Акварель»</b>, <b>Набор «Концепт»</b>, <b>Набор «Каллиграфия»</b>, <b>Набор «Текстуры и FX»</b> и <b>Свои кисти</b>. Стрелка указывает открытый набор.</dd>
+          </div>
+          <div>
+            <dt>Карточки кистей</dt>
+            <dd>Живой просмотр, название кисти и её размер по умолчанию. Нажмите на карточку, чтобы сделать её активной; оранжевая рамка и панель опций показывают активный наконечник.</dd>
+          </div>
+          <div>
+            <dt>Избранное</dt>
+            <dd>Звезда на карточке добавляет её в <b>ИЗБРАННОЕ</b>. Это фильтр, а не копия: уберите звезду, и она покидает список. Самая кисть остаётся в своём наборе.</dd>
+          </div>
+          <div>
+            <dt>Свернуть настройки кисти</dt>
+            <dd><b>Импорт.abr наконечника</b> загружает наконечник из файла.abr. <b>СОЗДАЙТЕ СВОЮ КИСТЬ</b> открывает полнофункциональный создатель. Размер, непрозрачность и сглаживание здесь не отображаются; они находятся на панели параметров.</dd>
+          </div>
+          <div>
+            <dt>Управление панелью</dt>
+            <dd>Заголовок разворачивает, выдвигает и закрывает панель. Потяните край дока, чтобы расширить библиотеку; карточки кистей находятся в отдельной колонке с прокруткой.</dd>
+          </div>
+        </dl>
+
+        <ul class="takeaways">
+          <li><b>Выберите кисть, а не готовый набор.</b> Карточка задаёт наконечник и его начальное поведение; панель параметров и создатель настраивают остальное.</li>
+          <li><b>Библиотека поставляется с 103 кистями.</b> Наборы охватывают эффекты чернил, графита, угля, мела, аэрографа, акварели, концепт-арт, каллиграфии и текстурные эффекты.</li>
+          <li><b>Пользовательские кисти — это отдельная категория.</b> Кисти, которые вы создаете или дорабатываете в редакторе, находятся там, отдельно от встроенных наборов.</li>
+          <li><b>Импорт предназначен для наконечников.</b> Кнопка говорит <b>Импорт.abr наконечника</b>; она загружает наконечник, а не весь предустановленный набор кисти. Назовите его и создайте кисть в редакторе.</li>
+          <li><b>Список прокручивается внутри панели.</b> Если набор выглядит коротким, прокрутите колонку кистей; панель категорий остается на месте.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="pressure" aria-labelledby="pressure-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> Давление и сглаживание</p>
+          <h2 id="pressure-h">Сделайте линию <em>своей.</em></h2>
+          <p class="chapter-lede">Та же кисть может ощущаться жесткой или мягкой. Три параметра определяют ощущение: давление, сглаживание и курсор.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличьте Настройки, Ввод и Планшет">
+                <img src="/assets/guide-draw/settings-input.webp" width="1600" height="1667" loading="lazy" decoding="async" alt="Настройки, Ввод и Планшет с кривой давления, давлением мыши и обнаруженным указателем.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 06</span><span>Настройки → Ввод и планшет на устройстве, которое определяет мышь. Под Подключенным указателем появляется подключенный планшет.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Кривая нажима</dt>
+                <dd><b>Мягко</b>, <b>Линейный</b> или <b>Жёсткий</b>. Линейный (Linear) сохраняет полный диапазон планшета; Мягкий (Soft) активируется при легких штрихах раньше; Жесткий (Hard) требует большего давления, прежде чем штрих достигнет полного размера.</dd>
+              </div>
+              <div>
+                <dt>Нажим мыши</dt>
+                <dd>Когда у мыши нет сенсора давления, это создает давление от скорости курсора. Для планшета оставьте выключенным.</dd>
+              </div>
+              <div>
+                <dt>Обнаруженный указатель</dt>
+                <dd>То, что сообщает компьютер прямо сейчас. Если он показывает <b>Мышь</b> при подключенном планшете, приложение не получает планшет как устройство с определением давления.</dd>
+              </div>
+              <div>
+                <dt>Сглаживание</dt>
+                <dd>В панели параметров. Более высокие значения успокаивают тремор руки, но добавляют небольшую задержку; 5% — оптимальное значение по умолчанию для работы с линиями. Оно сохраняется для каждого инструмента.</dd>
+              </div>
+              <div>
+                <dt>Курсор кисти</dt>
+                <dd>Настройки → Рисование: <b>Кольцо размера кисти</b>, <b>Только крест</b> или <b>Скрыт</b>. Кольцо показывает точный диаметр наконечника.</dd>
+              </div>
+              <div>
+                <dt>РАЗМЕР И ПРОЗРАЧНОСТЬ</dt>
+                <dd>В панели параметров. Размер варьируется от 1 до 400 пикселей; непрозрачность — от 0 до 100%. <span class="kbd">[</span> и <span class="kbd">]</span> изменяют размер без открытия панели.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>Если линия ступенчатая,</b> немного увеличьте Сглаживание перед сменой кисти. Если линия медлительная, уменьшите его. Давление и сглаживание отдельные параметры: одно изменяет форму штриха, другое — как быстро курсор следует за движениями.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="custom" aria-labelledby="custom-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> Создайте свою кисть</p>
+          <h2 id="custom-h">От наконечника <em>до поведения.</em></h2>
+          <p class="chapter-lede">Создатель — это полноценный редактор, а не поле для имени. Загрузите наконечник PNG, настройте, как он штампует, протестируйте штрих, затем сохраните его в библиотеку.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте верхнюю часть редактора созданных кистей">
+              <img src="/assets/guide-draw/brush-creator.webp" width="1500" height="975" loading="lazy" decoding="async" alt="Создайте собственную кисть: название кисти, категория, кнопка наконечника PNG, ползунки формы наконечника кисти, живой предварительный просмотр и область тестирования кисти.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 07</span><span>Верхняя часть создателя: название, категория, PNG наконечник или формообразующий наконечник, затем ползунки формы наконечника и живой предварительный просмотр.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Название кисти и категория</dt>
+            <dd>Дайте название кисти и выберите, где она будет находиться. Пользовательские кисти располагаются в разделе <b>Свои кисти</b> в библиотеке.</dd>
+          </div>
+          <div>
+            <dt>Взять наконечник кисти из PNG-изображения</dt>
+            <dd>Загружает штамп из PNG. Рекомендуется прозрачный PNG; белый фон автоматически преобразуется в маску.</dd>
+          </div>
+          <div>
+            <dt>Форма наконечника</dt>
+            <dd><b>Тип наконечника</b>, <b>Размер</b>, <b>жёсткость</b>, <b>Угол</b>, <b>Скруглённость</b>, <b>Интервал</b>, <b>Колебание шага</b>, <b>Непрозрачность</b> и <b>Поток</b>. Они определяют, как наконечник штампуется вдоль штриха.</dd>
+          </div>
+          <div>
+            <dt>Стек и динамика</dt>
+            <dd><b>Стек наконечников (мультивариант)</b>, <b>Динамика формы</b>, <b>Разброс</b>, <b>Текстура</b>, <b>Двойная кисть</b>, <b>Динамика цвета</b> и <b>Прочая динамика и кромка</b>. Открывайте раздел только тогда, когда это требуется для штриха.</dd>
+          </div>
+          <div>
+            <dt>ЖИВОЙ ПРЕДПРОСМОТР</dt>
+            <dd>Кривая в правом верхнем углу показывает ритм штампа до того, как вы прикоснетесь к холсту.</dd>
+          </div>
+        </dl>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте нижнюю половину редактора созданных кистей">
+              <img src="/assets/guide-draw/brush-creator-bottom.webp" width="1500" height="975" loading="lazy" decoding="async" alt="Нижняя половина Создайте собственную кисть: стек наконечников, динамика формы, разброс, текстура, двойная кисть, динамика цвета, прочая динамика и край, создать кисть и удалить выбранную пользовательскую кисть.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 08</span><span>Нижняя половина: разделы поведения при складывании, тестовый холст и кнопка Создать кисть.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <ul class="takeaways">
+          <li><b>Протестируйте перед сохранением.</b> <b>ЗОНА ТЕСТА КИСТИ</b> рисует с текущими настройками. <b>Отменить</b> делает шаг назад, <b>Очистить</b> стирает тест, а цветовая коробка меняет чернила теста.</li>
+          <li><b>Одна насадка, множество поведений.</b> Форма насадки — это отметка; разделы поведения при складывании определяют, как она разбросывается, варьируется и смешивается. Начните с формы насадки, затем добавляйте разделы по одному.</li>
+          <li><b>Пользовательская кисть сохраняется в библиотеке.</b> Нажмите <b>Создать кисть</b>; она появится под <b>Свои кисти</b>. Отдельного шага экспорта нет.</li>
+          <li><b>Импортируйте, затем создайте.</b>.abr Импорт загружает набросок. Дайте ему имя, настройте и нажмите <b>Создать кисть</b>; иначе это еще не кисть в библиотеке.</li>
+          <li><b>Удаление ограничено пользовательскими кистями.</b> Кнопка называется <b>Удалить выбранную пользовательскую кисть</b>; встроенные наборы остаются нетронутыми.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="colour" aria-labelledby="colour-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> Цвет</p>
+          <h2 id="colour-h">Выберите цвет, <em>сохраните палитру.</em></h2>
+          <p class="chapter-lede">Панель Цвета включает колесо, поле для hex-кода, панель истории и столько палитр, сколько нужно. Всё доступно одним кликом прямо из кисти.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличьте панель Цвет">
+                <img src="/assets/guide-draw/color.webp" width="600" height="994" loading="lazy" decoding="async" alt="Панель Цвет TailRef: образцы переднего и заднего плана, цветовое колесо, поле для шестнадцатеричного кода, история цветов и палитры.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 09</span><span>Панель Цвета. Колесо, поле для hex-кода, панель недавних и ряд палитр задают один и тот же цвет переднего плана.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Передний и задний план</dt>
+                <dd>Два образца в верхнем левом углу. Передний образец показывает, чем рисует кисть; нажмите на задний образец, чтобы сделать его активным. Стрелки меняют их местами, а кнопка черно-белого цвета сбрасывает их.</dd>
+              </div>
+              <div>
+                <dt>Колесо</dt>
+                <dd>Оттенок идет по кругу; насыщенность и значение находятся в треугольнике. Перетаскивайте любой маркер или вводите значение в поле HEX.</dd>
+              </div>
+              <div>
+                <dt>HEX и пипетка</dt>
+                <dd>Введите или вставьте HEX-код. Кнопка пипетки выбирает цвет с холста, а <span class="kbd">I</span> делает то же самое без открытия панели.</dd>
+              </div>
+              <div>
+                <dt>История цветов</dt>
+                <dd>Недавняя палитра сохраняет последние цвета. Нажмите на один, чтобы вернуть его; это самый быстрый способ вернуть цвет, который вы смешивали два шага назад.</dd>
+              </div>
+              <div>
+                <dt>Палитры</dt>
+                <dd>Выберите палитру, добавьте новую с помощью <b>+</b>, переименуйте или удалите её, и добавьте текущий цвет как образец. Строка образцов – это палитра; плюс в конце добавляет текущий цвет.</dd>
+              </div>
+            </dl>
+
+            <ul class="takeaways">
+              <li><b>C открывает колесо.</b> <span class="kbd">X</span> меняет местами два образца; <span class="kbd">I</span> выбирает цвет с холста.</li>
+              <li><b>Передний образец – это цвет кисти.</b> Если холст продолжает рисовать старым цветом, проверьте, какой образец активен.</li>
+              <li><b>Палитры помогают поддерживать проект в едином стиле.</b> Палитра персонажей, палитра освещения и палитра фона могут сосуществовать рядом.</li>
+              <li><b>История автоматическая.</b> Вам не нужно сохранять цвет, чтобы найти его снова; недавняя полоса запоминает последние выборы.</li>
+              <li><b>Hex точный.</b> Когда референс даёт hex-код, вставьте его вместо того, чтобы подбирать на глаз.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="layers" aria-labelledby="layers-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> Слои</p>
+          <h2 id="layers-h">Стек это <em>рисунок.</em></h2>
+          <p class="chapter-lede">Слои — это единственный способ держать набросок, проход затемнения и фото отдельно. Правая панель показывает весь стек.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличьте панель Слои">
+                <img src="/assets/guide-draw/layers.webp" width="600" height="1150" loading="lazy" decoding="async" alt="Панель Слои TailRef с затенением, эскизом и Слоем 1, режим смешивания, непрозрачность и значки действий со слоями.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 10</span><span>Стек слоев. Слой 1 — это фото; Sketch и Shading находятся выше него. Активная строка выделена.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Строки слоёв</dt>
+                <dd>Глаз для видимости, миниатюра, имя, затем замок, обтравка, маска и удаление справа. Оранжевая строка — это та, на которую будет рисовать кисть.</dd>
+              </div>
+              <div>
+                <dt>+ и …</dt>
+                <dd><b>+</b> добавляет слой выше активного. <b>…</b> открывает действия слоя, а кнопка выдвижения перемещает панель в отдельное окно.</dd>
+              </div>
+              <div>
+                <dt>Смешивание и непрозрачность</dt>
+                <dd><b>Обычный</b>, Затемнение, Умножение, Выжигание цвета, Осветление, Экран, Осветление цвета, Перекрытие, Мягкий свет, Жёсткий свет, Разница, Исключение, Оттенок, Насыщенность, Цвет и Яркость. Ползунок устанавливает непрозрачность активного слоя от 0 до 100%.</dd>
+              </div>
+              <div>
+                <dt>Слои / вкладки FX</dt>
+                <dd><b>СЛОИ</b> — это стек; <b>FX</b> — это браузер эффектов для базового изображения. Они используют одну панель, и выбранный вами слой остаётся выбранным при переключении.</dd>
+              </div>
+              <div>
+                <dt>Слой 1</dt>
+                <dd>Когда вы начинаете с фотографии, фотография — это <b>Слой 1</b>. Держите её внизу и рисуйте набросок и штриховку сверху; уменьшите её непрозрачность, чтобы использовать как кальку.</dd>
+              </div>
+            </dl>
+
+            <ul class="takeaways">
+              <li><b>Если кисть кажется не работающей, прочтите строку.</b> Скрытый глаз, заблокированный слой, маска или неправильный активный слой — всё это остановит появление краски.</li>
+              <li><b>Фотография не объединена.</b> Слой 1 остаётся слоем изображения; слои рисунка поверх него остаются отдельными для экспорта и редактирования.</li>
+              <li><b>Режим наложения — часть внешнего вида.</b> Multiply обычно выбирают для затенения фотографии; Normal сохраняет эскиз непрозрачным.</li>
+              <li><b>Непрозрачность — это ваша калька.</b> Понизьте Слой 1, чтобы увидеть строительные линии, затем поднимите его при затенении.</li>
+              <li><b>Удаление можно отменить, пока оно находится в истории.</b> <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> возвращает слой до достижения лимита отмен.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="fx" aria-labelledby="fx-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> FX и печатная графика</p>
+          <h2 id="fx-h">Двадцать эффектов, <em>одна стопка.</em></h2>
+          <p class="chapter-lede">Полутон, ризаограф, акварель, уголь, глитч. Вкладка FX превращает изображение под рисунком в отпечаток, эскиз или сигнал отказа. В этой главе разбираются все двадцать по очереди: что делает каждый, какие элементы управления важны и какие пресеты стоит попробовать в первую очередь.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличьте браузер FX">
+                <img src="/assets/guide-draw/fx.webp" width="600" height="1150" loading="lazy" decoding="async" alt="Вкладка FX панели Слои с эффектами графики для печати, традиционных материалов и экспериментальной иллюстрации.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 11</span><span>Браузер FX. Двадцать эффектов в трёх группах; список прокручивается внутри панели.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Где находится</dt>
+                <dd>Вкладка <b>FX</b> рядом с <b>СЛОИ</b> в правой панели. Браузер показывает список эффектов; каждый добавленный эффект становится строкой выше.</dd>
+              </div>
+              <div>
+                <dt>На что влияет</dt>
+                <dd>Изображение под рисунком — фото или пустое полотно, созданное из <b>Новый холст рисования</b>. <b>Эскиз</b> и <b>Тонировка</b> остаются нетронутыми сверху, так что вы можете продолжать рисовать, пока эффект активен.</dd>
+              </div>
+              <div>
+                <dt>Порядок наложения</dt>
+                <dd>Ряды идут сверху вниз. Первый ряд получает исходное изображение, следующий получает результат предыдущего, а <b>Переместить вверх</b> / <b>Переместить вниз</b> изменяет то, что видит каждый эффект.</dd>
+              </div>
+              <div>
+                <dt>Общие элементы управления</dt>
+                <dd><b>Непрозрачность</b> и <b>Режим наложения</b> расположены выше собственных секций эффекта; <b>Включено / Видимо</b> — это тот же переключатель, что и глаз ряда. Уменьшите непрозрачность, чтобы пропустить исходное изображение.</dd>
+              </div>
+              <div>
+                <dt>Пресеты</dt>
+                <dd>Каждый эффект поставляется с именованными пресетами. Выберите один в качестве отправной точки, затем настройте ползунки. Введите имя и нажмите <b>Сохранить</b>, чтобы сохранить свой; <b>Удалить</b> удаляет только пользовательский пресет.</dd>
+              </div>
+              <div>
+                <dt>Сбросить</dt>
+                <dd><b>Сброс параметров</b> возвращает значения выбранного пресета; <b>Сбросить всё</b> возвращает эффект к значениям по умолчанию. Ни один из вариантов не удаляет ряд и не закрывает панель.</dd>
+              </div>
+              <div>
+                <dt>Сравнить</dt>
+                <dd>Переключите глаз или <b>Включено / Видимо</b>, чтобы увидеть изображение до и после, не теряя настройки. Эффект остаётся в стеке, пока он скрыт.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="guide-note"><b>Quick picks.</b> Comic page → <b>Halftone</b>. Zine cover → <b>Risograph</b>. Screen-printed poster → <b>CMYK Color Separation</b> or <b>Posterization</b>. Old book plate → <b>Woodcut</b>. Photo into line art → <b>Contour Extraction</b>. Lo-fi screen → <b>Dithering</b>. Film still → <b>Color Halation</b>. Broken video → <b>Glitch Art</b>.</div>
+
+        <nav class="fx-index" aria-label="Эффекты в этой главе">
+          <p class="fx-index-head"><b>Все двадцать</b><span>Перейти к эффекту</span></p>
+          <ol>
+            <li><a href="#fx-halftone"><span>01</span>Полутон</a></li>
+            <li><a href="#fx-risograph"><span>02</span>Ризограф</a></li>
+            <li><a href="#fx-cmyk"><span>03</span>CMYK Разделение цвета</a></li>
+            <li><a href="#fx-linocut"><span>04</span>Линогравюра</a></li>
+            <li><a href="#fx-woodcut"><span>05</span>Ксилография</a></li>
+            <li><a href="#fx-paper-grain"><span>06</span>Текстура бумаги / Искажение</a></li>
+            <li><a href="#fx-watercolor"><span>07</span>Акварель</a></li>
+            <li><a href="#fx-colored-pencil"><span>08</span>Цветной карандаш</a></li>
+            <li><a href="#fx-crosshatching"><span>09</span>Штриховка</a></li>
+            <li><a href="#fx-oil-paint"><span>10</span>Масляная живопись / Импасто</a></li>
+            <li><a href="#fx-charcoal"><span>11</span>Уголь</a></li>
+            <li><a href="#fx-stippling"><span>12</span>Точечная техника</a></li>
+            <li><a href="#fx-dry-brush"><span>13</span>Сухая кисть</a></li>
+            <li><a href="#fx-dithering"><span>14</span>Дизеринг</a></li>
+            <li><a href="#fx-chromatic-aberration"><span>15</span>Хроматическая аберрация</a></li>
+            <li><a href="#fx-ink-bleed"><span>16</span>Пропитка чернилами</a></li>
+            <li><a href="#fx-glitch-art"><span>17</span>Глитч-арт</a></li>
+            <li><a href="#fx-contour"><span>18</span>Выделение контуров</a></li>
+            <li><a href="#fx-posterization"><span>19</span>Постеризация</a></li>
+            <li><a href="#fx-color-halation"><span>20</span>Гало цвета</a></li>
+          </ol>
+        </nav>
+
+        <section class="fx-cat" id="fx-printmaking" aria-labelledby="fx-printmaking-h">
+          <header class="fx-cat-head">
+            <h3 id="fx-printmaking-h">Печатное дело <em>· чернила и бумага</em></h3>
+            <span>01-06 · 6 эффектов</span>
+          </header>
+          <p class="fx-cat-lede">Отметки, которые принадлежат печатной машине: растровые точки, пятнистые чернила, гравированные пластины и износ листа. Начинайте здесь, когда изображение должно выглядеть напечатанным, а не нарисованным.</p>
+
+          <article class="fx-item" id="fx-halftone">
+            <div class="fx-item-head">
+              <span class="fx-no">01</span>
+              <h4>Полутона</h4>
+              <p class="fx-tag">Растровая точка за каждым комиксом</p>
+            </div>
+            <div class="fx-body">
+              <p>Воссоздаёт тон как сетку точек. Тёмная область получает большую точку, светлая область — маленькую, а <b>Угол точки</b> решает, будет ли растровая сетка выглядеть как страница комикса, газета или тканая поверхность. <b>Форма точки</b> может быть круг, квадрат, ромб или линия; <b>Порог</b> и <b>Чувствительность к тону</b> решают, где начинаются точки и как быстро они растут. <b>Цветовой режим</b> оставляет сетку чёрной или пропускает через точки цвета изображения.</p>
+              <p class="fx-meta"><b>Органы управления</b> Размер точки, Расстояние между точками, Угол точки, Форма точки, Масштаб точки, Порог, Чувствительность к тону, Сохранение краёв, Цветовой режим, Цвет точки, Инвертировать узор.</p>
+              <p class="fx-meta"><b>Пресеты</b> Классический комикс, Точная газета, Крупные графические точки, Винтажная манга.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-risograph">
+            <div class="fx-item-head">
+              <span class="fx-no">02</span>
+              <h4>Ризограф</h4>
+              <p class="fx-tag">Спотовые чернила, преднамеренное смещение регистров</p>
+            </div>
+            <div class="fx-body">
+              <p>Разделяет изображение на один-в-четыре слоя спотовых чернил и печатает их друг на друге. Каждый слой получает свой <b>Цвет чернил</b>, <b>ПЛОТНОСТЬ</b> и <b>Непрозрачность</b>; <b>Смещение регистра X/Y</b> перемещает всю пластину, в то время как <b>Независимое смещение канала</b> перемещает один канал; <b>Неровность регистра</b> заставляет смещение колыхаться от печати к печати. <b>Текстура бумаги</b>, <b>Структура чернил</b>, <b>Впитывание чернил</b>, <b>Кровотечение чернил</b> и <b>Дефекты печати</b> создают текстуру настоящей печати с барабана.</p>
+              <p class="fx-meta"><b>Органы управления</b> Количество слоев чернил, Цвет чернил 1-4, Плотность чернил, Непрозрачность чернил, Смещение регистра X/Y, Независимое смещение канала, Неровность регистра, Текстура бумаги, Кровотечение чернил, Дефекты печати.</p>
+              <p class="fx-meta"><b>Пресеты</b> Двухцветная печать, Ретро-плакат, Смещенные чернила, Экспериментальные слои.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-cmyk">
+            <div class="fx-item-head">
+              <span class="fx-no">03</span>
+              <h4>CMYKРазделение цветов</h4>
+              <p class="fx-tag">Процессная печать, ошибка регистрации и всё</p>
+            </div>
+            <div class="fx-body">
+              <p>Разделяет изображение на голубую, пурпурную, жёлтую и чёрную формы так, как это делает процессная печать. Каждая форма имеет собственное смещение по X/Y, поэтому один цвет может сдвинуться, пока остальные остаются на месте; <b>Ошибка регистрации</b> сдвигает все четыре формы вместе, <b>Размытие канала</b> смягчает края каждой формы, а <b>Плотность краски</b> контролирует насыщенность отпечатка. <b>Сила цветового разделения</b> определяет, насколько оригинальный цвет смещается к четырём краскам.</p>
+              <p class="fx-meta"><b>Органы управления</b> Смещение по X/Y для голубого, пурпурного, жёлтого и чёрного, Ошибка регистрации, Размытие канала, Интенсивность канала, Плотность краски, Сила цветового разделения, Цвет фона.</p>
+              <p class="fx-meta"><b>Пресеты</b> Плотная печать, Винтажное смещение, Яркие постеры.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-linocut">
+            <div class="fx-item-head">
+              <span class="fx-no">04</span>
+              <h4>Линогравюра</h4>
+              <p class="fx-tag">Резец, блок, один цвет</p>
+            </div>
+            <div class="fx-body">
+              <p>Превращает тон в вырезанные отметки. <b>Плотность резьбы</b> и <b>Толщина линии</b> определяют, сколько материала снимается с блока, <b>Направление резьбы</b> задаёт форму стамески, а <b>Детализация резьбы</b> контролирует, сколько мелких форм сохраняется. <b>Шероховатость края</b> ломает контур, как у вручную вырезанного блока; <b>Режим негатив/позитив</b> меняет, какая сторона блока держит краску.</p>
+              <p class="fx-meta"><b>Органы управления</b> Плотность резьбы, Толщина линии, Направление резьбы, Детализация резьбы, Шероховатость края, Контраст, Порог, Режим негатив/позитив, Цвет краски, Цвет бумаги.</p>
+              <p class="fx-meta"><b>Пресеты</b> Жирная резка, Тонкая гравировка, Грубый блок.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-woodcut">
+            <div class="fx-item-head">
+              <span class="fx-no">05</span>
+              <h4>Ксилография</h4>
+              <p class="fx-tag">Сначала текстура, потом изображение</p>
+            </div>
+            <div class="fx-body">
+              <p>Создаёт изображение из гравированных линий, которые следуют структуре древесины. <b>Направление волокон</b> и <b>Масштаб волокон</b> задают текстуру; <b>Плотность гравировки</b>, <b>Расстояние между линиями</b> и <b>Толщина линии</b> формируют тон; <b>Симуляция глубины резьбы</b> делает рез заметно глубже, чем просто линия на плоскости. <b>Неровность кромки</b> предотвращает ощущение «начерченности» линии. Ксилография более линейна и направленна, чем линогравюра; выбирайте её для иллюстраций в старых книгах, народных отпечатков и заголовков плакатов.</p>
+              <p class="fx-meta"><b>Органы управления</b> Направление древесного волокна, Масштаб текстуры, Плотность гравировки, Толщина линии, Расстояние между линиями, Направленная вариация, Контраст, Неровность краев, Симуляция глубины резьбы, Цвет чернил, Цвет фона.</p>
+              <p class="fx-meta"><b>Пресеты</b> Линия Дюрера, Жирный блок, Конец волокна.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-paper-grain">
+            <div class="fx-item-head">
+              <span class="fx-no">06</span>
+              <h4>Зернистость бумаги / Износ</h4>
+              <p class="fx-tag">Бумага является частью рисунка</p>
+            </div>
+            <div class="fx-body">
+              <p>Добавляет бумажную поверхность непосредственно в изображение. <b>Интенсивность зерна</b>, <b>Масштаб зерна</b> и <b>Шероховатость бумаги</b> задают текстуру; <b>Плотность волокон</b> и <b>Вариации поверхности</b> предотвращают повторение узора; <b>Старение бумаги</b>, <b>Пятна</b>, <b>Царапины</b> и <b>Износ краев</b> добавляют историю листа, который был в обращении. <b>Цвет бумаги</b> окрашивает основу, а <b>Контраст текстуры</b> определяет, сколько зерна сохраняется в тенях. Применяйте это на исходном изображении перед экспорта, когда произведение должно выглядеть отсканированным, а не сгенерированным.</p>
+              <p class="fx-meta"><b>Органы управления</b> Интенсивность зерна, Масштаб зерна, Шероховатость бумаги, Плотность волокон, Вариации поверхности, Старение бумаги, Пятна, Царапины, Износ краев, Цвет бумаги, Контраст текстуры.</p>
+              <p class="fx-meta"><b> Пресеты</b> Свежий скетчбук, старое письмо, сильное беспокойство.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="fx-cat" id="fx-traditional" aria-labelledby="fx-traditional-h">
+          <header class="fx-cat-head">
+            <h3 id="fx-traditional-h">Традиционные носители <em>· вручную</em></h3>
+            <span>07-13 · 7 эффектов</span>
+          </header>
+          <p class="fx-cat-lede">Ручные инструменты: акварель, карандаш, уголь, масло, чернильные линии и сухие щетинки. Начинайте с того момента, когда изображение должно выглядеть на бумаге рукой, а не фильтром.</p>
+
+          <article class="fx-item" id="fx-watercolor">
+            <div class="fx-item-head">
+              <span class="fx-no">07</span>
+              <h4>Акварель</h4>
+              <p class="fx-tag">Пигмент, вода и бумага, отдельно</p>
+            </div>
+            <div class="fx-body">
+              <p>Имитирует промывку, а не мазок. <b> Pigment Diffusion</b> и <b>Water Spread</b> переносят цвет в бумагу; <b> Pigment Granulation</b> и <b>Pooling</b> собирают цвет в зубе; <b> Wetness</b>, <b>Absorption</b> и <b>Кровотечение</b> смягчают границу. <b> Затемнение края</b> обводит более тёмный край вокруг высыхающей формы, а <b>Transparency</b> и <b>Paper Texture</b> сохраняют видимым белый оттенок листа.</p>
+              <p class="fx-meta"><b>Органы управления</b> Диффузия пигмента, плотность пигмента, грануляция, скопление, вариация пигмента, распространение воды, поглощение, кровотечение, затемнение краёв, текстура бумаги, прозрачность.</p>
+              <p class="fx-meta"><b> Пресеты</b> Мягкий промывка, гранулированный пигмент, сильный пигмент, влажный по влажности.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-colored-pencil">
+            <div class="fx-item-head">
+              <span class="fx-no">08</span>
+              <h4>Цветной карандаш</h4>
+              <p class="fx-tag">Воск на зубе</p>
+            </div>
+            <div class="fx-body">
+              <p>Рисует изображение в виде слоистых мазков карандаша. <b> Бумажный зуб </b> и <b>Карандашное зерно</b> определяют, сколько белого будет проделать; <b> Направление штриха: </b>, <b>Length</b>, <b>ПЛОТНОСТЬ</b> и <b>Нерегулярность</b> задают штриховку; <b> Вариация давления</b> и <b>Твёрдость карандаша</b> изменяют темноту; <b> Покрытие пигментом</b> и <b>Слойный пигмент</b> создают цвет так, как при втором и третьем проходе.</p>
+              <p class="fx-meta"><b>Органы управления</b> Волокнистость карандаша, зубчатое изображение бумаги, плотность мазка, направление штриха, длина штриха, изменение давления, покрытие пигментом, твёрдость карандаша, слоистый пигмент, масштаб текстуры.</p>
+              <p class="fx-meta"><b> Пресеты</b> Тонкий карандаш, грубый эскиз, плотный пигмент, мягкая окраска.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-crosshatching">
+            <div class="fx-item-head">
+              <span class="fx-no">09</span>
+              <h4>Перекрёстное штриховение</h4>
+              <p class="fx-tag">Четыре ракурса, один тон</p>
+            </div>
+            <div class="fx-body">
+              <p>Заменяет тон наборами параллельных линий. <b> Первичный</b>, <b>Вторичный</b>, <b>Третий</b> и <b>Четвёртый угол</b> определяют направления; <b> Толщина линии</b> и <b>Интервал</b> задают перо; <b> Плотность штриховки</b> и <b>Чувствительность к тону</b> определяют, как быстро заполняются тени. <b> Направленное вариативное изменение</b> сохраняет штриховку вручную, а <b>Сохранение краёв</b> удерживает грани и силуэты вместе под линиями.</p>
+              <p class="fx-meta"><b>Органы управления</b> Первичный, вторичный, третий и четвёртый угол, толщина линии, расстояние между линиями, плотность штриховки, чувствительность к тону, изменение направления, цвет линии, цвет фона, сохранение краёв.</p>
+              <p class="fx-meta"><b> Пресеты</b> Классическое травление, свободный эскиз, плотное затенение.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-oil-paint">
+            <div class="fx-item-head">
+              <span class="fx-no">10</span>
+              <h4>Масляная живопись / Импасто</h4>
+              <p class="fx-tag">Рисуйте с такой толщиной, чтобы её было видно</p>
+            </div>
+            <div class="fx-body">
+              <p>Создает изображение в виде мазков с телом. <b>Размер мазка</b>, <b>Направление</b>, <b>Длина</b> и <b>ПЛОТНОСТЬ</b> выкладывайте мазки; <b>Толщина краски</b> и <b>Глубина импасто</b> приподнимают их над холстом; <b>Рельеф поверхности</b> и <b>Интенсивность освещения</b> ловят свет на гребнях. <b>Текстура холста</b>, <b>Шероховатость поверхности</b> и <b>Вариация цвета</b> не дают поверхности выглядеть плоской.</p>
+              <p class="fx-meta"><b>Органы управления</b> Размер мазка, Направление, Длина, Плотность, Толщина краски, Глубина импасто, Рельеф поверхности, Интенсивность освещения, Текстура холста, Шероховатость поверхности, Вариация цвета.</p>
+              <p class="fx-meta"><b>Пресеты</b> Импасто Bold, Гладкое смешение, Нож для палитры.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-charcoal">
+            <div class="fx-item-head">
+              <span class="fx-no">11</span>
+              <h4>Уголь</h4>
+              <p class="fx-tag">Мягкие края, чёрная пыль</p>
+            </div>
+            <div class="fx-body">
+              <p>Превращает изображение в древесный уголь на бумаге. <b> Древесное зерно</b> и <b>Grain Scale</b> придают палочке её зуб; <b> Smudge Intensity</b> и <b>Radius</b> тянут тёмные оттенки вбок; <b> Мягкость</b> и <b>Грубость краёв</b> нарушают контур; <b> Плотность порошка</b> и <b>Интенсивность черных</b> задают вес. <b> Сохранение светлых участков</b> оставляет светлые участки открытыми, а не заполняет их пылью.</p>
+              <p class="fx-meta"><b>Органы управления</b> Зернистость древесного угля, масштаб зерна, интенсивность размазывания, радиус размазывания, мягкость, шероховатость края, плотность порошка, контраст, интенсивность чёрного, сохранение бликов.</p>
+              <p class="fx-meta"><b> Пресеты</b> Crisp Stick, мягкое пятно, газетный эскиз.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-stippling">
+            <div class="fx-item-head">
+              <span class="fx-no">12</span>
+              <h4>Стипплинг</h4>
+              <p class="fx-tag">Тон состоит из точек, а не из линий</p>
+            </div>
+            <div class="fx-body">
+              <p>Создает тон с помощью точек вместо линий. <b>Плотность точек</b> и <b>Минимальный / Максимальный размер точки</b> задают диапазон; <b>Вариация размера точек</b> и <b>Случайность распределения</b> предотвращают механический вид поля; <b>Сгруппированность</b> объединяет точки в тенях. <b>Чувствительность к тону</b> определяет, как быстро растут точки, а <b>Сохранение краев</b> делает силуэт читаемым.</p>
+              <p class="fx-meta"><b>Органы управления</b> Плотность точек, Минимальный / Максимальный размер точки, Вариация размера точек, Случайность распределения, Масштаб распределения, Сгруппированность, Чувствительность к тону, Сохранение краев, Цвет точек, Цвет фона.</p>
+              <p class="fx-meta"><b>Пресеты</b> Тонкое перо, Жирный пуантилизм, Научная пластина.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-dry-brush">
+            <div class="fx-item-head">
+              <span class="fx-no">13</span>
+              <h4>Сухая кисть</h4>
+              <p class="fx-tag">Неполное покрытие, видны щетинки</p>
+            </div>
+            <div class="fx-body">
+              <p>Ведут кисть с недостатком краски по поверхности. <b>Размер кисти</b>, <b>Направление</b>, <b>Длина мазка</b> и <b>Неполное покрытие</b> оставляют зазоры; <b>Текстура щетинок</b> и <b>Грубость краев</b> создают полосы; <b>Плотность краски</b> и <b>Интенсивность зерна</b> определяют, сколько пигмента остается. <b>Текстура поверхности</b> добавляет сцепление снизу, а <b>Вариация цвета</b> не позволяет повторяющимся мазкам совпадать.</p>
+              <p class="fx-meta"><b>Органы управления</b> Размер кисти, направление кисти, длина мазка, прерывистое покрытие, текстура щетины, шероховатость краев, плотность краски, интенсивность зерна, вариация цвета, текстура поверхности.</p>
+              <p class="fx-meta"><b>Пресеты</b> Сухая акварель, Масляное растирание, Грубый край.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="fx-cat" id="fx-experimental" aria-labelledby="fx-experimental-h">
+          <header class="fx-cat-head">
+            <h3 id="fx-experimental-h">Экспериментальная иллюстрация <em>· сигнал и система</em></h3>
+            <span>14-20 · 7 эффектов</span>
+          </header>
+          <p class="fx-cat-lede">Лаборатория: ограниченные палитры, извлечение краев, дефекты линз, искажение сигнала и свечение. Начинайте здесь, когда рисунку нужна система или случайность, а не материал.</p>
+
+          <article class="fx-item" id="fx-dithering">
+            <div class="fx-item-head">
+              <span class="fx-no">14</span>
+              <h4>Дизеринговка</h4>
+              <p class="fx-tag">Мало цветов, каждая точка на счету</p>
+            </div>
+            <div class="fx-body">
+              <p>Уменьшает изображение до небольшой палитры и имитирует недостающие тона с помощью узора. <b>Bayer</b> использует упорядоченную сетку 8x8 и сохраняет свою структуру при любом увеличении; <b>Floyd-Steinberg</b>, <b>Atkinson</b>, <b>Jarvis-Judice-Ninke</b> и <b>Stucki</b> распределяют ошибку между пикселями и дают более точный, шумный результат. <b>Палитра</b> предлагает монохром, Game Boy, CGA, четыре оттенка серого или пользовательские уровни, а <b>Cell Size</b> задает масштаб пикселя.</p>
+              <p class="fx-meta"><b>Органы управления</b> Алгоритм дизеринга, Палитра, Количество цветов, Размер ячейки, Порог, Контраст, Яркость, Интенсивность дизеринга, Масштаб узора, Монохромный / Цветной режим.</p>
+              <p class="fx-meta"><b>Пресеты</b> Retro CGA, Gameboy Green, Stucki Fine, Bayer Poster.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-chromatic-aberration">
+            <div class="fx-item-head">
+              <span class="fx-no">15</span>
+              <h4>Хроматическая аберрация</h4>
+              <p class="fx-tag">Объектив пропускает канал</p>
+            </div>
+            <div class="fx-body">
+              <p>Смещает красный, зелёный и синий каналы относительно друг друга, как объектив, который не может сфокусировать все три цвета на одной плоскости. Ползунки <b>X/Y</b> для каждого канала дают точный контроль; <b>Расстояние разделения</b> перемещает все три вместе. <b>Радиальная интенсивность</b>, <b>Позиция центра</b>, <b>Радиус</b> и <b>Постепенность края</b> делают окраску более заметной к краям кадра, в то время как <b>Интенсивность смешивания</b> смешивает результат обратно с оригиналом.</p>
+              <p class="fx-meta"><b>Органы управления</b> Смещение красного, зелёного и синего X/Y, Расстояние разделения, Радиальная интенсивность, Направление, Позиция центра X/Y, Радиус, Постепенность края, Интенсивность смешивания.</p>
+              <p class="fx-meta"><b>Пресеты</b> Небольшой эффект линзы, Анагиф, Широкое разделение.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-ink-bleed">
+            <div class="fx-item-head">
+              <span class="fx-no">16</span>
+              <h4>Протекание чернил</h4>
+              <p class="fx-tag">Чернила, проникающие в волокна</p>
+            </div>
+            <div class="fx-body">
+              <p>Распространяют изображение по бумаге. <b>Количество протекания</b> и <b>Радиус распространения</b> определяют, насколько далеко; <b>Сила диффузии</b> и <b>Расширение края</b> смягчают границу; <b>Влияние волокон</b> и <b>Органическая вариация</b> заставляют край следовать по волокнам. <b>Плотность пигмента</b>, <b>Впитываемость бумаги</b> и <b>Затемнение края</b> контролируют, насколько темным будет протекание, а <b>Проточность цвета</b> тянет соседние оттенки в область распространения.</p>
+              <p class="fx-meta"><b>Органы управления</b> Количество кровотечения, Радиус распространения, Сила диффузии, Расширение краев, Направленная деформация, Плотность пигмента, Впитываемость бумаги, Органические вариации, Затемнение краев, Влияние волокон, Кровотечение цвета.</p>
+              <p class="fx-meta"><b>Пресеты</b> Тонкое перо, Мокрые чернила, Промокательная бумага.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-glitch-art">
+            <div class="fx-item-head">
+              <span class="fx-no">17</span>
+              <h4>Глитч-арт</h4>
+              <p class="fx-tag">Сигнал, потерявший своё место</p>
+            </div>
+            <div class="fx-body">
+              <p>Разбивает изображение на смещённые блоки и каналы. <b>Размер блока</b> и <b>Частота блока</b> задают масштаб; <b>Горизонтальное</b> и <b>Вертикальное смещение</b> выбирают направление; <b>Сила искажения</b> двигает блоки, а <b>Направление искажения</b> может быть горизонтальным, вертикальным или обоими. <b>RGB Смещение</b> и <b>Разделение каналов</b> разделяют цвет, в то время как <b>Интенсивность строчной развертки</b>, <b>Количество шума</b> и <b>Сдвиг цвета</b> добавляют экранный эффект.</p>
+              <p class="fx-meta"><b>Органы управления</b> Размер блока, Частота блока, Горизонтальное / Вертикальное смещение, Сила искажения, Направление искажения, RGB Смещение, Разделение каналов, Интенсивность строчной развертки, Количество шума, Сдвиг цвета.</p>
+              <p class="fx-meta"><b> Пресеты</b> Сбой сигнала, Datamosh, отслеживание VHS.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-contour">
+            <div class="fx-item-head">
+              <span class="fx-no">18</span>
+              <h4>Экстракция контуров</h4>
+              <p class="fx-tag">Фотография становится линейным рисунком</p>
+            </div>
+            <div class="fx-body">
+              <p>Находит рёбра и рисует их как линии. Алгоритм выбирает детектор: <b>Sobel</b> для чистого контура, <b>Canny</b> для более плотной линии, <b>Laplacian</b> для более набросной линии. <b> Threshold Edge</b> и <b>Edge Sensitivity</b> определяют, что считается ребром; <b> Edge Thickness</b>, <b>Detail Level</b> и <b>Сглаживание</b> задают линию; <b> Noise Reduction</b> удаляет небольшую текстуру до того, как она превратится в точку. <b> Invert</b> и <b>Transparent Background</b> превращают результат в линейный слой, под которым можно рисовать.</p>
+              <p class="fx-meta"><b>Органы управления</b> Алгоритм обнаружения краёв, порог края, толщина края, чувствительность к краям, уровень детализации, сглаживание, шумоподавление, цвет линии, цвет фона, инвертация, прозрачный фон.</p>
+              <p class="fx-meta"><b> Пресеты</b> Чистая линия, умная точность, контур эскиза.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-posterization">
+            <div class="fx-item-head">
+              <span class="fx-no">19</span>
+              <h4>Постеризация</h4>
+              <p class="fx-tag">Тон, разрезанный на плоские шаги</p>
+            </div>
+            <div class="fx-body">
+              <p>Уменьшает тон до фиксированного количества плоских шагов. <b> Уровни тона</b> задаёт, сколько шагов сохраняет каждый канал; <b> Сокращение цвета</b> стягивает палитру вниз; <b> Color Mode</b>, <b>Color Palette</b> и <b>Насыщенность</b> могут смещать результат в тёплый, холодный, оттенок серого или полноцветный. <b>Контраст</b>, <b>Яркость</b>, <b>Highlight</b> и <b>Shadow Control</b> настраивают вход, <b>Edge Preservation</b> сохраняет формы чёткими, а <b>Dither Integration</b> смягчает полосой между шагами.</p>
+              <p class="fx-meta"><b>Органы управления</b> Количество уровней тонации, уменьшение цвета, контраст, яркость, насыщенность, порог, цветовая палитра, цветовой режим, управление светлыми и тенью, сохранение краёв, интеграция дитеров.</p>
+              <p class="fx-meta"><b> Пресеты </b> Flat 4 Tones, шелкография, тёплый поп.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-color-halation">
+            <div class="fx-item-head">
+              <span class="fx-no">20</span>
+              <h4>Цветовая галяция</h4>
+              <p class="fx-tag">Свет, который выливается за край</p>
+            </div>
+            <div class="fx-body">
+              <p>Добавляет сияние вокруг самых ярких частей изображения, как пленка создает гало красного света в эмульсии. <b>Порог подсветки</b> выбирает, что светится; <b>Радиус свечения</b>, <b>Степень распространения</b> и <b>Затухание</b> формируют блеск; <b>Цвет гало</b> придает оттенок, а <b>Насыщенность цвета</b> определяет, насколько далеко распространяется оттенок. <b>Мягкость краев</b> и <b>Сохранение подсветки</b> сохраняют центр белым; <b>Интенсивность смешивания</b> смешивает свечение с оригиналом.</p>
+              <p class="fx-meta"><b>Органы управления</b> Порог подсветки, Радиус свечения, Степень распространения, Интенсивность свечения, Цвет гало, Насыщенность цвета, Мягкость краев, Затухание, Сохранение подсветки, Маска подсветки, Интенсивность смешивания.</p>
+              <p class="fx-meta"><b>Предустановки</b> Cine Red, Dream Bloom, Subtle Film.</p>
+            </div>
+          </article>
+        </section>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте полутон, примененный к фотографии манекена">
+              <img src="/assets/guide-draw/fx-halftone.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="Полутон, примененный к фото манекена в TailRef Studio, с открытыми ползунками настроек точек и обработки изображения.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 12</span><span>Полутон на фото манекена. Размер точки, интервал, угол, форма, масштаб и регуляторы обработки изображения остаются активными.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <ul class="takeaways">
+          <li><b>FX относится к изображению, а не к чернилу.</b> Стек изменяет основу фото или холста; Рисунок и Штриховка остаются активными поверх него.</li>
+          <li><b>Порядок является частью рецепта.</b> Полутон, а затем зерно бумаги — это одна печать, а зерно бумаги, а затем полутон — другая.</li>
+          <li><b>Создавайте один эффект за раз.</b> Сначала добейтесь первого приближения, затем добавляйте следующий; переключение глаза показывает, помогает ли это.</li>
+          <li><b>Пресеты — это отправные точки, а не ответы.</b> <b>Сброс параметров</b> возвращает к пресету; <b>Сбросить всё</b> — к умолчаниям эффекта.</li>
+          <li><b>Холст — это предварительный просмотр.</b> Очереди рендеринга нет: Экспорт записывает то, что показывает рабочая область.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="photo" aria-labelledby="photo-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> Рисование поверх фото</p>
+          <h2 id="photo-h">Фото является <em>первым слоем.</em></h2>
+          <p class="chapter-lede">Начать рисование превращает референс в холст, не объединяя слои. Фото остаётся на Слое 1; ваш эскиз и штриховка располагаются поверх него.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить доску справки, закрепленную рядом с рисунком">
+                <img src="/assets/guide-draw/reference-panel.webp" width="600" height="785" loading="lazy" decoding="async" alt="Справочная доска, закрепленная рядом с рабочим полотном.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 13</span><span>Доска с референсом остаётся активной во время рисования. Держите позу, кадрирование и цветовые заметки в поле зрения.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">Начните с доски.</b><p>Выберите фото и нажмите <b>Начать рисовать</b>. Редактор откроется с фото на <b>Слое 1</b>, обрезанным по рамке.</p></div></li>
+              <li class="step"><div><b class="step-t">Добавьте слой для эскиза.</b><p>Нажмите <b>+</b> в слоях и нарисуйте конструктивные линии на новом слое. Уменьшите непрозрачность Слоя 1, если фото слишком сильно видно под линиями.</p></div></li>
+              <li class="step"><div><b class="step-t">Добавьте слой затенения.</b><p>Добавьте еще один слой поверх скетча. Установите его режим смешивания на <b>Умножение</b> и создайте проход тени; фото и линии остаются под ним.</p></div></li>
+              <li class="step"><div><b class="step-t">Используйте референс.</b><p>Левая доска с референсами остается активной. Масштабируйте и перемещайте её, не покидая холст, или добавьте второе изображение для руки или цветовой заметки.</p></div></li>
+              <li class="step"><div><b class="step-t">Закончите, когда рисунок будет держаться.</b><p>Рисунок сохраняется с доской. <b>Завершить</b> покидает рабочее пространство рисования; <span class="kbd">Ctrl</span>+<span class="kbd">2</span> возвращает к референсу, где предмет ждёт.</p></div></li>
+            </ol>
+
+            <p class="guide-note"><b>Начало рисования обрезано по фотографии.</b> Холст — это рамка фотографии, поэтому краска не может выйти за её пределы. Когда рисунок должен выходить за рамки исходника, создайте пустой холст и импортируйте фотографию как слой.</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Фотография не слита.</b> Слой 1 остаётся слоем изображения, а набросок и штриховка остаются отдельными слоями для последующей редактировки.</li>
+          <li><b>Непрозрачность слоя — как калька.</b> Уменьшите Слой 1 до 30–50%, чтобы видеть линии построения; верните обратно для финального прохода.</li>
+          <li><b>FX принадлежит слою изображения.</b> Примените полутон или текстуру бумаги к Слою 1, затем рисуйте сверху чистой кистью.</li>
+          <li><b>Экспорт может сохранить или удалить фотографию.</b> <b>Включить слой рисования</b> сохраняет тушь; <b>Только рисунки — без элементов</b> оставляет фотографию и холст за пределами.</li>
+          <li><b>Завершение не означает удаление.</b> Оно оставляет рабочее место для рисунка. Холст, слои и рисунок остаются на своих местах.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="export" aria-labelledby="export-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Экспорт</p>
+          <h2 id="export-h">Сохраняйте то, что видите, <em>или только чернила.</em></h2>
+          <p class="chapter-lede">Один диалог охватывает всю доску, выделение или видимую область. Быстрая кнопка PNG предназначена для скорости; это — для контроля.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличьте диалог Экспорт">
+              <img src="/assets/guide-draw/export.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="Диалоговое окно экспорта TailRef с областями, форматом, качеством, масштабом, DPI, полями, расширенными параметрами, фоном и живым предварительным просмотром.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 14</span><span>Диалог экспорта: область, формат, качество, масштаб и живой предварительный просмотр с размером пикселя и оценкой размера файла.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Охват</dt>
+            <dd><b>Вся доска</b> экспортирует всё на доске. <b>Только выделение</b> требует хотя бы одного выбранного элемента. <b>Видимая область</b> экспортирует именно то, что на экране.</dd>
+          </div>
+          <div>
+            <dt>Формат</dt>
+            <dd><b>PNG</b> (без потерь, с прозрачностью), <b>JPEG</b> (с потерями, без прозрачности), <b>WebP</b>, <b>AVIF</b>, <b>BMP</b>, <b>ICO</b> и <b>PDF</b>. Плитки форматов находятся под "Дополнительные настройки".</dd>
+          </div>
+          <div>
+            <dt>Качество и разрешение</dt>
+            <dd>Слайдер качества от 1 до 100% для форматов с потерями. <b>Масштаб</b> при 1x, 2x, 3x, 4x или Пользовательский; <b>DPI</b> при 72, 150 или 300; <b>Отступ</b> при Нет, Легкий или Нормальный; размер пикселя с ссылкой для сохранения пропорций.</dd>
+          </div>
+          <div>
+            <dt>Фон</dt>
+            <dd><b>Прозрачный</b>, <b>Доска</b>, <b>Белый</b> или пользовательский <b>Цвет</b>. Проверяйте «Прозрачный», если PNG появляется с черной или белой рамкой вокруг рисунка.</dd>
+          </div>
+          <div>
+            <dt>Расширенные параметры</dt>
+            <dd><b>Включить слой рисования</b>, <b>Только рисунки — без элементов</b> и <b>Встроить метаданные (PNG)</b>. Предпросмотр показывает размер пикселя, формат и предполагаемый размер файла до сохранения.</dd>
+          </div>
+        </dl>
+
+        <ul class="takeaways">
+          <li><b>PNG сохраняет прозрачность; JPEG заполняет её.</b> Если фон имеет значение, выберите PNG и установите фон на Прозрачный.</li>
+          <li><b>Вся доска не то же самое, что Видимая область.</b> Вся доска экспортирует всё, даже то, что вне экрана; Видимая область экспортирует текущий вид.</li>
+          <li><b>Только рисунки убирает ссылку.</b> Оно оставляет штрихи и удаляет фото и элементы доски — чистый слой линий для портфолио.</li>
+          <li><b>Масштаб изменяет пиксели; DPI записывает метаданные печати.</b> Следите за размером пикселей в превью, а не только за числом DPI.</li>
+          <li><b>Esc закрывает без экспорта.</b> <span class="kbd">Ctrl</span>+<span class="kbd">E</span> снова открывает диалог; кнопка PNG на панели инструментов — способ в один клик.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="settings" aria-labelledby="settings-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> Настройки и восстановление</p>
+          <h2 id="settings-h">Переключатели <em>за столом.</em></h2>
+          <p class="chapter-lede">Настройки → Рисование управляет комнатой; Ввод и Планшет управляют рукой; Хранилище и Резервное копирование выручает из проблем.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличить Настройки, категория Рисование">
+              <img src="/assets/guide-draw/settings.webp" width="1600" height="1667" loading="lazy" decoding="async" alt="Настройки, категория Рисование, с темой Рисование, переключателями панелей, скрытием панелей, краями полотна, симметрией, инструментом формы и курсором кисти.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 15</span><span>Настройки → Рисование. Здесь находятся тема, переключатели панели, симметрия, инструмент формы, курсор и сетка редактора.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Тема</dt>
+            <dd>Специфично для режима рисования. Опорная доска сохраняет свою собственную тему; изменение этой не перекрашивает доску.</dd>
+          </div>
+          <div>
+            <dt>ПАНЕЛИ</dt>
+            <dd>Переключатели <b>Референс-доска</b>, <b>ЦВЕТ</b>, <b>СЛОИ</b> и <b>БИБЛИОТЕКА КИСТЕЙ</b>. <b>Скрыть панели</b> соответствует <span class="kbd">Вкладке</span>; <b>Полосы кромки холста</b> помещает размер и прозрачность на левый край; <b>Сбросить панели</b> восстанавливает стандартную компоновку.</dd>
+          </div>
+          <div>
+            <dt>Симметрия</dt>
+            <dd><b>Выкл</b>, <b>Зеркало X</b>, <b>Зеркало Y</b>, <b>Зеркало X+Y</b>, <b>Радиально 4</b> или <b>Радиально 8</b>. Отражённые и радиально повторяющиеся штрихи рисуются в реальном времени.</dd>
+          </div>
+          <div>
+            <dt>Инструмент формы и курсор</dt>
+            <dd><b>Инструмент форм</b> включает инструмент формы <span class="kbd">U</span>. <b>Курсор кисти</b> переключается между кольцом размера, прицелом и скрытым курсором. <b>Масштаб с привязкой к курсору</b> фиксирует точку под указателем; <b>Шаг сетки редактора</b> устанавливает сетку на 32, 64, 128 или 256 пикселей.</dd>
+          </div>
+          <div>
+            <dt>Ввод и планшет</dt>
+            <dd><b>Кривая нажима</b>, <b>Нажим мыши</b> и <b>Обнаруженный указатель</b>. Пластина давления изображена на Рис. 06; это панель за ней.</dd>
+          </div>
+          <div>
+            <dt>Производительность и Хранение</dt>
+            <dd><b>Лимит шагов отмены</b> (5–200; значение по умолчанию в редакторе 30) и размер плитки находятся в разделе Производительность. <b>Хранение и Резервное копирование</b> содержит Автосохранение или Ручное сохранение, интервал резервного копирования, количество сохраняемых копий, загрузку сохранения, открытие папки резервного копирования, выбор файла резервной копии и <b>Вернуться к последней здоровой записи</b>.</dd>
+          </div>
+        </dl>
+
+        <ul class="takeaways">
+          <li><b>Панели всегда можно вернуть.</b> <span class="kbd">Вкладка</span> скрывает и показывает все; Настройки → Рисование переключает каждую из них; <b>Сбросить панели</b> восстанавливает места по умолчанию.</li>
+          <li><b>Тема рисунка локальная.</b> Справка и Рисование сохраняют свои собственные темы; изменение одной не меняет другую.</li>
+          <li><b>Отменить имеет предел.</b> По умолчанию это 30 действий в редакторе. Увеличьте это в разделе Производительность, если для длинной сессии требуется больше истории; при этом бюджет памяти все равно защищает большие холсты.</li>
+          <li><b>Восстановление всего в одном окне.</b> Хранение и резервное копирование могут загрузить сохранение, открыть папку с резервными копиями, выбрать файл резервной копии или вернуться к последнему рабочему сохранению.</li>
+          <li><b>Сброс — это не то же самое, что удаление.</b> Панели сброса только перемещают панели; Сброс всех настроек в Настройках возвращает предпочтения, а не рисунки.</li>
+        </ul>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">Drawing keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">К</span> / <span class="kbd">Кр</span> / <span class="kbd">С</span></td><td>Кисть / карандаш / ластик</td></tr>
+              <tr><td><span class="kbd">П</span> / <span class="kbd">Пр</span> / <span class="kbd">Л</span></td><td>Перемещение / прямоугольное выделение / лассо</td></tr>
+              <tr><td><span class="kbd">Г</span> / <span class="kbd">Ф</span> / <span class="kbd">Т</span></td><td>Градиент / форма / текстовая заметка</td></tr>
+              <tr><td><span class="kbd">И</span> / <span class="kbd">Ц</span> / <span class="kbd">З</span></td><td>Пипетка / цветовое колесо / поменять цвета</td></tr>
+              <tr><td><span class="kbd">[</span> / <span class="kbd">]</span></td><td>Уменьшить / увеличить кисть</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>Отменить / Повторить</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">Drawing keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">1</span></td><td>По размеру экрана / реальный размер</td></tr>
+              <tr><td><span class="kbd">Вкладка</span></td><td>Скрыть или показать все панели</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">1</span> / <span class="kbd">Ctrl</span>+<span class="kbd">2</span></td><td>Комната для рисования / Комната-справочник</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">E</span> / <span class="kbd">Esc</span></td><td>Открыть экспорт / закрыть диалог</td></tr>
+              <tr><td><span class="kbd">Пробел</span>+ перетаскивание</td><td>Панорамирование при активном другом инструменте</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">S</span></td><td>Сохранить доску сейчас</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>Исправления</span> Наиболее задаваемые вопросы</p>
+          <h2 id="faq-h">Если что-то <em>перестает иметь смысл.</em></h2>
+          <p>Десять вещей, о которых люди спрашивают в первую очередь, с ответами через управление, которое действительно их исправляет. Каждый путь ниже находится в приложении, а не на этой странице.</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Кисть не работает.</summary>
+            <div class="faq-a"><p>Сначала проверьте активный слой: он должен быть видимым с глазиком, разблокированным и выбранным с оранжевой рамкой. <b>Блокировка альфы</b> на панели инструментов также блокирует новые пиксели. Поднимите <b>Размер</b> и <b>Непрозрачность</b> на панели параметров; <span class="kbd">[</span> и <span class="kbd">]</span> меняют размер. Если активен Ластик, нажмите <span class="kbd">B</span>, чтобы вернуться к кисти.</p></div>
+          </details>
+
+          <details>
+            <summary>Давление моего планшета не работает.</summary>
+            <div class="faq-a"><p>Откройте <b>Настройки → Ввод и планшет</b>. Установите <b>Кривая нажима</b> на <b>Линейный</b> и отметьте <b>Обнаруженный указатель</b>; если отображается <b>Мышь</b>, планшет не подключается к приложению. Включайте <b>Нажим мыши</b> только при рисовании мышью. Если <b>Сглаживание</b> слишком высоко, уменьшите его, чтобы снова почувствовать диапазон давления.</p></div>
+          </details>
+
+          <details>
+            <summary>Цвет не изменится.</summary>
+            <div class="faq-a"><p>Панель Цвета редактирует образец переднего плана; сначала нажмите на передний образец. <span class="kbd">X</span> меняет местами два образца, а <span class="kbd">I</span> выбирает цвет с холста. Если режим смешивания слоя <b>Цветовой тон</b>, <b>Насыщенность</b>, <b>ЦВЕТ</b> или <b>Свечение</b>, краска смешивается иначе; установите его на <b>Обычный</b> для проверки.</p></div>
+          </details>
+
+          <details>
+            <summary>Панель исчезла.</summary>
+            <div class="faq-a"><p>Нажмите <span class="kbd">Tab</span> один раз, чтобы скрыть или показать все панели. Если какая-то панель все еще отсутствует, откройте <b>Настройки → Рисование</b> и снова включите эту панель; <b>Сбросить панели</b> возвращает все панели на их стандартные места. Заголовок панели также имеет кнопки свернуть, вывести в отдельное окно и закрыть.</p></div>
+          </details>
+
+          <details>
+            <summary>Эффект FX ничего не делает.</summary>
+            <div class="faq-a"><p>FX обрабатывает изображение под рисунком, так что выбранный слой с чернилами не имеет значения; меняется базовое фото или холст. Добавьте эффект из браузера, убедитесь, что его строка видна, затем проверьте <b>Enabled / Visible</b>, <b>Непрозрачность</b> и собственные разделы эффекта. Полностью прозрачный холст не имеет пикселей, которые эффект мог бы считывать.</p></div>
+          </details>
+
+          <details>
+            <summary>Моя пользовательская кисть исчезла.</summary>
+            <div class="faq-a"><p>Смотрите под <b>Свои кисти</b>, а не в наборе, с которого вы начали. Создатель сохраняет новые кисти там. Импортирование только наконечника.abr загружает сам наконечник; вам всё равно нужно назвать его и нажать <b>Создать кисть</b> в создателе.</p></div>
+          </details>
+
+          <details>
+            <summary>Я не могу отменить удаление слоя.</summary>
+            <div class="faq-a"><p>Нажмите <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> в пределах лимита отмены. Лимит указан в <b>Настройки → Производительность → Лимит шагов отмены</b>; он варьируется от 5 до 200, а значение по умолчанию в редакторе — 30. Как только история превысит этот лимит, проверьте <b>Хранилище и резервные копии</b> на наличие сохранения или резервной копии.</p></div>
+          </details>
+
+          <details>
+            <summary>Холст крошечный, и я не вижу фото.</summary>
+            <div class="faq-a"><p>Нажмите <span class="kbd">0</span>, чтобы вписать рисунок в окно, и <span class="kbd">1</span> для фактического размера. Перемещайте с помощью инструмента <b>Панорама</b>, когда вы увеличены. Колесо масштабирует вокруг курсора; <b>Настройки → Рисунок</b> имеет <b>Масштаб с привязкой к курсору</b>, если вы предпочитаете центр холста.</p></div>
+          </details>
+
+          <details>
+            <summary>Экспорт пуст или прозрачный.</summary>
+            <div class="faq-a"><p>Сначала проверьте <b>Охват</b>: <b>Только выделение</b> требует выделения, <b>Видимая область</b> экспортирует только то, что на экране, а <b>Вся доска</b> экспортирует доску. Отключите <b>Прозрачный</b>, если хотите доску или белый фон. <b>Только рисунки</b> предназначено для удаления фото и оставления штрихов.</p></div>
+          </details>
+
+          <details>
+            <summary>Рисунок выглядит низкого разрешения при экспорте.</summary>
+            <div class="faq-a"><p>Откройте <b>Экспорт</b> и увеличьте <b>Масштаб</b> до 2x, 3x или 4x, или используйте <b>Пользовательский</b>. Следите за размером пикселя в превью перед нажатием Экспорт. <b>DPI</b> записывает поле разрешения печати; <b>Масштаб</b> изменяет количество пикселей.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">Соседняя дверь</p>
+        <h2 id="next-h">Теперь поместите фигуру <em> в комнату.</em></h2>
+        <p>Руководство по позам 3D охватывает манекен из двух фигур, камеру и три вида, ключевой, заполняющий и контурный свет, карту выбранного сустава, части сцены, проходы захвата и восстановление.</p>
+        <a class="next-link" href="/ru/3d-pose/">Откройте руководство по позам 3D <span aria-hidden="true">→</span></a>
+        <div class="next-alt">
+          <a href="/ru/reference-board/">Справочное руководство</a>
+          <a href="/ru/drawing/">Руководство по рисованию</a>
+          <a href="/ru/#download">Скачать TailRef</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Собирайте. Рисуйте. Позируйте. Включайте.</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/ru/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>Бесплатное рабочее пространство с открытым кодом для художников, работающих по референсам.</p>
+      <p class="foot-version">Версия 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Подвал">
+      <div>
+        <h3>Программы</h3>
+        <a href="/ru/#download">Скачать</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Релизы</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Исходный код</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Проблемы</a>
+      </div>
+      <div>
+        <h3>Сообщество</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">Страница на itch.io</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Девлог</a>
+        <a href="/support/">Поддержать проект</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Портфолио</a>
+      </div>
+      <div>
+        <h3>Руководства</h3>
+        <a href="/ru/3d-pose/">3D-поза</a>
+        <a href="/ru/reference-board/">Референс-борд</a>
+        <a href="/ru/drawing/">Рисование</a>
+      </div>
+      <div>
+        <h3>Проект</h3>
+        <a href="/news/">Новости</a>
+        <a href="/ru/#faq">Вопросы</a>
+        <a href="/ru/pureref-alternative.html">Сравнить с PureRef</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Лицензия</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Документация</a>
+        <a href="/stats/">Статистика</a>
+        <a href="/privacy.html">Конфиденциальность</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">TailRef не аффилирован с Adobe, Autodesk или Pinterest.</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Увеличенная фигура" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="Закрыть увеличенную фигуру">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

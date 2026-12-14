@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D 姿势指南 — TailRef Studio 中的每个面板</title>
+<meta name="description" content="TailRef Studio 的 3D 姿势室视觉指南：双人模型、相机与视角、主光、补光和轮廓光、选定关节、场景部件、捕获通道及修正。">
+  <link rel="canonical" href="https://tailref.github.io/zh-cn/3d-pose/"><link href="https://tailref.github.io/3d-pose/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/3d-pose/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/3d-pose/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/3d-pose/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/3d-pose/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/3d-pose/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/3d-pose/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/3d-pose/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/3d-pose/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/3d-pose/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/3d-pose/" hreflang="x-default" rel="alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio 新闻" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="ru_RU" property="og:locale:alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="3D 姿势指南 — TailRef Studio 中的每个面板">
+<meta property="og:description" content="为双人模型摆姿势，环绕相机，设置三盏灯，展开所有折叠的面板，并捕获所需通道。">
+<meta property="og:url" content="https://tailref.github.io/zh-cn/3d-pose/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta property="og:image:alt" content="在 TailRef Studio 的 3D 房间中摆好姿势的模型，且姿势面板已展开">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="指南">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D 姿势指南 — TailRef Studio 中的每个面板">
+<meta name="twitter:description" content="三维姿势室的通俗图解：人体模型、摄像机、灯光、关节编辑器、场景部件和捕捉通道。">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta name="twitter:image:alt" content="TailRef Studio 三维房间中的摆好姿势的人体模型">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-3d/render-beauty.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/zh-cn/3d-pose/#page",
+      "url": "https://tailref.github.io/zh-cn/3d-pose/",
+      "name": "3D姿势指南 — TailRef Studio 中的每个面板",
+      "description": "TailRef Studio 三维姿势室的视觉指南：双人模型、摄像机和视角、主光、辅光和轮廓光、选定关节、工具视图、场景部件、高级设置、捕捉通道及修正功能。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/zh-cn/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/zh-cn/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/zh-cn/3d-pose/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/zh-cn/3d-pose/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/zh-cn/3d-pose/#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://tailref.github.io/zh-cn/3d-pose/#article",
+      "headline": "3D 房间，逐面板展示。",
+      "description": "TailRef Studio 三维姿势室的视觉指南：双人模型、摄像机和视角、主光、辅光和轮廓光、选定关节、工具视图、场景部件、高级设置、捕捉通道及修正功能。",
+      "inLanguage": "zh-CN",
+      "image": {
+        "@id": "https://tailref.github.io/zh-cn/3d-pose/#primaryimage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io",
+        "sameAs": [
+          "https://github.com/Roxsmb",
+          "https://roxsmb.itch.io"
+        ]
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/zh-cn/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://tailref.github.io/zh-cn/3d-pose/#page"
+      },
+      "isPartOf": {
+        "@id": "https://tailref.github.io/zh-cn/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/zh-cn/#app"
+      },
+      "articleSection": "指南",
+      "hasPart": {
+        "@id": "https://tailref.github.io/zh-cn/3d-pose/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/zh-cn/3d-pose/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "TailRef Studio 三维房间中的摆好姿势的人体模型",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/zh-cn/3d-pose/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TailRef Studio",
+          "item": "https://tailref.github.io/zh-cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3D 姿势指南",
+          "item": "https://tailref.github.io/zh-cn/3d-pose/"
+        }
+      ],
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/zh-cn/3d-pose/#howto",
+      "name": "在 TailRef Studio 中摆好姿势并发送到画板",
+      "description": "五个步骤将你从一个空的 3D 房间带到参考板上的摆好姿势的图像。",
+      "inLanguage": "zh-CN",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "打开圆圈。",
+          "text": "在POSE卡片中，打开控件。每个主要关节（肩膀、肘部、膝盖、脚踝）都会出现一个抓取圆圈。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "拖动一个圆圈。",
+          "text": "关节会跟随你拖动的方向旋转。按住Ctrl可进行更精细的移动。Ctrl+Z 可以撤销。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "环绕视图，而不是模型。",
+          "text": "Alt+拖动旋转相机。Alt+中键拖动平移；滚轮缩放。丢失模型时按F，按0以适应全部。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "保存你喜欢的内容。",
+          "text": "在保存界面中，输入名称并按保存。以后在已保存行上按加载，两个模型都会恢复到该姿势。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "将其发送到板上。",
+          "text": "打开捕捉（Ctrl+Shift+S），勾选预览渲染，然后添加到画板。Ctrl+Shift+Alt+S跳过对话框，直接捕捉到板上。"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/zh-cn/3d-pose/#faq",
+      "inLanguage": "zh-CN",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "模型坏了，或者某个关节跳到了奇怪的位置。现在怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在POSE卡上按下重置。它会将两个绑定器恢复到绑定姿势，并恢复被压坏的关节位置。如果整个场景都错误，请打开图片 → 高级 → 重置所有。这也会重置相机、可见性和控件大小，但会保留你保存的姿势。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "当我拖动时，绑定器不会移动。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "检查三件事：在POSE卡上控件已开启，工具是移动或旋转而不是断开的轴，并且你正在拖动的人物在角色中是激活状态。先点击一个关节圆圈；控件器将附着在该关节上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "控制圆圈消失了。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在POSE卡中将控件重新打开。工具视图有第二个隐藏控制器按钮控制相同的功能，所以两个都要检查。如果整个绑定被隐藏，使用角色名称旁边的眼睛图标。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "控件太小，无法抓取。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在左侧条中打开尺寸并提高控制，或在视口中按R将手柄从150步进到200、250和300。操纵件是轴手柄的单独滑块。拖动时按住Ctrl以获得更精细的移动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "本指南中的某个设置丢失了。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "大多数卡片是折叠的：点击卡片标题以打开它。有些行仅在特定上下文中出现。正交比例在正交视图中替代透镜，位置字段仅出现在根关节。名为图像的卡片保存灯光，而不是图像文件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "什么都不动，连相机也不动。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按Ctrl+3或点击顶部模式栏中的3D 姿势以确保3D房间处于活动状态。如果捕获对话框打开，请用Esc关闭。然后按F对焦装备；如果仍然找不到，0可以适应整个场景。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "角色消失了。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "打开角色并检查Girl或Boy旁边的眼睛；闭着的眼睛表示该角色隐藏。按F可以将活动装备带回中间，或0以适应每个角色。0.2×的大小起初也可能让角色看起来消失了。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "姿势很乱，我想恢复起始状态。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在POSE卡上按重置可将两个模型恢复到绑定姿势。T式姿势和A式姿势只重置手臂。Ctrl+Z可逐步回退姿势历史，而重置全部保留已保存的姿势库。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D面板已关闭，我找不到它。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "点击顶部模式栏中的3D 姿势，或按Ctrl+3。应用内帮助仍然显示点击3D；按钮本身显示3D Pose。画板和绘图室保持原位。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">跳到正文</a>
+
+<aside class="support-band" data-support-strip="" aria-label="支持 TailRef">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRef 对所有人免费。</strong><span>没有订阅，没有广告。如果它对你的工作有帮助，可以支持开发。</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">支持项目 <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">稍后提醒</button>
+  </div>
+</aside>
+
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/zh-cn/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="菜单" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主页">
+      <a href="/zh-cn/3d-pose/" aria-current="page">3D 姿势</a>
+      <a href="/zh-cn/reference-board/">参考</a>
+      <a href="/zh-cn/drawing/">绘制</a>
+      <a href="/zh-cn/#download">下载</a>
+    </nav>
+
+    <div class="head-actions">
+      <details class="lang-switch">
+        <summary aria-label="语言：简体中文"><span class="lang-code" aria-hidden="true">ZH</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/3d-pose/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/3d-pose/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/3d-pose/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/3d-pose/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/3d-pose/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/3d-pose/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/3d-pose/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/3d-pose/">Português (Brasil)</a><a data-lang="ru" lang="ru" hreflang="ru" href="/ru/3d-pose/">Русский</a><a aria-current="true" data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/3d-pose/">简体中文</a></div>
+      </details>
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="GitHub 上的源代码">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-support" href="/support/" aria-label="支持 TailRef">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">支持</span>
+      </a>
+      <a class="btn btn-sm head-download" href="/zh-cn/#download">下载</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="面包屑导航">
+      <ol>
+        <li><a href="/zh-cn/">TailRef Studio</a></li>
+        <li><span aria-current="page">3D 姿势指南</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>实地指南 01</span><span>3D 姿势</span></p>
+        <h1 class="guide-title">3D 房间，<em>逐面板展示。</em></h1>
+        <p class="guide-lede">两个人体模型，一台相机，三盏灯，以及一堆隐藏你所需设置的卡片。本指南会打开它们中的每一个，包括那些在你知道它们存在之前保持折叠的面板。</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">从五个步骤开始</a>
+          <a class="link-arrow" href="#faq">跳到修复 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>12 章</span>
+          <span>每个面板</span>
+          <span>更新于 2026 年 12 月 14 日</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="放大 Beauty pass 渲染">
+            <img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" alt="一个灰色的模特，单膝弯曲，手臂放松，从左前方照射光线，位于 TailRef Studio 的 3D 房间中。" fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no">图 01</span><span>美化通道，直接来自应用程序。一个模型，三盏灯，无合成。</span><span class="fig-hint">点击放大</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="指南内容">
+      <div class="rail-head"><b>Contents</b><span>12 章</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>五个动作，一种姿势</a></li>
+        <li><a href="#room"><span>02</span>一览房间</a></li>
+        <li><a href="#characters"><span>03</span>两个人物，一个舞台</a></li>
+        <li><a href="#left-strip"><span>04</span>左侧条</a></li>
+        <li><a href="#camera"><span>05</span>摄像机与视角</a></li>
+        <li><a href="#lights"><span>06</span>光线实验室</a></li>
+        <li><a href="#joint"><span>07</span>选定关节</a></li>
+        <li><a href="#tool-view"><span>08</span>工具视图</a></li>
+        <li><a href="#scene-parts"><span>09</span>场景部分</a></li>
+        <li><a href="#advanced"><span>10</span>高级</a></li>
+        <li><a href="#capture"><span>11</span>捕捉动作</a></li>
+        <li><a href="#saving"><span>12</span>姿势与关键点</a></li>
+        <li><a href="#faq"><span>—</span>如果某些东西坏了</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/zh-cn/#download">下载 <span aria-hidden="true">→</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>目录 · 12 章</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>五个动作，一种姿势</a></li>
+          <li><a href="#room"><b>02</b>一览房间</a></li>
+          <li><a href="#characters"><b>03</b>两个人物，一个舞台</a></li>
+          <li><a href="#left-strip"><b>04</b>左侧条</a></li>
+          <li><a href="#camera"><b>05</b>摄像机与视角</a></li>
+          <li><a href="#lights"><b>06</b>光线实验室</a></li>
+          <li><a href="#joint"><b>07</b>选定关节</a></li>
+          <li><a href="#tool-view"><b>08</b>工具视图</a></li>
+          <li><a href="#scene-parts"><b>09</b>场景部分</a></li>
+          <li><a href="#advanced"><b>10</b>高级</a></li>
+          <li><a href="#capture"><b>11</b>捕捉动作</a></li>
+          <li><a href="#saving"><b>12</b>姿势与关键点</a></li>
+          <li><a href="#faq"><b>—</b>如果某些东西坏了</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> 第一个姿势 <em>· 五个步骤</em></p>
+          <h2 id="start-h">五个动作，<em>你就可以摆姿势了。</em></h2>
+          <p class="chapter-lede">这里不需要先看手册。只需做这五件事一次，房间就不会再像驾驶舱一样了。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure chapter-figure--sticky">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大“如何使用”对话框">
+                <img src="/assets/guide-3d/howto.webp" width="720" height="549" loading="lazy" decoding="async" alt="TailRef Studio 中的“如何使用”对话框，列出将人物摆姿并发送到画板的五个步骤。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 02</span><span>应用内的“使用指南”卡片。它位于左侧条的顶部。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">打开圆圈。</b><p>在POSE卡片中，打开<b>控件</b>。每个主要关节（肩膀、肘部、膝盖、脚踝）都会出现一个抓取圆圈。</p></div></li>
+              <li class="step"><div><b class="step-t">拖动一个圆圈。</b><p>关节会跟随你拖动的方向旋转。按住<span class="kbd">Ctrl</span>可进行更精细的移动。<span class="kbd">Ctrl</span>+<span class="kbd">Z</span> 可以撤销。</p></div></li>
+              <li class="step"><div><b class="step-t">环绕视图，而不是模型。</b><p><span class="kbd">Alt</span>+拖动旋转相机。<span class="kbd">Alt</span>+中键拖动平移；滚轮缩放。丢失模型时按<span class="kbd">F</span>，按<span class="kbd">0</span>以适应全部。</p></div></li>
+              <li class="step"><div><b class="step-t">保存你喜欢的内容。</b><p>在保存界面中，输入名称并按<b>保存</b>。以后在已保存行上按<b>加载</b>，两个模型都会恢复到该姿势。</p></div></li>
+              <li class="step"><div><b class="step-t">将其发送到板上。</b><p>打开<b>捕捉</b>（<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span>），勾选<b>预览渲染</b>，然后<b>添加到画板</b>。<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span>跳过对话框，直接捕捉到板上。</p></div></li>
+            </ol>
+            <p class="guide-note"><b>Blender 手？</b> 设置 → 3D 姿势将相机方案切换为中间轨道，Shift+中键平移，Ctrl+中键缩放。默认方案仍然是 Alt+左键轨道。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> 工作区</p>
+          <h2 id="room-h">三个区域，<em>一个房间。</em></h2>
+          <p class="chapter-lede">3D 房间是一个视口，具有两个工作堆栈。你触碰的一切都存在于三个地方之一。</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="放大全部 3D 工作区">
+              <img src="/assets/guide-3d/hero.webp" width="2400" height="1500" loading="lazy" decoding="async" alt="完整的 TailRef Studio 3D 工作区：左侧控制条、视口中央的人体模型，以及右侧包含图像、相机和姿势卡的堆叠。">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">图 03</span><span>整个房间示意图，带一个人物，其关节圆圈和右侧堆栈已打开。左侧条在左边，舞台在中间，卡片在右边。</span><span class="fig-hint">点击放大</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>左侧条</h3>
+            <p>如何使用、姿势、尺寸、工具、保存和背景。这是您进行姿势、调整尺寸、保存和捕捉的地方。</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>舞台</h3>
+            <p>视口。拖动圆圈来摆姿势，按住 Alt 拖动以旋转。顶部的小图标显示相机和状态。</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>右侧堆叠</h3>
+            <p>相机、图像和姿势。场景部分和高级选项被收纳在图像中，位于灯光滑块下方。</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>每张卡片都可以折叠。</b> 点击其标题行以打开或关闭它。关闭的卡片并不意味着功能缺失。</li>
+          <li><b>顶部模式栏是返回的方式。</b> 点击 <b>3D 姿势</b> 或按 <span class="kbd">Ctrl</span>+<span class="kbd">3</span>。应用内帮助仍然显示“3D”；按钮上写着“3D Pose”。</li>
+          <li><b>两个视图控制是分开的。</b> 视口标题包含演示模式（<span class="kbd">Esc</span> 退出）、最大化、全屏（<span class="kbd">Shift</span>+<span class="kbd">F</span>）和关闭。关闭面板是安全的；<b>3D 姿势</b> 或 <span class="kbd">Ctrl</span>+<span class="kbd">3</span> 可将其恢复。</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="characters" aria-labelledby="characters-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> 角色</p>
+          <h2 id="characters-h">两个角色，<em>一个舞台。</em></h2>
+          <p class="chapter-lede">女孩和男孩是在同一场景中的独立骨架。一次只能激活一个；两个都保持可见，直到你隐藏其中一个。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大角色卡">
+                <img src="/assets/guide-3d/characters.webp" width="560" height="923" loading="lazy" decoding="async" alt="角色卡列出女孩和男孩，每个都有一个显示/隐藏按钮和一个尺寸滑块。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 04</span><span>角色。名称选择一个骨架；眼睛图标隐藏它；滑块设置其大小。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>名称选择。</b> 点击女孩或男孩，摆姿控件将附着在该骨架上。活动名称会被突出显示。</li>
+              <li><b>眼睛隐藏。</b> 它显示或隐藏该模型，而不改变当前活动的骨架。列表下的说明说名称切换可见性；实际上眼睛执行这个功能。</li>
+              <li><b>大小按模型设置。</b> 每个滑块的范围是0.2×到5×。可用于设置孩子与成人并排，或者巨人与英雄并排。</li>
+              <li><b>保存是共享的。</b> 一次保存会同时写入两个模型。加载该姿势会恢复两者，因此不能意外只保存一半。</li>
+            </ul>
+            <p class="guide-note"><b>基础姿势：</b> T形姿势和A形姿势设置摆姿前的手臂起始位置。T形姿势手臂完全水平张开；A形姿势手臂下垂约45°。保存的姿势会应用在基础姿势上。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="left-strip" aria-labelledby="left-strip-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> 左侧条</p>
+          <h2 id="left-strip-h">左边的条，<em>从上到下。</em></h2>
+          <p class="chapter-lede">这是姿势控制舱：一列六张卡片，没有隐藏菜单。每张卡片可以改变的内容如下。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--panel">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大全部左侧条">
+                <img src="/assets/guide-3d/strip.webp" width="500" height="2255" loading="lazy" decoding="async" alt="TailRef Studio 中完整的左侧条：如何使用、姿势、尺寸、工具、保存和背景卡。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图05</span><span>左侧条顺序：使用方法、姿势、尺寸、工具、保存、背景板。高板更容易放大阅读。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>使用方法</dt>
+                <dd>重新打开快速入门的五步卡。这是提醒，而不是重置；按下它不会改变场景中的任何内容。</dd>
+              </div>
+              <div>
+                <dt>姿势</dt>
+                <dd><b>重置</b>将两个绑定都恢复到绑定姿势，并恢复被压扁的关节位置。<b>控件</b>显示或隐藏关节圆圈。</dd>
+              </div>
+              <div>
+                <dt>尺寸</dt>
+                <dd><b>控制</b> 是关节圆圈（5–300，默认150）。<b>操纵件</b> 是轴控柄（20–100）。<b>线稿</b> 是轮廓厚度（2–300）。</dd>
+              </div>
+              <div>
+                <dt>工具</dt>
+                <dd><b>W</b> 移动，<b>E</b> 旋转，<b>R</b> 放大控柄。<b>焦点</b> 是 F；<b>捕捉</b> 是 Ctrl+Shift+S。<b>本地</b> 使用关节自身的轴；<b>全局</b> 使用场景轴。</dd>
+              </div>
+              <div>
+                <dt>保存</dt>
+                <dd>输入名称，然后 <b>保存</b>。搜索会过滤库；每个保存的行都带有缩略图以及 <b>加载</b> 和删除控件。</dd>
+              </div>
+              <div>
+                <dt>背景幕</dt>
+                <dd><b>渐变</b>、<b>纯色</b>、<b>透明</b> 或 <b>HDRI</b>。加载一个.hdr，然后设置旋转、模糊和强度；<b>移除</b> 清除它。<b>地面网格</b> 切换地面。</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>右侧堆叠的姿势卡</b> 重复撤销和重做，并保存已选关节、角色、T 拟/A 拟和库的导入/导出按钮。左侧条是快速操作栏。</p>
+
+            <ul class="takeaways">
+              <li><b>控件和操纵器大小不同。</b> 控件是你抓取的圆圈；操纵器是轴控柄。如果一个很小，另一个可能仍然正常。</li>
+              <li><b>R 步进操作手柄</b> 150 → 200 → 250 → 300 → 150。想要精确数值时请使用“尺寸”滑块。</li>
+              <li><b>两次重置，两项任务。</b> 在“姿势”中重置会保留相机、可见性和已保存的库。在“高级”中重置所有内容也会将这些恢复到出厂状态。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="camera" aria-labelledby="camera-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> 相机</p>
+          <h2 id="camera-h">相机、镜头，<em>三种视图。</em></h2>
+          <p class="chapter-lede">转动相机以环视；模型保持您摆放的姿势。相机卡是快照与摄影之间的区别。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大相机卡">
+                <img src="/assets/guide-3d/camera.webp" width="560" height="724" loading="lazy" decoding="async" alt="相机卡包含透视和正交按钮、38毫米镜头滑块、前视、侧视、顶视和适合全部按钮，以及构图指导菜单。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 06</span><span>透视图中的相机。正交视图用正交缩放替代镜头滑块。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>透视或正交.</b> 透视提供深度；正交提供平行的技术视图，用于轮廓、平面和全景。正交比例设置该视图的宽度。</li>
+              <li><b>镜头范围 14–400 mm.</b> 24–35 mm 为广角且戏剧性，50 mm 自然，85 mm 以上会压缩特征，400 mm 是紧密裁剪。</li>
+              <li><b>前、侧和顶部快照相机.</b> <span class="kbd">Numpad 1</span>，<span class="kbd">3</span> 和 <span class="kbd">7</span> 做同样操作；按住 <span class="kbd">Ctrl</span> 可以镜像另一侧。<span class="kbd">0</span> 或“适合所有帧”每个人物。</li>
+              <li><b>构图指南</b>叠加三分法、黄金比或中心十字。它是构图辅助工具；如果你想在图像中显示，在 Capture 中勾选 <b>包含辅助线</b>。</li>
+              <li><b>导航:</b> <span class="kbd">Alt</span>+拖动轨道，<span class="kbd">Alt</span>+中键拖动平移，滚轮缩放。透视 ↔ 正交 是 <span class="kbd">5</span> 或 <span class="kbd">Numpad 5</span>。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="lights" aria-labelledby="lights-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> 灯光</p>
+          <h2 id="lights-h">IMAGE 卡是 <em>一个灯光实验室。</em></h2>
+          <p class="chapter-lede">IMAGE 不会加载图片。它包含渲染用的三盏灯、曝光和线稿。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大图像光卡">
+                <img src="/assets/guide-3d/image.webp" width="560" height="1600" loading="lazy" decoding="async" alt="图像卡包含主光、填充光和轮廓光按钮，强度、色温、方向、高度、阴影、色调映射、曝光、对比度和线稿选项。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 07</span><span>IMAGE 是灯光和调色卡，而不是图像加载器。高板更容易放大查看。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>选择灯光，然后编辑它。</b>主灯是主要光源，填充灯抬亮阴影面，轮廓灯勾勒背缘。下面的每个滑块都作用于所选灯光。</li>
+              <li><b>强度、色温和方向。</b>色温范围 2000–12000K，从烛光红到冰蓝。水平方向绕角色摆动光源；高度从地平线抬至正上方。</li>
+              <li><b>阴影和地面阴影。</b>阴影开关控制主灯投射的影子。地面阴影设置角色下方的柔性接触影。</li>
+              <li><b>色调映射、曝光、对比度。</b> 这些调整视口和美容通道的画质。ACES Filmic 是电影风格；AgX 更柔和；线性和关闭是技术视图。</li>
+              <li><b>线稿</b>为每个人物在 3D 上绘制墨线轮廓。这是美容渲染的一部分，而不是单独的通道。</li>
+            </ul>
+            <p class="guide-note"><b>这里隐藏着两个面板。</b> 场景部分和高级选项在这些滑块下方，位于 IMAGE 内。它们在右侧堆栈中没有自己的面板。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="joint" aria-labelledby="joint-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> 选中的关节</p>
+          <h2 id="joint-h">折叠的面板会<em>告诉你所有信息。</em></h2>
+          <p class="chapter-lede">选中的关节会保持静默，直到你点击一个关节圆圈。然后它会显示骨骼名称并显示精确数值。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大已选择关节卡">
+                <img src="/assets/guide-3d/selected-joint.webp" width="560" height="878" loading="lazy" decoding="async" alt="已选择关节卡显示骨盆，旋转字段为 12、-8 和 0 度，位置字段为零，以及镜像按钮。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图08</span><span>骨盆已连接。旋转以度数显示；位置显示根关节的位置。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>先点击一个圆圈。</b> 卡片会显示骨骼名称及其在X、Y和Z轴的局部旋转。之前显示“选择一个关节”。</li>
+              <li><b>数字为绝对值。</b> 输入一个数值即可精确设置关节；输入时视口会更新。拖动是相对的，因此字段显示的是精确的路径。</li>
+              <li><b>位置仅适用于根部。</b> 当根骨骼附加时，会显示位置 X/Y/Z，因此你可以滑动整个角色。其他关节会旋转，它们不会滑动。</li>
+              <li><b>重置此关节</b> 仅返回该骨骼。<b>左 → 右</b>，<b>右 → 左</b> 和 <b>交换两侧</b> 镜像整个姿势，而不仅仅是选中的关节。</li>
+              <li><b>没有连接？</b> 按 <span class="kbd">Q</span> 以分离小部件，然后点击一个圆圈重新附加。<span class="kbd">Ctrl</span>+<span class="kbd">Z</span> 和 <span class="kbd">Ctrl</span>+<span class="kbd">Y</span> 撤销和重做姿势编辑。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tool-view" aria-labelledby="tool-view-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> 工具视图</p>
+          <h2 id="tool-view-h">工具视图：<em>皮肤下的绑定。</em></h2>
+          <p class="chapter-lede">当控制柄、骨骼或吸附功能妨碍操作时使用的诊断卡。它折叠在 Pose 内。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大工具视图卡">
+                <img src="/assets/guide-3d/tool-view.webp" width="560" height="1238" loading="lazy" decoding="async" alt="工具视图卡片，包含显示骨架、隐藏控件、所有骨骼、操作轴、细微和自由灵敏度以及捕捉设置。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 09</span><span>打开的工具视图。骨架框和吸附控制在此处。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>显示骨骼</b> 用绿色绘制骨架框。<b>所有骨骼</b> 从主要关节切换到每根骨骼和手指。</li>
+              <li><b>隐藏控制器</b> 与 Pose 中的 Controls 切换相同。如果无法抓取任何东西，请检查两个卡片。</li>
+              <li><b>小工具按钮可循环切换“旋转”和“移动”。</b> <span class="kbd">W</span> 和 <span class="kbd">E</span> 可直接跳转到相应工具；<span class="kbd">R</span> 可放大控制柄。</li>
+              <li><b>一次一个轴。</b> <span class="kbd">X</span>、<span class="kbd">Y</span> 和 <span class="kbd">Z</span> 可约束小工具；XYZ 解锁。<span class="kbd">A</span> 重置所有轴，<span class="kbd">Q</span> 分离小工具。</li>
+              <li><b>精细、自由和捕捉。</b> 拖动时按 Ctrl 和 Shift 可改变灵敏度。捕捉可锁定到角度捕捉（15°）和网格捕捉（0.1）；两个数值均可编辑。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="scene-parts" aria-labelledby="scene-parts-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> 场景部分</p>
+          <h2 id="scene-parts-h">场景部分：<em>实际存在的内容。</em></h2>
+          <p class="chapter-lede">场景中每个网格组的列表，每个组都有显示眼睛和隔离按钮。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大场景部件卡">
+                <img src="/assets/guide-3d/scene-parts.webp" width="560" height="500" loading="lazy" decoding="async" alt="场景部件卡显示一个 Group33585 行，带有眼睛按钮和隔离按钮。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 10</span><span>场景部分。标准模型预计使用原始网格名称。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>原始名称是正常的。</b> 标准女孩和男孩各自作为一个网格组导入，所以列表中可能显示像 <code>Group33585</code> 这样的名称。这不是导入错误。</li>
+              <li><b>隐藏眼睛；框架隔离。</b> 眼睛会从场景中移除一个部分。框架只显示该部分；<span class="kbd">Esc</span> 或 <b>撤销可见性</b> 会将所有部分恢复。</li>
+              <li><b>列表随活动角色变化。</b> 如果行看起来像错误的角色，请先在角色中选择正确的名称。</li>
+              <li><b>这里不包含背景。</b> 渐变、纯色、透明和 HDRI 位于左侧条的背景中。</li>
+            </ul>
+            <p class="guide-note"><b>为什么只有一行？</b> 每个标准模型都是单一蒙皮网格，而不是一组独立的肢体。导入多部分场景时，“场景部分”会更有用。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="advanced" aria-labelledby="advanced-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> 高级</p>
+          <h2 id="advanced-h">高级，无需<em>猜测。</em></h2>
+          <p class="chapter-lede">阴影质量、晕影、景深、环境光遮蔽以及一个非常实用的重置按钮。折叠在 IMAGE 内。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大高级卡">
+                <img src="/assets/guide-3d/advanced.webp" width="560" height="1432" loading="lazy" decoding="async" alt="高级卡，包含阴影贴图、渐晕、景深控件、SSAO、质量和重置所有设置。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 11</span><span>高级。景深和 SSAO 初始关闭；重置所有位于底部。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>阴影贴图</b>设置阴影分辨率：低 1024，中 2048，高 4096。高为默认且最清晰；较低则更快。</li>
+              <li><b>暗角</b>加深画面边缘。<b>景深</b>添加模糊；焦点为距离，光圈范围 f/1.4–f/22，锁定目标焦点于摄像机目标。</li>
+              <li><b>SSAO</b>在褶皱处添加接触阴影。<b>质量</b>设置视口和捕获成本。</li>
+              <li><b>重置全部</b>将绑定、历史、部件可见性、隐藏对象、控制手柄大小和相机构图恢复到出厂状态。保存的姿势库会被保留。</li>
+              <li><b>软捕获？</b>在指责导出器之前检查景深和质量。这两者会改变相机的渲染内容。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="capture" aria-labelledby="capture-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span>捕获</p>
+          <h2 id="capture-h">五个通道，<em>每次点击一次。</em></h2>
+          <p class="chapter-lede">捕获写入PNG文件。选择所需的，检查预览，然后发送到看板或直接保存到磁盘。</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="放大图像捕获对话框">
+              <img src="/assets/guide-3d/capture-dialog.webp" width="800" height="901" loading="lazy" decoding="async" alt="图像捕获对话框，包含 1x、2x、4x、4K 和 8K 分辨率、渲染预览、背景和通道按钮，以及复制、添加到画板和保存到磁盘操作。">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">图12</span><span>捕获对话框：五个通道，三种背景，三个目标。</span><span class="fig-hint">点击放大</span></figcaption>
+        </figure>
+
+        <div class="pass-strip">
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="放大 Beauty 通道"><img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Beauty 通道：一个完全阴影化的人体模特，带有光、影、轮廓和渐变背景。"></button></div>
+            <figcaption><span class="fig-no">图13</span>效果 · 最终帧</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="放大 Alpha 通道"><img src="/assets/guide-3d/pass-alpha.webp" width="720" height="450" loading="lazy" decoding="async" alt="Alpha 通道：白色背景上的黑色实心模特轮廓。"></button></div>
+            <figcaption><span class="fig-no">图14</span>Alpha · 轮廓</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="放大深度通道"><img src="/assets/guide-3d/pass-depth.webp" width="720" height="450" loading="lazy" decoding="async" alt="深度通道：灰阶显示的人体模型，靠近摄像机的部分较亮。"></button></div>
+            <figcaption><span class="fig-no">图15</span>深度 · 8位灰度</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="放大法线通道"><img src="/assets/guide-3d/pass-normal.webp" width="720" height="450" loading="lazy" decoding="async" alt="法线通道：洋红色、蓝色和绿色的表面法线人体模型。"></button></div>
+            <figcaption><span class="fig-no">图16</span>法线 · 表面颜色</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="放大线框通道"><img src="/assets/guide-3d/pass-wireframe.webp" width="720" height="450" loading="lazy" decoding="async" alt="线框通道：黑色背景上青色三角边的人体模型。"></button></div>
+            <figcaption><span class="fig-no">图17</span>网格 · 三角边</figcaption>
+          </figure>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>分辨率。</b> 1×、2×、4×、4K 或 8K;2×为默认值。信息行显示最终像素大小。输出为 PNG。</li>
+          <li><b>路径。</b>美观（最终版）、Alpha（黑色剪影）、深度（8位灰色）、标准（表面颜色）和线条（线框）。选择多个以导出一组;至少必须有一个路径保持开启状态。</li>
+          <li><b>背景。</b>场景，透明或白色。选中 Alpha 时，<b>Alpha 通道中的白色地色</b> 显示。<b>包含辅助线</b> 添加合成叠加层。</li>
+          <li><b>先预览。</b>预览渲染检查画面。复制图像、添加到板块或磁盘，将它发送到你需要的位置。</li>
+          <li><b>快捷键。</b><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span> 打开此对话框。<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> 直接捕获到板上。深度为8位，而非16位。</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="saving" aria-labelledby="saving-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> 保存与密钥</p>
+          <h2 id="saving-h">保持姿势。<em>保持按键。</em></h2>
+          <p class="chapter-lede">保存的姿势包括缩略图、名称和两个角色。库在重置所有内容后仍然保留，并可导出为 JSON。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="放大保存卡">
+                <img src="/assets/guide-3d/left-save.webp" width="560" height="625" loading="lazy" decoding="async" alt="带有姿势名称字段、保存按钮、搜索字段和空库消息的保存卡。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">图 18</span><span>存储任何姿势之前的保存卡片。已保存的行会出现在搜索字段下方。</span><span class="fig-hint">点击放大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>先输入名称，然后保存。</b> 空名称会自动生成一个。库最多可保存 20 个姿势。</li>
+              <li><b>加载会恢复两个角色。</b> 每行都有缩略图；删除会移除该行。已保存的姿势不绑定到某个特定角色。</li>
+              <li><b>导出和导入</b> 将整个库写入.json 文件并读取它。可用作备份或将姿势转移到另一台设备。</li>
+              <li><b>重置所有内容但保留库。</b> 它会重置装置和视图，而不会影响已保存的工作。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">W</span></td><td>移动 Gizmo</td></tr>
+              <tr><td><span class="kbd">E</span></td><td>旋转 Gizmo</td></tr>
+              <tr><td><span class="kbd">R</span></td><td>增加操作柄，150 → 300 → 150</td></tr>
+              <tr><td><span class="kbd">Q</span></td><td>将操纵件从关节上分离</td></tr>
+              <tr><td><span class="kbd">X</span> <span class="kbd">Y</span> <span class="kbd">Z</span></td><td>将操纵件限制在单轴</td></tr>
+              <tr><td><span class="kbd">A</span></td><td>全轴自由 (XYZ)</td></tr>
+              <tr><td><span class="kbd">F</span></td><td>聚焦选中的装置</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">小键盘0</span></td><td>适合整个场景</td></tr>
+              <tr><td><span class="kbd">5</span> / <span class="kbd">Numpad 5</span></td><td>透视 ↔ 正交</td></tr>
+              <tr><td><span class="kbd">Numpad 1</span> <span class="kbd">3</span> <span class="kbd">7</span></td><td>前、侧、顶（按Ctrl以显示相反方向）</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>撤销 / 重做 姿势</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span></td><td>打开捕捉对话框</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span></td><td>直接捕捉到画板</td></tr>
+              <tr><td><span class="kbd">Shift</span>+<span class="kbd">F</span> / <span class="kbd">Esc</span></td><td>全屏 / 取消隔离</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>修复</span> 最常被问到的问题</p>
+          <h2 id="faq-h">如果某些东西<em>不再有意义。</em></h2>
+          <p>人们首先会问的九件事，以及用实际可以修复它们的控制的答案。下面的每条路径都在应用程序中，不在此页面。</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>模型坏了，或者某个关节跳到了奇怪的位置。现在怎么办？</summary>
+            <div class="faq-a"><p>在POSE卡上按下<b>重置</b>。它会将两个绑定器恢复到绑定姿势，并恢复被压坏的关节位置。如果整个场景都错误，请打开<b>图片 → 高级 → 重置所有</b>。这也会重置相机、可见性和控件大小，但会保留你保存的姿势。</p></div>
+          </details>
+
+          <details>
+            <summary>当我拖动时，绑定器不会移动。</summary>
+            <div class="faq-a"><p>检查三件事：在POSE卡上<b>控件</b>已开启，工具是<b>移动</b>或<b>旋转</b>而不是断开的轴，并且你正在拖动的人物在<b>角色</b>中是激活状态。先点击一个关节圆圈；控件器将附着在该关节上。</p></div>
+          </details>
+
+          <details>
+            <summary>控制圆圈消失了。</summary>
+            <div class="faq-a"><p>在POSE卡中将<b>控件</b>重新打开。<b>工具视图</b>有第二个<b>隐藏控制器</b>按钮控制相同的功能，所以两个都要检查。如果整个绑定被隐藏，使用角色名称旁边的眼睛图标。</p></div>
+          </details>
+
+          <details>
+            <summary>控件太小，无法抓取。</summary>
+            <div class="faq-a"><p>在左侧条中打开<b>尺寸</b>并提高<b>控制</b>，或在视口中按<span class="kbd">R</span>将手柄从150步进到200、250和300。<b>操纵件</b>是轴手柄的单独滑块。拖动时按住<span class="kbd">Ctrl</span>以获得更精细的移动。</p></div>
+          </details>
+
+          <details>
+            <summary>本指南中的某个设置丢失了。</summary>
+            <div class="faq-a"><p>大多数卡片是折叠的：点击卡片标题以打开它。有些行仅在特定上下文中出现。<b>正交比例</b>在正交视图中替代透镜，位置字段仅出现在根关节。名为<b>图像</b>的卡片保存灯光，而不是图像文件。</p></div>
+          </details>
+
+          <details>
+            <summary>什么都不动，连相机也不动。</summary>
+            <div class="faq-a"><p>按<span class="kbd">Ctrl</span>+<span class="kbd">3</span>或点击顶部模式栏中的<b>3D 姿势</b>以确保3D房间处于活动状态。如果捕获对话框打开，请用<span class="kbd">Esc</span>关闭。然后按<span class="kbd">F</span>对焦装备；如果仍然找不到，<span class="kbd">0</span>可以适应整个场景。</p></div>
+          </details>
+
+          <details>
+            <summary>角色消失了。</summary>
+            <div class="faq-a"><p>打开<b>角色</b>并检查Girl或Boy旁边的眼睛；闭着的眼睛表示该角色隐藏。按<span class="kbd">F</span>可以将活动装备带回中间，或<span class="kbd">0</span>以适应每个角色。0.2×的大小起初也可能让角色看起来消失了。</p></div>
+          </details>
+
+          <details>
+            <summary>姿势很乱，我想恢复起始状态。</summary>
+            <div class="faq-a"><p>在POSE卡上按<b>重置</b>可将两个模型恢复到绑定姿势。<b>T式姿势</b>和<b>A式姿势</b>只重置手臂。<span class="kbd">Ctrl</span>+<span class="kbd">Z</span>可逐步回退姿势历史，而<b>重置全部</b>保留已保存的姿势库。</p></div>
+          </details>
+
+          <details>
+            <summary>3D面板已关闭，我找不到它。</summary>
+            <div class="faq-a"><p>点击顶部模式栏中的<b>3D 姿势</b>，或按<span class="kbd">Ctrl</span>+<span class="kbd">3</span>。应用内帮助仍然显示点击3D；按钮本身显示3D Pose。画板和绘图室保持原位。</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">隔壁</p>
+        <h2 id="next-h">现在把一些东西<em>放在画板上。</em></h2>
+        <p>参考指南涵盖无限画布、图像和视频导入、分组、调色板、笔记，以及ArtStation面板，它提供所有这些内容。</p>
+        <a class="next-link" href="/zh-cn/reference-board/">打开参考指南 <span aria-hidden="true">→</span></a>
+        <div class="next-alt">
+          <a href="/zh-cn/drawing/">绘图指南</a>
+          <a href="/zh-cn/3d-pose/">3D 姿势指南</a>
+          <a href="/zh-cn/#download">下载 TailRef</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">收集。绘制。摆姿。播放。</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/zh-cn/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>为以参考图创作的画师打造的自由开源工作区。</p>
+      <p class="foot-version">版本 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="页脚">
+      <div>
+        <h3>软件</h3>
+        <a href="/zh-cn/#download">下载</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">发行版</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">源代码</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issue</a>
+      </div>
+      <div>
+        <h3>社区</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io 页面</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">开发日志</a>
+        <a href="/support/">支持项目</a>
+        <a href="https://roxsmb.github.io" rel="noopener">作品集</a>
+      </div>
+      <div>
+        <h3>指南</h3>
+        <a href="/zh-cn/3d-pose/">3D 姿势</a>
+        <a href="/zh-cn/reference-board/">参考板</a>
+        <a href="/zh-cn/drawing/">绘制</a>
+      </div>
+      <div>
+        <h3>项目</h3>
+        <a href="/news/">新闻</a>
+        <a href="/zh-cn/#faq">常见问题</a>
+        <a href="/zh-cn/pureref-alternative.html">与 PureRef 比较</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">许可证</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">文档</a>
+        <a href="/stats/">统计</a>
+        <a href="/privacy.html">隐私</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">TailRef 与 Adobe、Autodesk 或 Pinterest 无关。</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="放大的图形" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="关闭放大的图形">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

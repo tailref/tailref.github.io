@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Руководство по 3D-позе — каждая панель в TailRef Studio</title>
+<meta name="description" content="Визуальное руководство по 3D-позе в TailRef Studio: манекен из двух фигур, камера, свет, выбранный сустав, части сцены, проходы захвата и исправления.">
+  <link rel="canonical" href="https://tailref.github.io/ru/3d-pose/"><link href="https://tailref.github.io/3d-pose/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/3d-pose/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/3d-pose/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/3d-pose/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/3d-pose/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/3d-pose/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/3d-pose/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/3d-pose/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/3d-pose/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/3d-pose/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/3d-pose/" hreflang="x-default" rel="alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio новости" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="zh_CN" property="og:locale:alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="Руководство по 3D-позе — каждая панель в TailRef Studio">
+<meta property="og:description" content="Поставьте манекен с двумя фигурами в позу, вращайте камеру, настройте три источника света, откройте все свернутые панели и захватите нужный проход.">
+<meta property="og:url" content="https://tailref.github.io/ru/3d-pose/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta property="og:image:alt" content="Манекен в позе в 3D-комнате TailRef Studio, с открытыми панелями для позирования">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Руководства">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Руководство по 3D-позе — каждая панель в TailRef Studio">
+<meta name="twitter:description" content="Простой, наглядный тур по комнате 3D-поз: манекен, камера, свет, редактор суставов, части сцены и проходы захвата.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta name="twitter:image:alt" content="Манекен в позе в 3D-комнате TailRef Studio">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-3d/render-beauty.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/ru/3d-pose/#page",
+      "url": "https://tailref.github.io/ru/3d-pose/",
+      "name": "Руководство по 3D-позе — каждая панель в TailRef Studio",
+      "description": "Визуальное руководство по комнате 3D-поз в TailRef Studio: манекен с двумя фигурами, камера и виды, ключевой, заполняющий и контурный свет, выбранный сустав, вид инструмента, части сцены, расширенные настройки, проходы захвата и исправления.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/ru/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/ru/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/ru/3d-pose/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/ru/3d-pose/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/ru/3d-pose/#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://tailref.github.io/ru/3d-pose/#article",
+      "headline": "3D-комната, панель за панелью.",
+      "description": "Визуальное руководство по комнате 3D-поз в TailRef Studio: манекен с двумя фигурами, камера и виды, ключевой, заполняющий и контурный свет, выбранный сустав, вид инструмента, части сцены, расширенные настройки, проходы захвата и исправления.",
+      "inLanguage": "ru",
+      "image": {
+        "@id": "https://tailref.github.io/ru/3d-pose/#primaryimage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io",
+        "sameAs": [
+          "https://github.com/Roxsmb",
+          "https://roxsmb.itch.io"
+        ]
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/ru/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://tailref.github.io/ru/3d-pose/#page"
+      },
+      "isPartOf": {
+        "@id": "https://tailref.github.io/ru/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/ru/#app"
+      },
+      "articleSection": "Руководства",
+      "hasPart": {
+        "@id": "https://tailref.github.io/ru/3d-pose/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/ru/3d-pose/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "Манекен в позе в 3D-комнате TailRef Studio",
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/ru/3d-pose/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TailRef Studio",
+          "item": "https://tailref.github.io/ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3D Pose guide",
+          "item": "https://tailref.github.io/ru/3d-pose/"
+        }
+      ],
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/ru/3d-pose/#howto",
+      "name": "Установите позу фигуры и отправьте её на доску в TailRef Studio",
+      "description": "Пять шагов, которые переводят вас из пустой 3D-комнаты к позированной картинке на доске с референсами.",
+      "inLanguage": "ru",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Включи круги.",
+          "text": "В карточке POSE включите Органы управления. На каждом основном суставе появляется круг захвата: плечи, локти, колени, лодыжки."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Перетащите круг.",
+          "text": "Сустав вращается так, как вы тащите. Удерживайте Ctrl для более тонкого движения. Ctrl+Z возвращает назад."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Вращайте вид, а не модель.",
+          "text": "Alt+перетаскивание поворачивает камеру. Alt+среднее перетаскивание перемещает; колесо масштабирует. Нажмите F, если потеряли фигуру, 0, чтобы вместить всё."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Сохраняйте то, что вам нравится.",
+          "text": "В SAVE введите имя и нажмите Сохранить. Позже нажмите Загрузить на сохранённой строке, и обе фигуры вернутся в эту позу."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Отправьте это на доску.",
+          "text": "Откройте Capture (Ctrl+Shift+S), отметьте Рендер предпросмотра, затем Добавить на доску. Ctrl+Shift+Alt+S пропускает диалог и делает захват напрямую на доску."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/ru/3d-pose/#faq",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Модель сломалась или какой-то сустав прыгнул в странное место. Что теперь?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите Сбросить в карточке ПОЗЫ. Это возвращает обе установки к позе привязки и восстанавливает поврежденные позиции суставов. Если вся сцена неправильная, откройте ИЗОБРАЖЕНИЕ → Расширенные → Сбросить всё. Это также сбрасывает камеру, видимость и размер ручек, но сохраняет ваши сохраненные позы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Риг не двигается, когда я его тяну.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Проверьте три вещи: Органы управления включен в карте POSE, инструмент Перемещение или вращение, а не защелкнутый на оси, и фигура, которую вы перетаскиваете, активна в Персонажи. Сначала нажмите на круг шарнира; тогизмо прикрепляется к этому шарниру."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Контрольные круги исчезли.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Включите Органы управления обратно в карте POSE. Вид инструментов имеет вторую кнопку Скрыть контроллеры, которая управляет тем же, поэтому проверьте обе. Если весь риг скрыт, используйте глазик рядом с именем персонажа."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Контролы слишком маленькие, чтобы их схватить.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Откройте Размеры в левой панели и поднимите Управление, или нажмите R в окне просмотра, чтобы увеличить размер ручек с 150 до 200, 250 и 300. Гизмо — отдельный ползунок для рукояти оси. Держите Ctrl, перетаскивая, для более точного движения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Настройка из этого руководства отсутствует.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Большинство карточек свернуты: нажмите на название карточки, чтобы открыть её. Некоторые строки появляются только в контексте. Масштаб орто заменяет Lens в Ortho, а поля позиции появляются только для корневого соединения. Карточка под названием Изображение содержит свет, а не файл изображения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ничего не двигается, даже камера.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите Ctrl+3 или кликните 3D-поза на верхней панели режима, чтобы убедиться, что 3D-комната активна. Закройте диалог захвата с помощью Esc, если он открыт. Затем нажмите F, чтобы сфокусировать установку; если она всё ещё потеряна, 0 подгоняет всю сцену."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Персонаж пропал.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Откройте Персонажи и проверьте глаз рядом с Girl или Boy; закрытый глаз означает, что эта фигура скрыта. Нажмите F, чтобы вернуть активную установку в центр, или 0, чтобы подогнать каждую фигуру. Размер 0.2× тоже может сначала сделать фигуру потерянной."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Позa в беспорядке, и я хочу вернуть старт.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите Сбросить на карточке ПОЗЫ, чтобы вернуть обе фигуры в исходное положение. T-поза и A-поза сбрасывают только руки. Ctrl+Z возвращает шаги назад в истории поз, а Сбросить всё сохраняет библиотеку сохранённых поз."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D-панель была закрыта, и я не могу её найти.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нажмите 3D-поза на верхней панели режимов или нажмите Ctrl+3. Встроенная справка по-прежнему говорит \"нажмите 3D\"; сама кнопка подписана как 3D Поза. Доска и комнаты для рисования остаются на своих местах."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">Пропустить и перейти к содержимому</a>
+
+<aside class="support-band" data-support-strip="" aria-label="Поддержать TailRef">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRef бесплатен для всех.</strong><span>Без подписки и рекламы. Если он помогает вам в работе, вы можете поддержать разработку.</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">Поддержать проект <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">Напомнить позже</button>
+  </div>
+</aside>
+
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/ru/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Главная">
+      <a href="/ru/3d-pose/" aria-current="page">3D-поза</a>
+      <a href="/ru/reference-board/">Референсы</a>
+      <a href="/ru/drawing/">Рисование</a>
+      <a href="/ru/#download">Скачать</a>
+    </nav>
+
+    <div class="head-actions">
+      <details class="lang-switch">
+        <summary aria-label="Язык: Русский"><span class="lang-code" aria-hidden="true">RU</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/3d-pose/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/3d-pose/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/3d-pose/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/3d-pose/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/3d-pose/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/3d-pose/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/3d-pose/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/3d-pose/">Português (Brasil)</a><a aria-current="true" data-lang="ru" lang="ru" hreflang="ru" href="/ru/3d-pose/">Русский</a><a data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/3d-pose/">简体中文</a></div>
+      </details>
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="Исходный код на GitHub">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-support" href="/support/" aria-label="Поддержать TailRef">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">Поддержка</span>
+      </a>
+      <a class="btn btn-sm head-download" href="/ru/#download">Скачать</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="Хлебные крошки">
+      <ol>
+        <li><a href="/ru/"> TailRef Studio </a></li>
+        <li><span aria-current="page">3D Pose guide</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>Практическое руководство 01</span><span>3D-поза</span></p>
+        <h1 class="guide-title">3D-комната, <em>панель за панелью. </em></h1>
+        <p class="guide-lede">Два манекена, одна камера, три света и стопка карточек, скрывающих нужные настройки. Это руководство открывает каждую из них, включая панели, которые остаются закрытыми, пока вы не узнаете, что они существуют.</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">Начните с пяти шагов</a>
+          <a class="link-arrow" href="#faq">Перейти к исправлениям <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>12 глав</span>
+          <span>Каждая панель</span>
+          <span>Обновлено 14 декабря 2026 года</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Увеличить рендер Beauty pass">
+            <img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" alt="Серая манекен, позирующий с одной согнутой коленкой и расслабленными руками, освещённый спереди слева в 3D комнате TailRef Studio." fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no"> Рис. 01</span><span>Проход красоты, прямо из приложения. Одна фигура, три света, ничего композитного. </span> <span class="fig-hint"> Нажмите, чтобы увеличить</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="Содержание руководства">
+      <div class="rail-head"><b>Contents</b><span>12 глав</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>Пять движений, одна поза</a></li>
+        <li><a href="#room"><span>02</span>Комната с первого взгляда</a></li>
+        <li><a href="#characters"><span>03</span>Две фигуры, одна сцена</a></li>
+        <li><a href="#left-strip"><span>04</span>Левая полоса</a></li>
+        <li><a href="#camera"><span>05</span>Камера и виды</a></li>
+        <li><a href="#lights"><span>06</span>Лаборатория света</a></li>
+        <li><a href="#joint"><span>07</span>Выбранный сустав</a></li>
+        <li><a href="#tool-view"><span>08</span>Вид инструмента</a></li>
+        <li><a href="#scene-parts"><span>09</span>Части сцены</a></li>
+        <li><a href="#advanced"><span>10</span>Advanced</a></li>
+        <li><a href="#capture"><span>11</span>Проходы захвата</a></li>
+        <li><a href="#saving"><span>12</span>Позы и ключи</a></li>
+        <li><a href="#faq"><span>—</span>Если что-то сломается</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/ru/#download">Скачать <span aria-hidden="true">→</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>Содержание · 12 глав</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>Пять движений, одна поза</a></li>
+          <li><a href="#room"><b>02</b>Комната с первого взгляда</a></li>
+          <li><a href="#characters"><b>03</b>Две фигуры, одна сцена</a></li>
+          <li><a href="#left-strip"><b>04</b>Левая полоса</a></li>
+          <li><a href="#camera"><b>05</b>Камера и виды</a></li>
+          <li><a href="#lights"><b>06</b>Лаборатория света</a></li>
+          <li><a href="#joint"><b>07</b>Выбранный сустав</a></li>
+          <li><a href="#tool-view"><b>08</b>Вид инструмента</a></li>
+          <li><a href="#scene-parts"><b>09</b>Части сцены</a></li>
+          <li><a href="#advanced"><b>10</b>Advanced</a></li>
+          <li><a href="#capture"><b>11</b>Проходы захвата</a></li>
+          <li><a href="#saving"><b>12</b>Позы и ключи</a></li>
+          <li><a href="#faq"><b>—</b>Если что-то сломается</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> Первая поза <em>· пять шагов</em></p>
+          <h2 id="start-h">Пять движений — и <em>ты позируете. </em></h2>
+          <p class="chapter-lede">Здесь ничто не требует инструкции сначала. Сделайте эти пять вещей один раз, и комната перестаёт ощущаться как кабина.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure chapter-figure--sticky">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить диалог «Как использовать»">
+                <img src="/assets/guide-3d/howto.webp" width="720" height="549" loading="lazy" decoding="async" alt="Диалог «Как использовать» в TailRef Studio, перечисляющий пять шагов для позирования фигуры и отправки её на доску.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no"> Рис. 02</span><span>Встроенная карточка «Как использовать карту». Она расположена в верхней части левой полосы. </span> <span class="fig-hint"> Щёлкните, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">Включи круги.</b><p>В карточке POSE включите <b>Органы управления</b>. На каждом основном суставе появляется круг захвата: плечи, локти, колени, лодыжки.</p></div></li>
+              <li class="step"><div><b class="step-t">Перетащите круг.</b><p>Сустав вращается так, как вы тащите. Удерживайте <span class="kbd">Ctrl</span> для более тонкого движения. <span class="kbd"> Ctrl</span>+<span class="kbd">Z</span> возвращает назад.</p></div></li>
+              <li class="step"><div><b class="step-t">Вращайте вид, а не модель.</b><p><span class="kbd">Alt</span>+перетаскивание поворачивает камеру. <span class="kbd">Alt</span>+среднее перетаскивание перемещает; колесо масштабирует. Нажмите <span class="kbd">F</span>, если потеряли фигуру, <span class="kbd">0</span>, чтобы вместить всё.</p></div></li>
+              <li class="step"><div><b class="step-t">Сохраняйте то, что вам нравится.</b><p>В SAVE введите имя и нажмите <b>Сохранить</b>. Позже нажмите <b>Загрузить</b> на сохранённой строке, и обе фигуры вернутся в эту позу.</p></div></li>
+              <li class="step"><div><b class="step-t">Отправьте это на доску.</b><p>Откройте <b>Capture</b> (<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span>), отметьте <b>Рендер предпросмотра</b>, затем <b>Добавить на доску</b>. <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> пропускает диалог и делает захват напрямую на доску.</p></div></li>
+            </ol>
+            <p class="guide-note"><b>Blender руки?</b> Настройки → 3D Позa переключает схему камеры на среднюю орбиту, Shift+середина панорамирование и Ctrl+середина масштабирование. Схема по умолчанию остаётся Alt+левая орбита.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> Рабочее пространство</p>
+          <h2 id="room-h">Три зоны, <em>одна комната.</em></h2>
+          <p class="chapter-lede">3D-комната — это окно просмотра с двумя рабочими стеками. Всё, с чем вы взаимодействуете, находится в одном из трёх мест.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличить полное 3D рабочее пространство">
+              <img src="/assets/guide-3d/hero.webp" width="2400" height="1500" loading="lazy" decoding="async" alt="Полное 3D-рабочее пространство TailRef Studio: левая полоса управления, центрированный манекен в окне просмотра и правая стопка с картами Изображение, Камера и Поза.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Рис. 03</span><span>Вся комната с одной фигурой, её суставными кругами и открытым правым стеком. Левая полоса слева, сцена в центре, карточки справа.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Левая полоса</h3>
+            <p>Как использовать, Позиция, Размеры, Инструменты, Сохранение и Фон. Здесь вы выставляете позу, размеры, сохраняете и делаете снимки.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Сцена</h3>
+            <p>Окно просмотра. Перетащите круг, чтобы выставить позу, Alt+перетаскивание для вращения. Маленькие иконки вверху показывают камеру и состояние.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>Правая панель</h3>
+            <p>Камера, Изображение и Позиция. Части сцены и Расширенные настройки находятся внутри Изображение, ниже ползунков света.</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Каждая карточка сворачивается.</b> Нажмите на её заголовок, чтобы открыть или закрыть. Свернутая карточка — не отсутствующая функция.</li>
+          <li><b>Верхняя панель режимов — это путь назад.</b> Нажмите <b>3D-поза</b> или нажмите <span class="kbd">Ctrl</span>+<span class="kbd">3</span>. В встроенной справке по-прежнему написано «3D»; кнопка показывает «3D Pose».</li>
+          <li><b>Два элемента управления видом разделены.</b> Заголовок окна просмотра содержит режим презентации (<span class="kbd">Esc</span> для выхода), максимизация, полный экран (<span class="kbd">Shift</span>+<span class="kbd">F</span>) и закрытие. Закрытие панели безопасно; <b>3D-поза</b> или <span class="kbd">Ctrl</span>+<span class="kbd">3</span> вернут её обратно.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="characters" aria-labelledby="characters-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> Персонажи</p>
+          <h2 id="characters-h">Две фигуры, <em>одна сцена.</em></h2>
+          <p class="chapter-lede">Девочка и мальчик — это отдельные риги в одной сцене. В данный момент активен только один; оба остаются видимыми, пока вы не скроете один.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карту Символы">
+                <img src="/assets/guide-3d/characters.webp" width="560" height="923" loading="lazy" decoding="async" alt="Карта Персонаж с указанием Девочки и Мальчика, у каждого с кнопкой для глаза и ползунком размера.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 04</span><span>Персонажи. Имя выбирает риг; глаз скрывает его; ползунок задает размер.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Имя выбирает.</b> Нажмите Девочка или Мальчик, и элементы управления позами прикрепятся к этой модели. Активное имя выделено.</li>
+              <li><b>Глаз прячет.</b> Он показывает или скрывает эту фигуру, не меняя активную модель. Примечание под списком говорит, что имя переключает видимость; на практике глаз выполняет эту функцию.</li>
+              <li><b>Размер для каждой фигуры.</b> Каждый ползунок работает от 0,2× до 5×. Используйте его, чтобы разместить ребёнка рядом со взрослым или гиганта рядом с героем.</li>
+              <li><b>Сохранение общее.</b> Одно Сохранение записывает обе фигуры вместе. Загрузка этой позы восстанавливает их обе, поэтому нельзя случайно сохранить только одну половину.</li>
+            </ul>
+            <p class="guide-note"><b>Базовая поза:</b> Позы T и A задают исходное положение рук перед тем, как вы начнёте позировать. T-поза полностью раскрывает руки горизонтально; A-поза опускает их примерно на 45°. Сохранённые позы накладываются поверх базовой.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="left-strip" aria-labelledby="left-strip-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> Левая полоса</p>
+          <h2 id="left-strip-h">Левая полоса, <em>сверху вниз.</em></h2>
+          <p class="chapter-lede">Это позировочная кабина: шесть карт в одной колонке, без скрытых меню. Вот что изменяет каждая из них.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--panel">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить всю левую полосу">
+                <img src="/assets/guide-3d/strip.webp" width="500" height="2255" loading="lazy" decoding="async" alt="Полная левая полоса в TailRef Studio: Как использовать, Поза, Размеры, Инструменты, Сохранение и Задние карты.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 05</span><span>Левая полоса по порядку: Как использовать, Поза, Размеры, Инструменты, Сохранить, Фон. Высокая панель легче читается в увеличенном виде.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Как использовать</dt>
+                <dd>Открывает карту из пяти шагов из быстрого старта. Это напоминание, а не сброс; нажатие на нее ничего не изменяет в сцене.</dd>
+              </div>
+              <div>
+                <dt>Поза</dt>
+                <dd><b>Сбросить</b> возвращает обе установки в позу привязки и восстанавливает сжатые положения суставов. <b>Органы управления</b> показывает или скрывает круги суставов.</dd>
+              </div>
+              <div>
+                <dt>Размеры</dt>
+                <dd><b>Управление</b> — это совместный круг (5–300, по умолчанию 150). <b>Гизмо</b> — это ручка оси (20–100). <b>Линии</b> — это толщина контура (2–300).</dd>
+              </div>
+              <div>
+                <dt>ИНСТРУМЕНТЫ</dt>
+                <dd><b>W</b> перемещать, <b>E</b> вращать, <b>R</b> увеличивать ручки. <b>Фокус</b> это F; <b>Capture</b> это Ctrl+Shift+S. <b>Локально</b> использует собственные оси соединения; <b>Глобально</b> использует оси сцены.</dd>
+              </div>
+              <div>
+                <dt>Сохранить</dt>
+                <dd>Введите имя, затем <b>Сохранить</b>. Поиск фильтрует библиотеку; каждая сохранённая строка содержит миниатюру плюс <b>Загрузить</b> и кнопки удаления.</dd>
+              </div>
+              <div>
+                <dt>Задник</dt>
+                <dd><b>Градиент</b>, <b>Плоский цвет</b>, <b>Прозрачный</b> или <b>HDRI</b>. Загрузите.hdr, затем установите Поворот, Размытие и Силу; <b>Убрать</b> очищает это. <b>Сетка пола</b> переключает пол.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>Карточка позы правого стека</b> повторяет Отмену и Повтор и содержит Выбранный сустав, Персонажи, T-позу/A-позу и кнопки Экспорт/Импорт библиотеки. Левая колонка — это колонка быстрых действий.</p>
+
+            <ul class="takeaways">
+              <li><b>Control и Gizmo имеют разные размеры. </b> Control — это круг, который вы захватываете; Gizmo — это ручка оси. Если один маленький, другой может быть в порядке.</li>
+              <li><b>R перемещает ручки</b> 150 → 200 → 250 → 300 → 150. Используйте ползунок размеров, когда нужен точный показатель.</li>
+              <li><b>Два сброса, две задачи.</b> Сброс в позе сохраняет камеру, видимость и сохранённую библиотеку. Полный сброс в разделе «Дополнительно» также возвращает их к заводским настройкам.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="camera" aria-labelledby="camera-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> Камера</p>
+          <h2 id="camera-h">Камера, объектив, <em>три вида.</em></h2>
+          <p class="chapter-lede">Поверните камеру, чтобы осмотреть пространство; фигура остаётся на месте, где вы её расположили. Карточка камеры — это разница между «снимком» и «кадром».</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карту камеры">
+                <img src="/assets/guide-3d/camera.webp" width="560" height="724" loading="lazy" decoding="async" alt="Карта Camera с кнопками Persp и Ortho, ползунок объектива 38 мм, кнопки Front, Side, Top и Fit all button, а также меню руководства по композиции.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 06</span><span>Камера в персп. Орто заменяет ползунок объектива на масштаб орто.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Перспектива или Орто.</b> Перспектива передаёт глубину; Орто даёт параллельный, технический вид для профилей, планов и разворотов. Масштаб Орто задаёт ширину этого вида.</li>
+              <li><b>Объектив работает на 14–400 мм.</b> 24–35 мм широкие и драматичные, 50 мм естественные, 85 мм+ сжимают черты, 400 мм — плотное кадрирование.</li>
+              <li><b>Спереди, сбоку и сверху привязывают камеру.</b> <span class="kbd">Numpad 1</span>, <span class="kbd">3</span> и <span class="kbd">7</span> делают то же самое; удерживайте <span class="kbd">Ctrl</span> для противоположной стороны. <span class="kbd">0</span> или Подогнать все кадры для каждой фигуры.</li>
+              <li><b>Гид по композиции</b>Наложения правила третей, золотого сечения или центрального креста. Это вспомогательный кадр; отметьте <b>Включить гиды</b> в Capture, если хотите видеть его на изображении.</li>
+              <li><b>Навигация:</b> <span class="kbd">Alt</span>+перетаскивание для орбиты, <span class="kbd">Alt</span>+среднее перетаскивание для панорамирования, колесо мыши — масштаб. Перспектива ↔ Орто — <span class="kbd">5</span> или <span class="kbd">Numpad 5</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="lights" aria-labelledby="lights-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> Освещение</p>
+          <h2 id="lights-h">Карта IMAGE — это <em>лаборатория света. </em></h2>
+          <p class="chapter-lede">IMAGE не загружает изображение. Он содержит три света, экспозицию и линейный график для рендера.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить световую карту изображения">
+                <img src="/assets/guide-3d/image.webp" width="560" height="1600" loading="lazy" decoding="async" alt="Карта IMAGE с кнопками Key, Fill и Rim, Light, интенсивностью, теплом, направлением, высотой, тенями, тоновым отображением, экспозицией, контрастом и линейной графикой.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no"> Рис. 07</span><span>IMAGE — это карта освещения и градации, а не загрузчик изображений. Высокая пластина легче читается в увеличенном виде. </span> <span class="fig-hint"> Щелкните, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b> Выберите свет, затем отредактируйте его. </b> Ключ — основной свет, Заливка приподнимает тень, Ободка рисует задний край. Каждый ползунок ниже применяется к выбранному свету.</li>
+              <li><b> Интенсивность, тепло и прицел. </b> Тепло движется от 2000 до 12000 К, от свечно-красного до ледяного синего. Горизонтальное направление обходит фигуру; Высота наклоняет её от горизонта к прямо вверху.</li>
+              <li><b> Тени и тень земли. </b> Тени меняют тень ключевого света. Тень земли устанавливает мягкое контактное пятно под фигуркой.</li>
+              <li><b>Тональная обработка, Экспозиция, Контраст.</b> Они оценивают видовой порт и Beauty-проход. ACES Filmic кинематографический; AgX более мягкий; Линейный и Выкл — технические виды.</li>
+              <li><b>Линии</b>рисует контур чернил поверх 3D для каждой фигуры сразу. Это часть рендера Beauty, а не отдельный проход.</li>
+            </ul>
+            <p class="guide-note"><b>Здесь прячутся две карты.</b> Части сцены и Расширенные параметры находятся под этими слайдерами, внутри IMAGE. У них нет собственных карт в правой панели.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="joint" aria-labelledby="joint-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> Выбранный сустав</p>
+          <h2 id="joint-h">Свернутая карта, которая <em>рассказывает вам все.</em></h2>
+          <p class="chapter-lede">Выбранный сустав молчит, пока вы не кликнете по кругу сустава. Затем он называет кость и показывает точные числа.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карточку выбранного сустава">
+                <img src="/assets/guide-3d/selected-joint.webp" width="560" height="878" loading="lazy" decoding="async" alt="Карточка выбранного сустава, показывающая таз, поля вращения под углом 12, -8 и 0 градусов, поля положения на нуле и кнопки зеркала.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 08</span><span>Прикрепленный таз. Вращение показано в градусах; положение отображается для корневого сустава.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Сначала нажмите на круг.</b> Карточка заполняется названием кости и ее локальным вращением по X, Y и Z. До этого она показывает «Выберите сустав».</li>
+              <li><b>Числа абсолютные.</b> Введите значение, чтобы установить сустав точно; видовой экран обновляется при вводе. Перетаскивание относительное, поэтому поля показывают точный путь.</li>
+              <li><b>Позиция предназначена только для корня.</b> Появляются координаты X/Y/Z, когда корневой костяк присоединен, так что вы можете сдвигать всю фигуру. Другие соединения вращаются, но не сдвигаются.</li>
+              <li><b>Сбросить этот сустав</b> возвращает только эту кость. <b>L → R</b>, <b>R → L</b> и <b>Поменять стороны</b> зеркалируют всю позу, а не только выбранный сустав.</li>
+              <li><b>Ничего не подключено?</b> Нажмите <span class="kbd">Q</span>, чтобы отсоединить инструмент, затем кликните по кругу, чтобы присоединить снова. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> и <span class="kbd">Ctrl</span>+<span class="kbd">Y</span> отменяют и возвращают изменения позы.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tool-view" aria-labelledby="tool-view-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> Просмотр инструментов</p>
+          <h2 id="tool-view-h">Просмотр инструментов: <em>риг под кожей.</em></h2>
+          <p class="chapter-lede">Диагностическая карточка для случаев, когда ручки, кости или защелки мешают. Складная внутри Pose.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карту просмотра инструмента">
+                <img src="/assets/guide-3d/tool-view.webp" width="560" height="1238" loading="lazy" decoding="async" alt="Карточка инструмента с параметрами Показать риг, Скрыть элементы управления, Все кости, оси гизмов, Чувствительность: тонкая и свободная, и настройки привязки.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 09</span><span>Просмотр инструментов, открыт. Здесь находятся каркас скелета и элементы управления защелками.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Показать риг</b> рисует каркас скелета зелёным. <b>Все кости</b> переключается от основных суставов ко всем костям и пальцам.</li>
+              <li><b>Скрыть контроллеры</b> тот же переключатель, что и Controls в Pose. Если вы ничего не можете захватить, проверьте обе карточки.</li>
+              <li><b> Кнопка гизмо циклирует Вращать и Двигаться. </b> <span class="kbd"> W</span> и <span class="kbd">E</span> сразу переходят к этим инструментам; <span class="kbd"> R</span> увеличивает ручки.</li>
+              <li><b> Одна ось за раз. </b> <span class="kbd"> X</span>, <span class="kbd">Y</span> и <span class="kbd">Z</span> ограничивают гизмо; XYZ освобождает его. <span class="kbd"> A</span> сбрасывает все оси, <span class="kbd">Q</span> отсоединяет гизмо.</li>
+              <li><b> Fine, Free и Slip. </b> Ctrl и Shift изменяют чувствительность при перетаскивании. Фиксация фиксируется на Angle snap (15°) и Grid snap (0.1); оба значения редактируемы.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="scene-parts" aria-labelledby="scene-parts-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> Части сцены</p>
+          <h2 id="scene-parts-h">Части сцены: <em>что на самом деле там есть.</em></h2>
+          <p class="chapter-lede">Один список всех групп сеток в сцене, каждая с глазом и кнопкой изоляции.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карточку частей сцены">
+                <img src="/assets/guide-3d/scene-parts.webp" width="560" height="500" loading="lazy" decoding="async" alt="Карточка частей сцены, показывающая один ряд Group33585 с кнопкой глаза и кнопкой изоляции.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 10</span><span>Части сцены. Ожидаются исходные имена мешей для стандартных манекенов.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Исходные имена нормальны.</b> Стандартные Девочка и Мальчик импортируются как одна группа мешей каждая, поэтому в списке может появиться имя вроде <code>Group33585</code>. Это не сломанный импорт.</li>
+              <li><b>Скрыть глаза; выделить рамкой.</b> Глаз удаляет часть из сцены. Рамка показывает только эту часть; <span class="kbd">Esc</span> или <b>Отменить видимость</b> возвращает всё обратно.</li>
+              <li><b>Список следует за активным персонажем.</b> Если строки выглядят как неправильная фигура, сначала выберите правильное имя в Characters.</li>
+              <li><b>Фоны здесь отсутствуют.</b> Градиент, плоский цвет, прозрачный и HDRI находятся в Backdrop, в левой полосе.</li>
+            </ul>
+            <p class="guide-note"><b>Почему одна строка?</b> Каждый стандартный манекен — это один скинованный меш, а не набор отдельных конечностей. Части сцены становятся более полезными с импортированными многочастными сценами.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="advanced" aria-labelledby="advanced-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> Продвинутый</p>
+          <h2 id="advanced-h">Продвинутый, без <em>догадок.</em></h2>
+          <p class="chapter-lede">Качество теней, виньетка, глубина резкости, окружающее освещение и одна очень полезная кнопка сброса. Свернуто внутри IMAGE.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карточку Расширенные">
+                <img src="/assets/guide-3d/advanced.webp" width="560" height="1432" loading="lazy" decoding="async" alt="Карточка Расширенные с картой теней, виньеткой, управлением глубиной резкости, SSAO, качеством и Сбросить всё.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 11</span><span>Продвинутый. Глубина резкости и SSAO выключены; кнопка Сбросить всё находится внизу.</span><span class="fig-hint">Нажмите для увеличения</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Карта теней</b> устанавливает разрешение теней: Низкое 1024, Среднее 2048, Высокое 4096. Высокое значение по умолчанию и самое чистое; низкое работает быстрее.</li>
+              <li><b>Виньетка</b> затемняет края кадра. <b>Глубина резкости</b> добавляет размытие; Фокус — это расстояние, Диафрагма работает в диапазоне f/1.4–f/22, а Фокус на цели закрепляет фокус на цели камеры.</li>
+              <li><b> SSAO </b> добавляет затенение контактов в складках. <b>Качество</b> задаёт окно просмотра и стоимость захвата.</li>
+              <li><b>Сбросить всё</b> возвращает риги, историю, видимость деталей, скрытые фигуры, размер ручки и кадрирование камеры в заводское состояние. Библиотека сохраненных поз сохраняется.</li>
+              <li><b> Мягкая съемка? </b> Проверьте глубину резкости и качество, прежде чем обвинять экспортера. Оба изменяют то, что рендерит камера.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="capture" aria-labelledby="capture-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Capture</p>
+          <h2 id="capture-h">Пять проходов, <em>по одному клику каждому. </em></h2>
+          <p class="chapter-lede">Захват записывает PNG. Выберите нужный вариант, проверьте предпросмотр, затем отправьте файл на плату или сразу на диск.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Увеличить диалог захвата изображения">
+              <img src="/assets/guide-3d/capture-dialog.webp" width="800" height="901" loading="lazy" decoding="async" alt="Диалог захвата изображения с разрешением 1x, 2x, 4x, 4K и 8K, предварительным рендером, кнопками фона и прохода, а также действиями Копировать, Добавить на доску и Сохранить на диск.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no"> Рис. 12</span><span>Диалог захвата: пять проходов, три фона, три пункта назначения. </span> <span class="fig-hint"> Щёлкните, чтобы увеличить</span></figcaption>
+        </figure>
+
+        <div class="pass-strip">
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Увеличить проход красоты"><img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Проход красоты: полностью затенённый манекен с светом, тенью, контуром и градиентным фоном."></button></div>
+            <figcaption><span class="fig-no"> Рис. 13</span>Красота · Финальный кадр</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Увеличить альфа-проход"><img src="/assets/guide-3d/pass-alpha.webp" width="720" height="450" loading="lazy" decoding="async" alt="Альфа-проход: сплошной черный силуэт позированного манекена на белом фоне."></button></div>
+            <figcaption><span class="fig-no"> Рис. 14</span>Альфа · силуэт</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Увеличить проход глубины"><img src="/assets/guide-3d/pass-depth.webp" width="720" height="450" loading="lazy" decoding="async" alt="Пропуск глубины: манекен в серых тонах, светлее ближе к камере."></button></div>
+            <figcaption><span class="fig-no"> Рис. 15</span>Глубина · 8-битный серый</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Увеличить пропуск нормалей"><img src="/assets/guide-3d/pass-normal.webp" width="720" height="450" loading="lazy" decoding="async" alt="Пропуск нормалей: манекен в магенте, синих и зелёных нормалях поверхности."></button></div>
+            <figcaption><span class="fig-no"> Рис. 16</span>Нормальный · Цвета поверхности</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Увеличить пропуск каркаса"><img src="/assets/guide-3d/pass-wireframe.webp" width="720" height="450" loading="lazy" decoding="async" alt="Пропуск каркаса: манекен в виде циановых треугольных рёбер на черном фоне."></button></div>
+            <figcaption><span class="fig-no"> Рис. 17</span>Провод · Треугольные края</figcaption>
+          </figure>
+        </div>
+
+        <ul class="takeaways">
+          <li><b> Разрешение. </b> 1×, 2×, 4×, 4K или 8K; 2× — это значение по умолчанию. Строка информации показывает итоговый размер пикселя. Вывод — PNG.</li>
+          <li><b> Проходит. </b> Красота (финальный), Альфа (черный силуэт), Глубина (8-битный серый), Нормальный (цвета поверхностей) и Провод (каркас). Выберите несколько вариантов для экспорта набора наединения; хотя бы один проход должен оставаться активным.</li>
+          <li><b> Фон. </b> Сцена, прозрачная или белая. При выбранном Альфа появляется <b>Белый пол на альфа-проходе</b>. <b>Включить гиды</b> добавляет наложение композиции.</li>
+          <li><b> Сначала предварительный просмотр. </b> Предварительный рендеринг проверяет кадр. Копировать изображение, Добавить на плату или На диск отправляет его туда, куда нужно.</li>
+          <li><b> Ярлыки. </b> <span class="kbd"> Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span> открывает этот диалог. <span class="kbd"> Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> захватывает прямо на плату. Глубина 8-битная, а не 16-битная.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="saving" aria-labelledby="saving-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> Сохранение и ключи</p>
+          <h2 id="saving-h">Держите позу. <em>Держите клавиши.</em></h2>
+          <p class="chapter-lede">Сохранённая поза — это миниатюра, имя и обе фигуры. Библиотека сохраняется после сброса всех настроек и экспортируется в формат JSON.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Увеличить карточку сохранения">
+                <img src="/assets/guide-3d/left-save.webp" width="560" height="625" loading="lazy" decoding="async" alt="Карточка сохранения с полем для имени позы, кнопкой Сохранить, полем поиска и сообщением о пустой библиотеке.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Рис. 18</span><span>Карточка «Сохранить» до того, как какая-либо поза будет сохранена. Сохранённые строки появляются под полем поиска.</span><span class="fig-hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Имя, затем «Сохранить».</b> Пустое имя получает автоматически сгенерированное. Библиотека содержит до 20 поз.</li>
+              <li><b>Загрузка восстанавливает обе фигуры.</b> Каждая строка содержит миниатюру; «удалить» удаляет строку. Сохранённые позы не привязаны к одному персонажу.</li>
+              <li><b>Экспорт и импорт</b> записывает всю библиотеку в файл.json и считывает её обратно. Используйте это как резервную копию или для переноса поз на другой компьютер.</li>
+              <li><b>Сбросить всё сохраняет библиотеку.</b> Он сбрасывает риги и вид, но не ваши сохранённые работы.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">W</span></td><td>Гизмо перемещения</td></tr>
+              <tr><td><span class="kbd">E</span></td><td>Гизмо вращения</td></tr>
+              <tr><td><span class="kbd">R</span></td><td>Увеличение рукояток, 150 → 300 → 150</td></tr>
+              <tr><td><span class="kbd">Q</span></td><td>Отсоединить гизмо от сустава</td></tr>
+              <tr><td><span class="kbd">X</span> <span class="kbd">Y</span> <span class="kbd">Z</span></td><td>Ограничить гизмо одной осью</td></tr>
+              <tr><td><span class="kbd">A</span></td><td>Все оси свободны (XYZ)</td></tr>
+              <tr><td><span class="kbd">F</span></td><td>Сфокусировать выбранный риг</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">Numpad 0</span></td><td>Подогнать всю сцену</td></tr>
+              <tr><td><span class="kbd">5</span> / <span class="kbd">Numpad 5</span></td><td>Персп ↔ Орто</td></tr>
+              <tr><td><span class="kbd">Numpad 1</span> <span class="kbd">3</span> <span class="kbd">7</span></td><td>Спереди, Сбоку, Сверху (Ctrl для противоположного)</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>Отменить / повторить позу</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span></td><td>Открыть диалог захвата</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span></td><td>Сделать захват напрямую на доску</td></tr>
+              <tr><td><span class="kbd">Shift</span>+<span class="kbd">F</span> / <span class="kbd">Esc</span></td><td>Полный экран / отменить изоляцию</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>Исправления</span> Наиболее задаваемые вопросы</p>
+          <h2 id="faq-h">Если что-то <em>перестает иметь смысл.</em></h2>
+          <p>Девять вопросов, которые люди задают в первую очередь, с ответами и контролем, который действительно их исправляет. Каждый путь ниже находится в приложении, а не на этой странице.</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Модель сломалась или какой-то сустав прыгнул в странное место. Что теперь?</summary>
+            <div class="faq-a"><p>Нажмите <b>Сбросить</b> в карточке ПОЗЫ. Это возвращает обе установки к позе привязки и восстанавливает поврежденные позиции суставов. Если вся сцена неправильная, откройте <b>ИЗОБРАЖЕНИЕ → Расширенные → Сбросить всё</b>. Это также сбрасывает камеру, видимость и размер ручек, но сохраняет ваши сохраненные позы.</p></div>
+          </details>
+
+          <details>
+            <summary>Риг не двигается, когда я его тяну.</summary>
+            <div class="faq-a"><p>Проверьте три вещи: <b>Органы управления</b> включен в карте POSE, инструмент <b>Перемещение</b> или <b>вращение</b>, а не защелкнутый на оси, и фигура, которую вы перетаскиваете, активна в <b>Персонажи</b>. Сначала нажмите на круг шарнира; тогизмо прикрепляется к этому шарниру.</p></div>
+          </details>
+
+          <details>
+            <summary>Контрольные круги исчезли.</summary>
+            <div class="faq-a"><p>Включите <b>Органы управления</b> обратно в карте POSE. <b>Вид инструментов</b> имеет вторую кнопку <b>Скрыть контроллеры</b>, которая управляет тем же, поэтому проверьте обе. Если весь риг скрыт, используйте глазик рядом с именем персонажа.</p></div>
+          </details>
+
+          <details>
+            <summary>Контролы слишком маленькие, чтобы их схватить.</summary>
+            <div class="faq-a"><p>Откройте <b>Размеры</b> в левой панели и поднимите <b>Управление</b>, или нажмите <span class="kbd">R</span> в окне просмотра, чтобы увеличить размер ручек с 150 до 200, 250 и 300. <b>Гизмо</b> — отдельный ползунок для рукояти оси. Держите <span class="kbd">Ctrl</span>, перетаскивая, для более точного движения.</p></div>
+          </details>
+
+          <details>
+            <summary>Настройка из этого руководства отсутствует.</summary>
+            <div class="faq-a"><p>Большинство карточек свернуты: нажмите на название карточки, чтобы открыть её. Некоторые строки появляются только в контексте. <b>Масштаб орто</b> заменяет Lens в Ortho, а поля позиции появляются только для корневого соединения. Карточка под названием <b>Изображение</b> содержит свет, а не файл изображения.</p></div>
+          </details>
+
+          <details>
+            <summary>Ничего не двигается, даже камера.</summary>
+            <div class="faq-a"><p>Нажмите <span class="kbd">Ctrl</span>+<span class="kbd">3</span> или кликните <b>3D-поза</b> на верхней панели режима, чтобы убедиться, что 3D-комната активна. Закройте диалог захвата с помощью <span class="kbd">Esc</span>, если он открыт. Затем нажмите <span class="kbd">F</span>, чтобы сфокусировать установку; если она всё ещё потеряна, <span class="kbd">0</span> подгоняет всю сцену.</p></div>
+          </details>
+
+          <details>
+            <summary>Персонаж пропал.</summary>
+            <div class="faq-a"><p>Откройте <b>Персонажи</b> и проверьте глаз рядом с Girl или Boy; закрытый глаз означает, что эта фигура скрыта. Нажмите <span class="kbd">F</span>, чтобы вернуть активную установку в центр, или <span class="kbd">0</span>, чтобы подогнать каждую фигуру. Размер 0.2× тоже может сначала сделать фигуру потерянной.</p></div>
+          </details>
+
+          <details>
+            <summary>Позa в беспорядке, и я хочу вернуть старт.</summary>
+            <div class="faq-a"><p>Нажмите <b>Сбросить</b> на карточке ПОЗЫ, чтобы вернуть обе фигуры в исходное положение. <b>T-поза</b> и <b>A-поза</b> сбрасывают только руки. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> возвращает шаги назад в истории поз, а <b>Сбросить всё</b> сохраняет библиотеку сохранённых поз.</p></div>
+          </details>
+
+          <details>
+            <summary>3D-панель была закрыта, и я не могу её найти.</summary>
+            <div class="faq-a"><p>Нажмите <b>3D-поза</b> на верхней панели режимов или нажмите <span class="kbd">Ctrl</span>+<span class="kbd">3</span>. Встроенная справка по-прежнему говорит "нажмите 3D"; сама кнопка подписана как 3D Поза. Доска и комнаты для рисования остаются на своих местах.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">Соседняя дверь</p>
+        <h2 id="next-h">Теперь положите что-нибудь <em>на доску.</em></h2>
+        <p>Справочное руководство охватывает бесконечное полотно, импорт изображений и видео, группы, палитры, заметки и ArtStationпанель, которая управляет всем этим.</p>
+        <a class="next-link" href="/ru/reference-board/">Откройте справочник <span aria-hidden="true">→</span></a>
+        <div class="next-alt">
+          <a href="/ru/drawing/">Руководство по рисованию</a>
+          <a href="/ru/3d-pose/">Гид по 3D-позам</a>
+          <a href="/ru/#download">Скачать TailRef</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Собирайте. Рисуйте. Позируйте. Включайте.</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/ru/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>Бесплатное рабочее пространство с открытым кодом для художников, работающих по референсам.</p>
+      <p class="foot-version">Версия 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Подвал">
+      <div>
+        <h3>Программы</h3>
+        <a href="/ru/#download">Скачать</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Релизы</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Исходный код</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Проблемы</a>
+      </div>
+      <div>
+        <h3>Сообщество</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">Страница на itch.io</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Девлог</a>
+        <a href="/support/">Поддержать проект</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Портфолио</a>
+      </div>
+      <div>
+        <h3>Руководства</h3>
+        <a href="/ru/3d-pose/">3D-поза</a>
+        <a href="/ru/reference-board/">Референс-борд</a>
+        <a href="/ru/drawing/">Рисование</a>
+      </div>
+      <div>
+        <h3>Проект</h3>
+        <a href="/news/">Новости</a>
+        <a href="/ru/#faq">Вопросы</a>
+        <a href="/ru/pureref-alternative.html">Сравнить с PureRef</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Лицензия</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Документация</a>
+        <a href="/stats/">Статистика</a>
+        <a href="/privacy.html">Конфиденциальность</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">TailRef не аффилирован с Adobe, Autodesk или Pinterest.</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Увеличенная фигура" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="Закрыть увеличенную фигуру">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3Dポーズガイド — TailRef Studioのすべてのパネル</title>
+<meta name="description" content="TailRef Studioの3Dポーズルームのビジュアルガイド：二体マネキン、カメラとビュー、キー・フィル・リムライト、選択したジョイント、シーンパーツ、キャプチャパスと修正。">
+  <link rel="canonical" href="https://tailref.github.io/ja/3d-pose/"><link href="https://tailref.github.io/3d-pose/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/3d-pose/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/3d-pose/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/3d-pose/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/3d-pose/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/3d-pose/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/3d-pose/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/3d-pose/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/3d-pose/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/3d-pose/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/3d-pose/" hreflang="x-default" rel="alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<link rel="alternate" type="application/rss+xml" title="TailRef Studioニュース" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="de_DE" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="ru_RU" property="og:locale:alternate"><meta content="zh_CN" property="og:locale:alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="3Dポーズガイド — TailRef Studioのすべてのパネル">
+<meta property="og:description" content="二体マネキンをポーズさせ、カメラを回転させ、三つのライトを設定し、折りたたまれたすべてのパネルを開き、必要なパスをキャプチャします。">
+<meta property="og:url" content="https://tailref.github.io/ja/3d-pose/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta property="og:image:alt" content="ポーズをとったマネキンがTailRef Studioの3Dルームにあり、ポーズパネルが開かれている">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="ガイド">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3Dポーズガイド — TailRef Studioのすべてのパネル">
+<meta name="twitter:description" content="3Dポーズルームのわかりやすい視覚ガイド：マネキン、カメラ、ライト、ジョイントエディター、シーンパーツ、キャプチャパス。">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta name="twitter:image:alt" content="TailRef Studioの3Dルームでポーズをとったマネキン">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-3d/render-beauty.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/ja/3d-pose/#page",
+      "url": "https://tailref.github.io/ja/3d-pose/",
+      "name": "3Dポーズガイド — TailRef Studioのすべてのパネル",
+      "description": "TailRef Studioの3Dポーズルームの視覚ガイド：2体のマネキン、カメラとビュー、キー、フィル、リムライト、選択ジョイント、ツールビュー、シーンパーツ、高度な設定、キャプチャパスと修正。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/ja/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/ja/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/ja/3d-pose/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/ja/3d-pose/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/ja/3d-pose/#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://tailref.github.io/ja/3d-pose/#article",
+      "headline": "3Dルーム、パネルごとに。",
+      "description": "TailRef Studioの3Dポーズルームの視覚ガイド：2体のマネキン、カメラとビュー、キー、フィル、リムライト、選択ジョイント、ツールビュー、シーンパーツ、高度な設定、キャプチャパスと修正。",
+      "inLanguage": "ja",
+      "image": {
+        "@id": "https://tailref.github.io/ja/3d-pose/#primaryimage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io",
+        "sameAs": [
+          "https://github.com/Roxsmb",
+          "https://roxsmb.itch.io"
+        ]
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/ja/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://tailref.github.io/ja/3d-pose/#page"
+      },
+      "isPartOf": {
+        "@id": "https://tailref.github.io/ja/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/ja/#app"
+      },
+      "articleSection": "ガイド",
+      "hasPart": {
+        "@id": "https://tailref.github.io/ja/3d-pose/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/ja/3d-pose/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "TailRef Studioの3Dルームでポーズをとったマネキン",
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/ja/3d-pose/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TailRef Studio",
+          "item": "https://tailref.github.io/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3Dポーズガイド",
+          "item": "https://tailref.github.io/ja/3d-pose/"
+        }
+      ],
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/ja/3d-pose/#howto",
+      "name": "フィギュアにポーズをつけてTailRef Studioのボードに送る",
+      "description": "空の3Dルームからリファレンスボードのポーズ付き画像にたどり着く5つのステップ。",
+      "inLanguage": "ja",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "サークルを点けてください。",
+          "text": "POSE カードで 操作部 をオンにします。肩、肘、膝、足首の各主要関節にグラブサークルが表示されます。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "円をドラッグします。",
+          "text": "関節は引きずる方向に合わせて回転します。より細かい動きのために Ctrl を押し続けてください。Ctrl+Z はそれを戻します。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "ビューを回転させ、モデルを回転させないでください。",
+          "text": "Alt+ドラッグでカメラを回転。Alt+中ボタンドラッグでパン。ホイールでズーム。フィギュアを見失ったらFを押し、すべてをフィットさせるには0を押してください。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "好きなものを保存。",
+          "text": "SAVEで名前を入力して保存を押します。後で保存された行の読み込むを押すと、両方のフィギュアがそのポーズに戻ります。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "ボードに送る。",
+          "text": "Capture（Ctrl+Shift+S）を開き、プレビューレンダーをチェックしてからボードに追加。Ctrl+Shift+Alt+Sでダイアログをスキップして直接ボードにキャプチャできます。"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/ja/3d-pose/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "モデルが壊れたか、ジョイントがどこか変なところに飛び出した。これからどうする?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POSEカードでリセットキーを押します。両方のリグをバインドポーズに戻し、クラッシュしたジョイント位置を復元します。シーン全体が間違っている場合は、IMAGE→詳細設定→すべてをリセットを開きます。これもカメラ、視認範囲、ハンドルサイズをリセットしますが、保存したポーズは保持されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ドラッグしてもリグが動かなくなりました。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三つのことを確認してください: POSEカードで操作部がオンになっていること、ツールがスナップされた軸ではなく移動または回転であること、そしてドラッグしているフィギュアがキャラクターでアクティブであること。まず関節の円をクリックしてください。ギズモはその関節に接続されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "コントロールサークルが消えました。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POSEカードで操作部を再度オンにしてください。ツールビューには同じことを制御する2つ目のコントロールを非表示ボタンがあるため、両方を確認してください。リグ全体が非表示の場合は、キャラクター名の横の目のアイコンを使用してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "コントロールが小さすぎてつかめません。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "左のストリップでサイズを開き、コントロールを上げるか、ビューポートでRを押してハンドルを150から200、250、300にステップします。ギズモは軸ハンドル用の別のスライダーです。より細かく動かすには、ドラッグ中にCtrlを押し続けてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "このガイドの設定が見当たりません。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ほとんどのカードは折りたたまれています: カードのタイトルをクリックして開きます。いくつかの行は文脈によってのみ表示されます。オルソスケール は正射影でレンズの代わりに使用され、位置フィールドはルートジョイントのみに表示されます。画像 と呼ばれるカードはライトを保持しており、画像ファイルではありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "何も動きません、カメラでさえも。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ctrl+3 を押すか、上部のモードバーの 3D ポーズ をクリックして、3Dルームがアクティブであることを確認します。キャプチャダイアログが開いている場合は Esc で閉じます。その後、F を押してリグにフォーカスします。それでも見失った場合は、0 でシーン全体に合わせます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "キャラクターが消えました。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "キャラクター を開き、Girl または Boy の横の目を確認します。目が閉じている場合、そのキャラクターは非表示です。F を押してアクティブなリグを中央に戻すか、0 ですべてのキャラクターに合わせます。サイズが0.2×でも、最初はキャラクターが見失われたように見えることがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ポーズがめちゃくちゃで、開始時の状態に戻したいです。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POSカードのリセットを押すと、両方のフィギュアをバインドポーズに戻します。TポーズとAポーズは腕だけをリセットします。Ctrl+Zはポーズ履歴を戻し、すべてリセットは保存ポーズライブラリを保持します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3Dパネルが閉じたのに、見つかりません。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "上部のモードバーで 3D ポーズ をクリックするか、Ctrl+3 を押します。アプリ内のヘルプには「3Dをクリック」と表示されています。ボタン自体には「3D Pose」と書かれています。ボードルームとドローイングルームはそのままです。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">コンテンツへスキップ</a>
+
+<aside class="support-band" data-support-strip="" aria-label="TailRefをサポート">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRefは誰でも無料です。</strong><span>サブスクリプションも広告もありません。仕事に役立つなら、開発を支援できます。</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">プロジェクトを支援 <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">後で通知</button>
+  </div>
+</aside>
+
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/ja/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メイン">
+      <a href="/ja/3d-pose/" aria-current="page">3Dポーズ</a>
+      <a href="/ja/reference-board/">リファレンス</a>
+      <a href="/ja/drawing/">ドローイング</a>
+      <a href="/ja/#download">ダウンロード</a>
+    </nav>
+
+    <div class="head-actions">
+      <details class="lang-switch">
+        <summary aria-label="言語: 日本語"><span class="lang-code" aria-hidden="true">JA</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/3d-pose/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/3d-pose/">Türkçe</a><a data-lang="de" lang="de" hreflang="de" href="/de/3d-pose/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/3d-pose/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/3d-pose/">Français</a><a aria-current="true" data-lang="ja" lang="ja" hreflang="ja" href="/ja/3d-pose/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/3d-pose/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/3d-pose/">Português (Brasil)</a><a data-lang="ru" lang="ru" hreflang="ru" href="/ru/3d-pose/">Русский</a><a data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/3d-pose/">简体中文</a></div>
+      </details>
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="GitHubのソースコード">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-support" href="/support/" aria-label="TailRefをサポート">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">サポート</span>
+      </a>
+      <a class="btn btn-sm head-download" href="/ja/#download">ダウンロード</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="/ja/">TailRef Studio</a></li>
+        <li><span aria-current="page">3Dポーズガイド</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>フィールドガイド01</span><span>3Dポーズ</span></p>
+        <h1 class="guide-title">3Dルーム、<em>パネルごとに。</em></h1>
+        <p class="guide-lede">二体のマネキン、一台のカメラ、三つのライト、そして必要な設定を隠すカードの山。このガイドは、その存在を知るまで閉じたままのパネルも含め、すべてを開きます。</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">五つのステップから始めます</a>
+          <a class="link-arrow" href="#faq">修正箇所へジャンプ <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>全12章</span>
+          <span>すべてのパネル</span>
+          <span>2026年12月14日更新</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Beautyパスのレンダリングを拡大">
+            <img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" alt="膝を一つ曲げて腕をリラックスさせたグレーのマネキンが、TailRef Studioの3Dルームで左前方から照らされています。" fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no">図01</span><span>アプリからそのままのビューティパス。一体のフィギュア、三つのライト、合成なし。</span><span class="fig-hint">クリックで拡大</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="ガイド内容">
+      <div class="rail-head"><b>Contents</b><span>全12章</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>五つの動き、一つのポーズ</a></li>
+        <li><a href="#room"><span>02</span>一目でわかる部屋</a></li>
+        <li><a href="#characters"><span>03</span>二人の人物、一つの舞台</a></li>
+        <li><a href="#left-strip"><span>04</span>左のストリップ</a></li>
+        <li><a href="#camera"><span>05</span>カメラとビュー</a></li>
+        <li><a href="#lights"><span>06</span>光の実験室</a></li>
+        <li><a href="#joint"><span>07</span>選ばれた関節</a></li>
+        <li><a href="#tool-view"><span>08</span>ツールビュー</a></li>
+        <li><a href="#scene-parts"><span>09</span>シーンのパーツ</a></li>
+        <li><a href="#advanced"><span>10</span>Advanced</a></li>
+        <li><a href="#capture"><span>11</span>Capture passes</a></li>
+        <li><a href="#saving"><span>12</span>姿勢と鍵</a></li>
+        <li><a href="#faq"><span>—</span>もし何かが壊れたら</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/ja/#download"><span aria-hidden="true">をダウンロード→</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>目次 · 12章</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>五つの動き、一つのポーズ</a></li>
+          <li><a href="#room"><b>02</b>一目でわかる部屋</a></li>
+          <li><a href="#characters"><b>03</b>二人の人物、一つの舞台</a></li>
+          <li><a href="#left-strip"><b>04</b>左のストリップ</a></li>
+          <li><a href="#camera"><b>05</b>カメラとビュー</a></li>
+          <li><a href="#lights"><b>06</b>光の実験室</a></li>
+          <li><a href="#joint"><b>07</b>選ばれた関節</a></li>
+          <li><a href="#tool-view"><b>08</b>ツールビュー</a></li>
+          <li><a href="#scene-parts"><b>09</b>シーンのパーツ</a></li>
+          <li><a href="#advanced"><b>10</b>Advanced</a></li>
+          <li><a href="#capture"><b>11</b>Capture passes</a></li>
+          <li><a href="#saving"><b>12</b>姿勢と鍵</a></li>
+          <li><a href="#faq"><b>—</b>もし何かが壊れたら</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span>最初のポーズ <em>·五歩のステップ</em></p>
+          <h2 id="start-h">5回の動きで<em>ポーズをとる。</em></h2>
+          <p class="chapter-lede">ここにはマニュアルが必要なものは何もありません。この5つのことを一度やれば、部屋がコックピットのように感じなくなります。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure chapter-figure--sticky">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="使い方ダイアログを拡大">
+                <img src="/assets/guide-3d/howto.webp" width="720" height="549" loading="lazy" decoding="async" alt="TailRef Studioの「使い方」ダイアログ。フィギュアをポーズしてボードに送る5つの手順が並んでいます。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図02</span><span>アプリ内の使い方カード。左ストリップの上部に位置しています。</span><span class="fig-hint">クリックして拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">サークルを点けてください。</b><p>POSE カードで <b>操作部</b> をオンにします。肩、肘、膝、足首の各主要関節にグラブサークルが表示されます。</p></div></li>
+              <li class="step"><div><b class="step-t">円をドラッグします。</b><p>関節は引きずる方向に合わせて回転します。より細かい動きのために <span class="kbd">Ctrl</span> を押し続けてください。<span class="kbd">Ctrl</span>+<span class="kbd">Z</span> はそれを戻します。</p></div></li>
+              <li class="step"><div><b class="step-t">ビューを回転させ、モデルを回転させないでください。</b><p><span class="kbd">Alt</span>+ドラッグでカメラを回転。<span class="kbd">Alt</span>+中ボタンドラッグでパン。ホイールでズーム。フィギュアを見失ったら<span class="kbd">F</span>を押し、すべてをフィットさせるには<span class="kbd">0</span>を押してください。</p></div></li>
+              <li class="step"><div><b class="step-t">好きなものを保存。</b><p>SAVEで名前を入力して<b>保存</b>を押します。後で保存された行の<b>読み込む</b>を押すと、両方のフィギュアがそのポーズに戻ります。</p></div></li>
+              <li class="step"><div><b class="step-t">ボードに送る。</b><p><b>Capture</b>（<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span>）を開き、<b>プレビューレンダー</b>をチェックしてから<b>ボードに追加</b>。<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span>でダイアログをスキップして直接ボードにキャプチャできます。</p></div></li>
+            </ol>
+            <p class="guide-note"><b>Blender 手ですか？</b> 設定 → 3Dポーズはカメラの操作方法を中間オービットに切り替えます。Shift+中ボタンでパン、Ctrl+中ボタンでズーム。デフォルトの操作方法はAlt+左ボタンでオービットです。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> ワークスペース</p>
+          <h2 id="room-h">3つのゾーン、<em>1つの部屋。</em></h2>
+          <p class="chapter-lede">3Dルームは2つの作業スタックを持つビューポートです。触れるものはすべて3つの場所のいずれかに存在します。</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="フル3Dワークスペースを拡大">
+              <img src="/assets/guide-3d/hero.webp" width="2400" height="1500" loading="lazy" decoding="async" alt="TailRef Studioの3Dワークスペース全体：左のコントロールストリップ、ビューポート中央のマネキン、右側に積まれた画像・カメラ・ポーズのカード。">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">図03</span> <span>1体のフィギュア、関節円、右スタックが開いている部屋全体。左に左のストリップ、中央にステージ、右にカード。</span><span class="fig-hint">拡大するにはクリック</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>左のストリップ</h3>
+            <p>使い方、ポーズ、サイズ、ツール、保存、背景。ここでポーズをとり、サイズを調整し、保存してキャプチャします。</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>ステージ</h3>
+            <p>ビューポート。円をドラッグしてポーズを設定し、Altを押しながらドラッグして回転させます。上部の小さなチップはカメラとステータスを表示します。</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>右側のスタック</h3>
+            <p>カメラ、画像、ポーズ。シーンのパーツと詳細設定は、ライトスライダーの下の画像内にまとめられています。</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>すべてのカードは折りたたむことができます。</b> タイトル行をクリックして開閉します。閉じたカードは機能が欠けているわけではありません。</li>
+          <li><b>最上部のモードバーが後ろへ戻る場所です。</b><b>3D ポーズ</b> をクリックするか、<span class="kbd">Ctrl</span>+<span class="kbd">3</span> を押します。アプリ内のヘルプには「3D」と表示されています。ボタンには「3Dポーズ」と書かれています。</li>
+          <li><b>2つのビューコントロールは別々です。</b>ビューポートヘッダーはプレゼンテーションモード(<span class="kbd">Esc</span>終了)、最大化、全画面(<span class="kbd">Shift</span>+<span class="kbd">F</span>)、閉じます。パネルを閉じるのは安全です。<b>3D ポーズ</b>または<span class="kbd">Ctrl</span>+<span class="kbd">3</span>を押すとパネルが戻ります。</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="characters" aria-labelledby="characters-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> キャラクター</p>
+          <h2 id="characters-h">2つのフィギュア、<em>1ステージ。</em></h2>
+          <p class="chapter-lede">女の子と男の子は同じシーン内の別々のリグです。1つは同時にアクティブです。どちらかを隠すまではどちらも見えます。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="キャラクターカードを拡大">
+                <img src="/assets/guide-3d/characters.webp" width="560" height="923" loading="lazy" decoding="async" alt="キャラクターカードには女の子と男の子が記載されており、それぞれにアイボタンとサイズスライダーが付いています。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図04</span><span>キャラクター。名前はリグを選択します。目はそれを隠します。スライダーはサイズを設定します。</span><span class="fig-hint">クリックして拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>名前が選択されます。</b>「女の子」または「男の子」をクリックすると、ポージングコントロールがそのリグに取り付けられます。アクティブな名前が強調表示されます。</li>
+              <li><b>目が隠れます。</b>どのリグがアクティブかを変えることなく、そのフィギュアを表示または非表示にします。リスト下の注記には、名前が視認性を切り替えると書かれています。実際には、目がその役割を果たします。</li>
+              <li><b>サイズはフィギュアごとに決まります。</b>各スライダーは0.2×から5×までです。子どもを大人の隣に、巨人をヒーローの隣に配置するのに使えます。</li>
+              <li><b>保存は共有されます。</b>1つのセーブは両方のフィギュアを同時に書き込む。そのポーズを読み込むと両方が復元されるため、誤って片方だけを保存することはできない。</li>
+            </ul>
+            <p class="guide-note"><b>ベースポーズ:</b>TポーズとAポーズはポーズを取る前に腕をセットします。Tポーズは腕を完全に水平に開きます。Aポーズは腕を約45°下げます。保存したポーズはベースの上に適用されます。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="left-strip" aria-labelledby="left-strip-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> 左ストリップ</p>
+          <h2 id="left-strip-h">左のストリップ、<em>上から下へ。</em></h2>
+          <p class="chapter-lede">これはポージングコックピットです：1列に6枚のカードがあり、隠れメニューはありません。それぞれ何を変更するかは以下の通りです。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--panel">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="左ストリップ全体を拡大">
+                <img src="/assets/guide-3d/strip.webp" width="500" height="2255" loading="lazy" decoding="async" alt="TailRef Studioの左ストリップ全体：使い方、ポーズ、サイズ、ツール、保存、背景幕のカード。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図05</span><span>左のストリップの順番：使い方、ポーズ、サイズ、ツール、保存、背景。高いプレートは拡大して読む方が簡単です。</span><span class="fig-hint">クリックで拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>使い方</dt>
+                <dd>クイックスタートの5ステップカードを再表示します。リセットではなく、リマインダーです；押してもシーンには何も変化がありません。</dd>
+              </div>
+              <div>
+                <dt>ポーズ</dt>
+                <dd><b>リセット</b>は両方のリグをバインドポーズに戻し、つぶれたジョイント位置を回復します。<b>操作部</b>はジョイントサークルを表示または非表示にします。</dd>
+              </div>
+              <div>
+                <dt>サイズ</dt>
+                <dd><b>コントロール</b> はジョイント円(5–300、デフォルト 150)です。<b>ギズモ</b> は軸ハンドル(20–100)です。<b>線画</b> は輪郭の厚さ(2–300)です。</dd>
+              </div>
+              <div>
+                <dt>ツール</dt>
+                <dd><b>W</b> 移動、<b>E</b>回転、<b>R</b> グローハンドル。<b>フォーカス</b> は F;<b>キャプチャ</b>はCtrl+Shift+S。<b>ローカル</b>はジョイント自身の軸を使用します。<b>グローバル</b>はシーン軸を使用します。</dd>
+              </div>
+              <div>
+                <dt>保存</dt>
+                <dd>名前を入力し、次に <b>保存</b> を入力します。検索はライブラリを絞り込みます。各保存行にはサムネイルと <b>読み込む</b> および削除コントロールが表示されます。</dd>
+              </div>
+              <div>
+                <dt>背景幕</dt>
+                <dd><b>グラデーション</b>、<b>ベタ塗り</b>、<b>透過</b>、または<b>HDRI</b>。.hdrをロードし、回転、ぼかし、筋力を設定します。<b>取り外す</b> でクリアします。<b>地面グリッド</b> は床を切り替えます。</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>右スタックのポーズカード</b>は「Undo」と「Redo」を繰り返し、「選択されたジョイント」「キャラクター」「Tポーズ/Aポーズ」およびライブラリのエクスポート/インポートボタンを保持します。左側のストリップはクイックアクション列です。</p>
+
+            <ul class="takeaways">
+              <li><b>コントロールとギズモは異なるサイズです。</b>コントロールはつかむ円です。ギズモは軸のハンドルです。一方が小さい場合、もう一方は問題ない場合もあります。</li>
+              <li><b>Rはハンドルをステップさせます</b> 150 → 200 → 250 → 300 → 150。正確な値が必要な場合は、サイズスライダーを使用してください。</li>
+              <li><b>リセット2回、作業2回。</b>ポーズでリセットすると、カメラ、可視性、保存済みライブラリはそのままです。詳細設定で全てリセットすると、それらも工場出荷状態に戻ります。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="camera" aria-labelledby="camera-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> カメラ</p>
+          <h2 id="camera-h">カメラ、レンズ、<em>3つのビュー。</em></h2>
+          <p class="chapter-lede">カメラを回して周囲を見渡しましょう；フィギュアはポーズした位置に留まります。カメラカードはスナップショットとショットの違いを示します。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="カメラカードを拡大">
+                <img src="/assets/guide-3d/camera.webp" width="560" height="724" loading="lazy" decoding="async" alt="パースとオルソのボタン、38 mmレンズのスライダー、正面・側面・上・すべてフィットのボタン、構図ガイドのメニューを備えたカメラカード。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図06</span><span>遠近投影でのカメラ。正投影はレンズスライダーを正投影スケールに置き換えます。</span><span class="fig-hint">クリックで拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>パースプまたはオルソ。</b>パースペクティブは奥行きを与えます。オーソはプロファイル、平面図、ターンアラウンドに対して並行した技術的ビューを提供します。オーソスケールはそのビューの幅を設定します。</li>
+              <li><b>レンズの長さは14〜400mmです。</b> 24〜35mmは広くドラマチック、50mmは自然な素材、85mm+は特徴を圧縮し、400mmはタイトなクロップです。</li>
+              <li><b>フロント、サイド、トップでカメラをスナップします。</b><span class="kbd">Numpad 1</span>、<span class="kbd">3</span>、<span class="kbd">7</span> も同じ動作をします。反対側の場合は <span class="kbd">Ctrl</span> を押し続ける。<span class="kbd">0</span> または「すべてのフレームにフィット」をすべてのフィギュアに合わせる。</li>
+              <li><b>構図ガイド</b> は三分割法、黄金比、または中央の十字を重ねます。これはフレーミングの補助です。画像に取り込みたい場合は、キャプチャで <b>ガイドを含める</b> にチェックを入れてください。</li>
+              <li><b>ナビゲーション:</b> <span class="kbd">Alt</span>+ドラッグ軌道、<span class="kbd">Alt</span>+中ドラッグパン、ホイールズーム。パースペクティブ↔ オーソは<span class="kbd">5</span>または<span class="kbd">Numpad 5</span>です。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="lights" aria-labelledby="lights-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> ライト</p>
+          <h2 id="lights-h">IMAGEカードは<em>ライトラボです。</em></h2>
+          <p class="chapter-lede">IMAGEは画像を読み込みません。そこには3つのライト、露出、そしてレンダリング用の線画が格納されています。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="画像ライトカードを拡大">
+                <img src="/assets/guide-3d/image.webp" width="560" height="1600" loading="lazy" decoding="async" alt="キーライト・フィルライト・リムライトのボタン、強度、色温度、方向、高さ、影、トーンマッピング、露出、コントラスト、線画を備えた画像カード。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図07</span><span>IMAGEはライティングおよびグレーディング用のカードであり、画像ローダーではありません。背の高いプレートの方が拡大して読みやすいです。</span><span class="fig-hint">クリックして拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>ライトを選び、それを編集します。</b>キーはメインライトで、Fillは影側を持ち上げ、Rimは後ろの縁を描きます。下のすべてのスライダーは選択したライトに適用されます。</li>
+              <li><b>強度、温かさ、そして狙い。</b>暖かさは2000〜12000 Kで、ろうそくの赤から氷のような青まで。水平方向は光をフィギュアの周りに移動させます。高さは地平線から真上へと傾きます。</li>
+              <li><b>影とグラウンドシャドウ。</b>シャドウはキーライトの投影シャドウを切り替えます。グラウンドシャドウはフィギュアの下に柔らかい接点を設定します。</li>
+              <li><b>トーンマッピング、露出、コントラスト。</b> これらはビューポートとビューティパスのグレーディングを行います。ACES Filmic はシネマティック、AgX は柔らかめ、Linear と Off は技術的なビューです。</li>
+              <li><b>線画</b>は全てのフィギュアの上にインクのアウトラインを描きます。これはビューティレンダーの一部であり、別のパスではありません。</li>
+            </ul>
+            <p class="guide-note"><b>ここには2枚のカードが隠れています。</b> シーンのパーツと詳細設定は、IMAGE 内のこれらのスライダーの下にあります。それらは右側のスタックに独自のカードは持ちません。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="joint" aria-labelledby="joint-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> 選択されたジョイント</p>
+          <h2 id="joint-h">折りたたまれたカードで、<em>はすべてを教えてくれます。</em></h2>
+          <p class="chapter-lede">選択されたジョイントは、ジョイントの円をクリックするまで何も表示しません。するとボーン名が表示され、正確な数値が明らかになります。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="選択した関節のカードを拡大">
+                <img src="/assets/guide-3d/selected-joint.webp" width="560" height="878" loading="lazy" decoding="async" alt="選択した関節のカード。骨盤、12度・-8度・0度の回転フィールド、ゼロの位置フィールド、ミラーボタンを表示しています。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図08</span><span>骨盤が接続されています。回転は度単位で表示されます。位置はルートジョイントに対して表示されます。</span><span class="fig-hint">クリックで拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>まず円をクリックしてください。</b> カードには骨の名前とX、Y、Zのローカル回転が表示されます。それまでは「関節を選択」と表示されます。</li>
+              <li><b>数値は絶対値です。</b> 値を入力すると関節を正確に設定できます。入力時にビュー部分が更新されます。ドラッグは相対的なので、フィールドは正確なルートを示します。</li>
+              <li><b>ポジションはルート専用です。</b>ルートボーンがアタッチされると、Pos X/Y/Zが表示され、フィギュア全体をスライドできます。他のジョイントは回転しますが、スライドはしません。</li>
+              <li><b>このジョイントをリセット</b>はそのボーンのみを戻します。<b>L → R</b>、<b>R → L</b>、および<b>左右を入れ替え</b>は選択したジョイントだけでなく、ポーズ全体を反転します。</li>
+              <li><b>何も接続されていませんか？</b><span class="kbd">Q</span>を押してギズモの接続を解除し、円をクリックして再度アタッチします。<span class="kbd">Ctrl</span>+<span class="kbd">Z</span>および<span class="kbd">Ctrl</span>+<span class="kbd">Y</span>でポーズ編集を元に戻したりやり直したりできます。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tool-view" aria-labelledby="tool-view-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> ツールビュー</p>
+          <h2 id="tool-view-h">ツールビュー: <em>皮膚の下のリグ。</em></h2>
+          <p class="chapter-lede">ハンドルやボーン、スナップが邪魔になるときの診断用カード。Pose内に折りたたまれています。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="ツールビューカードを拡大">
+                <img src="/assets/guide-3d/tool-view.webp" width="560" height="1238" loading="lazy" decoding="async" alt="リグを表示、コントロールを非表示、すべてのボーン、ギズモの軸、微調整とフリーの感度、スナップ設定を備えたツールビューカード。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図09</span><span>ツールビュー、開いた状態。ここにはスケルトンケージとスナップコントロールがあります。</span><span class="fig-hint">クリックで拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>リグを表示</b>はスケルトンケージを緑色で描画します。 <b>すべてのボーン</b>はメインジョイントからすべてのボーンと指に切り替えます。</li>
+              <li><b>コントロールを非表示</b>はPose内のControlsと同じ切り替えです。何も掴めない場合は、両方のカードを確認してください。</li>
+              <li><b>ガジェットボタンは回転と移動を交互に切り替えます。</b><span class="kbd">W</span>と<span class="kbd">E</span>はそのツールに直接ジャンプします。<span class="kbd">R</span>はハンドルを伸ばします。</li>
+              <li><b>一度に一つの軸ずつ。</b><span class="kbd">X</span>、<span class="kbd">Y</span>、<span class="kbd">Z</span>がギズモを制約します。XYZがそれを解放します。<span class="kbd">A</span> はすべての軸をリセットし、<span class="kbd">Q</span> はギズモを切り離します。</li>
+              <li><b>ファイン、フリー、スナップ。</b>ドラッグ中にCtrlとShiftキーで感度を変更します。スナップロックは角度スナップ(15°)とグリッドスナップ(0.1)に固定されます。両方の値は編集可能です。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="scene-parts" aria-labelledby="scene-parts-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> シーンパーツ</p>
+          <h2 id="scene-parts-h">シーンパート:<em>実際にそこにあるもの。</em></h2>
+          <p class="chapter-lede">シーン内のすべてのメッシュグループのリストで、それぞれにアイとアイソレートボタンがあります。</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="シーンのパーツカードを拡大">
+                <img src="/assets/guide-3d/scene-parts.webp" width="560" height="500" loading="lazy" decoding="async" alt="Group33585の行が1つだけ表示されたシーンのパーツカード。目のボタンと分離ボタンが付いています。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図10</span><span>シーンパーツ。純正マネキンには生のメッシュ名が期待されます。</span><span class="fig-hint">クリックして拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>生の名前は通常です。</b>標準のGirlとBoyはそれぞれ1つのメッシュグループとしてインポートされるため、リストに<code>Group33585</code>のような名前が表示されることもあります。これは壊れたインポートではありません。</li>
+              <li><b>目は隠れる;フレームは孤立する。</b>目はシーンから一部を取り除きます。フレームはその部分だけを表示します。<span class="kbd">Esc</span> または <b>表示状態を元に戻す</b> はすべてを元に戻します。</li>
+              <li><b>リストはアクティブなキャラクターに従って表示されます。</b>行が間違った図のように見える場合は、まず「文字」で正しい名前を選択してください。</li>
+              <li><b>背景はここにありません。</b>グラデーション、フラットカラー、透明、HDRIは背景の左側ストライプに存在します。</li>
+            </ul>
+            <p class="guide-note"><b>なぜ1行なのか?</b>各ストックマネキンは単一のスキンメッシュであり、独立した四肢のセットではありません。シーンパーツは、インポートされたマルチパーツシーンにより有用になります。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="advanced" aria-labelledby="advanced-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> 高度</p>
+          <h2 id="advanced-h">高度設定、<em>推測作業なし</em>。</h2>
+          <p class="chapter-lede">影の品質、ビネット、被写界深度、環境光のシェーディング、そして非常に便利なリセットボタン。IMAGE内に折りたたまれています。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="詳細カードを拡大">
+                <img src="/assets/guide-3d/advanced.webp" width="560" height="1432" loading="lazy" decoding="async" alt="シャドウマップ、周辺減光、被写界深度、SSAO、品質、すべてリセットを備えた詳細カード。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図11</span><span>高度設定。被写界深度とSSAOはオフから始まります；リセットは最下部にあります。</span><span class="fig-hint">クリックで拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>シャドウマップ</b> は影の解像度を設定します：低 1024、中 2048、高 4096。高はデフォルトで最もきれいです；低いと動作が速くなります。</li>
+              <li><b>周辺減光</b> はフレームの端を暗くします。 <b>被写界深度</b> はぼかしを追加します；フォーカスは距離、絞りは f/1.4–f/22、ターゲットにフォーカスはカメラターゲットにロックします。</li>
+              <li><b>SSAO</b> は折り目にコンタクトシェーディングを追加します。<b>品質</b> はビューポートとキャプチャコストを設定します。</li>
+              <li><b>すべてリセット</b> はリグ、履歴、パーツの可視性、隠しフィギュア、ハンドルサイズ、カメラフレーミングを工場出荷時の状態に戻します。保存ポーズライブラリは保持されます。</li>
+              <li><b>ソフトキャプチャ?</b>エクスポートツールのせいにする前に、被写界深度と画質を確認してください。どちらもカメラが描画するものを変えます。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="capture" aria-labelledby="capture-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Capture</p>
+          <h2 id="capture-h">5回のパス、<em>それぞれ1回のクリック。</em></h2>
+          <p class="chapter-lede">キャプチャはPNGを書き込みます。必要なものを選び、プレビューを確認してから、それをボードに送信するか、直接ディスクに保存してください。</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="画像キャプチャのダイアログを拡大">
+              <img src="/assets/guide-3d/capture-dialog.webp" width="800" height="901" loading="lazy" decoding="async" alt="1x・2x・4x・4K・8Kの解像度、レンダリングプレビュー、背景とパスのボタン、コピー・ボードに追加・ディスクへ書き出しを備えた画像キャプチャダイアログ。">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">図12</span><span>キャプチャダイアログ：5回のパス、3つの背景、3つの宛先。</span><span class="fig-hint">クリックして拡大</span></figcaption>
+        </figure>
+
+        <div class="pass-strip">
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Beautyパスを拡大"><img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Beautyパス：光、影、輪郭、グラデーション背景で完全に陰影付けされたマネキン。"></button></div>
+            <figcaption><span class="fig-no">図13</span>美しさ ·最終フレーム</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Alphaパスを拡大"><img src="/assets/guide-3d/pass-alpha.webp" width="720" height="450" loading="lazy" decoding="async" alt="Alphaパス：白地にポーズしたマネキンの黒いシルエット。"></button></div>
+            <figcaption><span class="fig-no">図14</span>アルファ ·シルエット</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Depthパスを拡大"><img src="/assets/guide-3d/pass-depth.webp" width="720" height="450" loading="lazy" decoding="async" alt="深度パス: マネキンは灰色の階調で、カメラに近いほど明るく表示されます。"></button></div>
+            <figcaption><span class="fig-no">図15</span>深度 ·8ビットグレー</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="法線パスを拡大"><img src="/assets/guide-3d/pass-normal.webp" width="720" height="450" loading="lazy" decoding="async" alt="法線パス: マネキンはマゼンタ、青、緑の面法線で表示されます。"></button></div>
+            <figcaption><span class="fig-no">図16</span>正常・表面色</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="ワイヤーフレームパスを拡大"><img src="/assets/guide-3d/pass-wireframe.webp" width="720" height="450" loading="lazy" decoding="async" alt="ワイヤーフレームパス: マネキンは黒地にシアンの三角形のエッジとして表示されます。"></button></div>
+            <figcaption><span class="fig-no">図17</span>ワイヤー ·三角形のエッジ</figcaption>
+          </figure>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>解像度。</b> 1×、2×、4×、4K または 8K;2×がデフォルトです。情報ラインには最終ピクセルサイズが表示されます。出力は PNG です。</li>
+          <li><b>パス。</b>ビューティ(最終版)、アルファ(黒シルエット)、深さ(8ビットグレー)、ノーマル(表面色)、ワイヤー(ワイヤーフレーム)。セットをエクスポートするには複数選択します。少なくとも1つのパスはオンのままである必要があります。</li>
+          <li><b>背景。</b>シーン、透明または白。アルファが選択されていると、<b>アルファパスでの白い地面</b> が表示されます。<b>ガイドを含める</b> はコンポジションのオーバーレイを追加します。</li>
+          <li><b>まずプレビューします。</b>プレビューレンダリングはフレームをチェックします。画像をコピーし、「ボードに追加」または「ディスクに追加」を選んで、必要な場所に送ります。</li>
+          <li><b>ショートカット。</b><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span>でこのダイアログが開きます。<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span>はボードに直接キャプチャします。深度は16ビットではなく8ビットです。</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="saving" aria-labelledby="saving-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> セーブとキー</p>
+          <h2 id="saving-h">ポーズを維持します。<em>キーを保持します。</em></h2>
+          <p class="chapter-lede">保存されたポーズは、サムネイル、名前、そして両方のフィギュアです。ライブラリは「すべてリセット」しても残り、JSONとしてエクスポートできます。</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="保存カードを拡大">
+                <img src="/assets/guide-3d/left-save.webp" width="560" height="625" loading="lazy" decoding="async" alt="ポーズ名フィールド、保存ボタン、検索フィールド、空のライブラリメッセージ付きの保存カード。">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">図18</span><span>ポーズを保存する前の「保存カード」。保存された行は検索フィールドの下に表示されます。</span><span class="fig-hint">クリックして拡大</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>名前を入力してから保存。</b> 空の名前の場合は自動で名前が付けられます。ライブラリは最大20個のポーズを保持できます。</li>
+              <li><b>ロードは両方のフィギュアを復元します。</b> 各行にはサムネイルがあり、削除するとその行が削除されます。保存されたポーズは特定のキャラクターに紐づいていません。</li>
+              <li><b>エクスポートとインポート</b> ライブラリ全体を.jsonファイルに書き出したり、読み込んだりします。バックアップとして使用したり、別のマシンにポーズを移動させるために使用します。</li>
+              <li><b>すべてリセットしてもライブラリは保持されます。</b> リグとビューをリセットしますが、保存された作業はリセットされません。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">W</span></td><td>移動ギズモ</td></tr>
+              <tr><td><span class="kbd">E</span></td><td>回転ギズモ</td></tr>
+              <tr><td><span class="kbd">R</span></td><td>ハンドルを拡大、150 → 300 → 150</td></tr>
+              <tr><td><span class="kbd">Q</span></td><td>ギズモを関節から切り離す</td></tr>
+              <tr><td><span class="kbd">X</span> <span class="kbd">Y</span> <span class="kbd">Z</span></td><td>ギズモを 1 軸に限定</td></tr>
+              <tr><td><span class="kbd">A</span></td><td>全軸フリー (XYZ)</td></tr>
+              <tr><td><span class="kbd">F</span></td><td>選択したリグにフォーカス</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">テンキー0</span></td><td>シーン全体にフィット</td></tr>
+              <tr><td><span class="kbd">5</span> / <span class="kbd">Numpad 5</span></td><td>Persp ↔ Ortho</td></tr>
+              <tr><td><span class="kbd">Numpad 1</span><span class="kbd">3</span> <span class="kbd">7</span></td><td>フロント、サイド、トップ(Ctrlキーで反対)</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>ポーズを元に戻す/やり直しポーズ</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span></td><td>キャプチャダイアログを開く</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span></td><td>直接盤に取る</td></tr>
+              <tr><td><span class="kbd">Shift</span>+<span class="kbd">F</span> / <span class="kbd">Esc</span></td><td>全画面/アイソレーションの解除</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>修正</span>最もよく聞かれる質問</p>
+          <h2 id="faq-h">もし何かが <em> の意味をなさなくなったら。</em></h2>
+          <p>人々が最初に尋ねることを9つ、実際にそれを解決するコントロールで答えられる。以下のすべてのパスはアプリ内であり、このページには載っていません。</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>モデルが壊れたか、ジョイントがどこか変なところに飛び出した。これからどうする?</summary>
+            <div class="faq-a"><p>POSEカードで<b>リセット</b>キーを押します。両方のリグをバインドポーズに戻し、クラッシュしたジョイント位置を復元します。シーン全体が間違っている場合は、<b>IMAGE→詳細設定→すべてをリセット</b>を開きます。これもカメラ、視認範囲、ハンドルサイズをリセットしますが、保存したポーズは保持されます。</p></div>
+          </details>
+
+          <details>
+            <summary>ドラッグしてもリグが動かなくなりました。</summary>
+            <div class="faq-a"><p>三つのことを確認してください: POSEカードで<b>操作部</b>がオンになっていること、ツールがスナップされた軸ではなく<b>移動</b>または<b>回転</b>であること、そしてドラッグしているフィギュアが<b>キャラクター</b>でアクティブであること。まず関節の円をクリックしてください。ギズモはその関節に接続されます。</p></div>
+          </details>
+
+          <details>
+            <summary>コントロールサークルが消えました。</summary>
+            <div class="faq-a"><p>POSEカードで<b>操作部</b>を再度オンにしてください。<b>ツールビュー</b>には同じことを制御する2つ目の<b>コントロールを非表示</b>ボタンがあるため、両方を確認してください。リグ全体が非表示の場合は、キャラクター名の横の目のアイコンを使用してください。</p></div>
+          </details>
+
+          <details>
+            <summary>コントロールが小さすぎてつかめません。</summary>
+            <div class="faq-a"><p>左のストリップで<b>サイズ</b>を開き、<b>コントロール</b>を上げるか、ビューポートで<span class="kbd">R</span>を押してハンドルを150から200、250、300にステップします。<b>ギズモ</b>は軸ハンドル用の別のスライダーです。より細かく動かすには、ドラッグ中に<span class="kbd">Ctrl</span>を押し続けてください。</p></div>
+          </details>
+
+          <details>
+            <summary>このガイドの設定が見当たりません。</summary>
+            <div class="faq-a"><p>ほとんどのカードは折りたたまれています: カードのタイトルをクリックして開きます。いくつかの行は文脈によってのみ表示されます。<b>オルソスケール</b> は正射影でレンズの代わりに使用され、位置フィールドはルートジョイントのみに表示されます。<b>画像</b> と呼ばれるカードはライトを保持しており、画像ファイルではありません。</p></div>
+          </details>
+
+          <details>
+            <summary>何も動きません、カメラでさえも。</summary>
+            <div class="faq-a"><p><span class="kbd">Ctrl</span>+<span class="kbd">3</span> を押すか、上部のモードバーの <b>3D ポーズ</b> をクリックして、3Dルームがアクティブであることを確認します。キャプチャダイアログが開いている場合は <span class="kbd">Esc</span> で閉じます。その後、<span class="kbd">F</span> を押してリグにフォーカスします。それでも見失った場合は、<span class="kbd">0</span> でシーン全体に合わせます。</p></div>
+          </details>
+
+          <details>
+            <summary>キャラクターが消えました。</summary>
+            <div class="faq-a"><p><b>キャラクター</b> を開き、Girl または Boy の横の目を確認します。目が閉じている場合、そのキャラクターは非表示です。<span class="kbd">F</span> を押してアクティブなリグを中央に戻すか、<span class="kbd">0</span> ですべてのキャラクターに合わせます。サイズが0.2×でも、最初はキャラクターが見失われたように見えることがあります。</p></div>
+          </details>
+
+          <details>
+            <summary>ポーズがめちゃくちゃで、開始時の状態に戻したいです。</summary>
+            <div class="faq-a"><p>POSカードの<b>リセット</b>を押すと、両方のフィギュアをバインドポーズに戻します。<b>Tポーズ</b>と<b>Aポーズ</b>は腕だけをリセットします。<span class="kbd">Ctrl</span>+<span class="kbd">Z</span>はポーズ履歴を戻し、<b>すべてリセット</b>は保存ポーズライブラリを保持します。</p></div>
+          </details>
+
+          <details>
+            <summary>3Dパネルが閉じたのに、見つかりません。</summary>
+            <div class="faq-a"><p>上部のモードバーで <b>3D ポーズ</b> をクリックするか、<span class="kbd">Ctrl</span>+<span class="kbd">3</span> を押します。アプリ内のヘルプには「3Dをクリック」と表示されています。ボタン自体には「3D Pose」と書かれています。ボードルームとドローイングルームはそのままです。</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">隣の部屋</p>
+        <h2 id="next-h">では、盤面に<em>を置け。</em></h2>
+        <p>リファレンスガイドでは、無限のキャンバス、画像およびビデオのインポート、グループ、パレット、ノート、そしてそれらすべてをフィーチャーするArtStationパネルを網羅しています。</p>
+        <a class="next-link" href="/ja/reference-board/">リファレンスガイド <span aria-hidden="true">→</span>を開く</a>
+        <div class="next-alt">
+          <a href="/ja/drawing/">描画ガイド</a>
+          <a href="/ja/3d-pose/">3D ポーズガイド</a>
+          <a href="/ja/#download">TailRefをダウンロード</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">集める。描く。ポーズを取る。再生する。</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/ja/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>資料から制作するアーティストのための、無料オープンソース作業環境。</p>
+      <p class="foot-version">バージョン 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="フッター">
+      <div>
+        <h3>ソフトウェア</h3>
+        <a href="/ja/#download">ダウンロード</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">リリース</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">ソースコード</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issue</a>
+      </div>
+      <div>
+        <h3>コミュニティ</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.ioページ</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">開発ブログ</a>
+        <a href="/support/">プロジェクトを支援</a>
+        <a href="https://roxsmb.github.io" rel="noopener">ポートフォリオ</a>
+      </div>
+      <div>
+        <h3>ガイド</h3>
+        <a href="/ja/3d-pose/">3Dポーズ</a>
+        <a href="/ja/reference-board/">リファレンスボード</a>
+        <a href="/ja/drawing/">ドローイング</a>
+      </div>
+      <div>
+        <h3>プロジェクト</h3>
+        <a href="/news/">ニュース</a>
+        <a href="/ja/#faq">よくある質問</a>
+        <a href="/ja/pureref-alternative.html">PureRefと比較</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">ライセンス</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">ドキュメント</a>
+        <a href="/stats/">統計</a>
+        <a href="/privacy.html">プライバシー</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">TailRefはAdobe、Autodesk、Pinterestとは提携していません。</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="拡大図" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="拡大した図を閉じる">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

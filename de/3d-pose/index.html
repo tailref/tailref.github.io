@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D-Pose-Anleitung – jedes Panel in TailRef Studio</title>
+<meta name="description" content="Ein visueller Leitfaden zum 3D-Posen-Raum von TailRef Studio: Männchen, Kamera, Licht, ausgewähltes Gelenk, Szenenteile, Aufnahmedurchläufe und Korrekturen.">
+  <link rel="canonical" href="https://tailref.github.io/de/3d-pose/"><link href="https://tailref.github.io/3d-pose/" hreflang="en" rel="alternate"><link href="https://tailref.github.io/tr/3d-pose/" hreflang="tr" rel="alternate"><link href="https://tailref.github.io/de/3d-pose/" hreflang="de" rel="alternate"><link href="https://tailref.github.io/es/3d-pose/" hreflang="es" rel="alternate"><link href="https://tailref.github.io/fr/3d-pose/" hreflang="fr" rel="alternate"><link href="https://tailref.github.io/ja/3d-pose/" hreflang="ja" rel="alternate"><link href="https://tailref.github.io/ko/3d-pose/" hreflang="ko" rel="alternate"><link href="https://tailref.github.io/pt-br/3d-pose/" hreflang="pt-BR" rel="alternate"><link href="https://tailref.github.io/ru/3d-pose/" hreflang="ru" rel="alternate"><link href="https://tailref.github.io/zh-cn/3d-pose/" hreflang="zh-CN" rel="alternate"><link href="https://tailref.github.io/3d-pose/" hreflang="x-default" rel="alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio Nachrichten" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<script>try{if((Number(localStorage.getItem("tailref-support-band"))||0)>Date.now())document.documentElement.classList.add("support-off")}catch(e){}</script>
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE"><meta content="en_US" property="og:locale:alternate"><meta content="tr_TR" property="og:locale:alternate"><meta content="es_ES" property="og:locale:alternate"><meta content="fr_FR" property="og:locale:alternate"><meta content="ja_JP" property="og:locale:alternate"><meta content="ko_KR" property="og:locale:alternate"><meta content="pt_BR" property="og:locale:alternate"><meta content="ru_RU" property="og:locale:alternate"><meta content="zh_CN" property="og:locale:alternate">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="3D-Pose-Anleitung – jedes Panel in TailRef Studio">
+<meta property="og:description" content="Posiere die Zwei-Figuren-Puppe, bewege die Kamera, stelle drei Lichter ein, öffne alle zusammengeklappten Panels und erfasse den benötigten Durchgang.">
+<meta property="og:url" content="https://tailref.github.io/de/3d-pose/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta property="og:image:alt" content="Eine posierte Puppe in TailRef Studio's 3D-Raum, mit geöffneten Pose-Panels">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Anleitungen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D-Pose-Anleitung – jedes Panel in TailRef Studio">
+<meta name="twitter:description" content="Eine leicht verständliche, visuelle Tour durch den 3D-Pose-Raum: Schaufensterpuppe, Kamera, Lichter, Gelenkeditor, Szenenteile und Aufnahme-Passes.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-3d/og-3d.jpg">
+<meta name="twitter:image:alt" content="Eine posierte Schaufensterpuppe im 3D-Raum von TailRef Studio">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-3d/render-beauty.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/de/3d-pose/#page",
+      "url": "https://tailref.github.io/de/3d-pose/",
+      "name": "3D-Pose-Anleitung – jedes Panel in TailRef Studio",
+      "description": "Ein visueller Leitfaden für den 3D-Pose-Raum in TailRef Studio: die zweifigurige Schaufensterpuppe, Kamera und Ansichten, Haupt-, Aufhell- und Kantenlichter, ausgewähltes Gelenk, Werkzeugansicht, Szenenteile, erweiterte Einstellungen, Aufnahme-Passes und Korrekturen.",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/de/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/de/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/de/3d-pose/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/de/3d-pose/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/de/3d-pose/#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://tailref.github.io/de/3d-pose/#article",
+      "headline": "Der 3D-Raum, Panel für Panel.",
+      "description": "Ein visueller Leitfaden für den 3D-Pose-Raum in TailRef Studio: die zweifigurige Schaufensterpuppe, Kamera und Ansichten, Haupt-, Aufhell- und Kantenlichter, ausgewähltes Gelenk, Werkzeugansicht, Szenenteile, erweiterte Einstellungen, Aufnahme-Passes und Korrekturen.",
+      "inLanguage": "de",
+      "image": {
+        "@id": "https://tailref.github.io/de/3d-pose/#primaryimage"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Emre Melik Nameli",
+        "url": "https://roxsmb.github.io",
+        "sameAs": [
+          "https://github.com/Roxsmb",
+          "https://roxsmb.itch.io"
+        ]
+      },
+      "publisher": {
+        "@id": "https://tailref.github.io/de/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://tailref.github.io/de/3d-pose/#page"
+      },
+      "isPartOf": {
+        "@id": "https://tailref.github.io/de/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/de/#app"
+      },
+      "articleSection": "Anleitungen",
+      "hasPart": {
+        "@id": "https://tailref.github.io/de/3d-pose/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/de/3d-pose/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-3d/og-3d.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "Eine posierte Schaufensterpuppe im 3D-Raum von TailRef Studio",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/de/3d-pose/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TailRef Studio",
+          "item": "https://tailref.github.io/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3D-Posen-Anleitung",
+          "item": "https://tailref.github.io/de/3d-pose/"
+        }
+      ],
+      "inLanguage": "de"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/de/3d-pose/#howto",
+      "name": "Eine Figur posieren und an das Board in TailRef Studio senden",
+      "description": "Fünf Schritte, die Sie von einem leeren 3D-Raum zu einem inszenierten Bild auf dem Referenzbrett bringen.",
+      "inLanguage": "de",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Schalten Sie die Kreise ein.",
+          "text": "In der POSE-Karte schalten Sie Bedienelemente ein. Ein Greifkreis erscheint an jedem Hauptgelenk: Schultern, Ellbogen, Knie, Knöchel."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Ziehen Sie einen Kreis.",
+          "text": "Das Gelenk dreht sich, wie Sie ziehen. Halten Sie Ctrl für feinere Bewegungen. Ctrl+Z macht einen Schritt zurück."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Orbitieren Sie die Ansicht, nicht das Modell.",
+          "text": "Alt+ziehen dreht die Kamera. Alt+Mittelklick ziehen verschiebt; das Rad zoomt. Drücken Sie F, wenn Sie die Figur verlieren, 0, um alles anzupassen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Speichern Sie, was Ihnen gefällt.",
+          "text": "Im SPEICHERN geben Sie einen Namen ein und drücken Speichern. Drücken Sie später Laden auf einer gespeicherten Zeile, und beide Figuren kehren zu dieser Pose zurück."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Senden Sie es an die Tafel.",
+          "text": "Öffnen Sie Capture (Ctrl+Shift+S), aktivieren Sie Vorschau-Rendering und dann Zur Tafel hinzufügen. Ctrl+Shift+Alt+S überspringt den Dialog und zeichnet direkt auf die Tafel auf."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/de/3d-pose/#faq",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Das Modell ist kaputt oder ein Gelenk ist irgendwo seltsam gesprungen. Was nun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drücken Sie Zurücksetzen auf der POSE-Karte. Es stellt beide Rigs in die Bind-Pose zurück und stellt zusammengedrückte Gelenkpositionen wieder her. Wenn die gesamte Szene falsch ist, öffnen Sie BILD → Erweitert → Alles zurücksetzen. Dadurch werden auch Kamera, Sichtbarkeit und Griffgröße zurückgesetzt, aber Ihre gespeicherten Posen bleiben erhalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Das Rig bewegt sich nicht, wenn ich ziehe.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Überprüfen Sie drei Dinge: Bedienelemente ist auf der POSE-Karte aktiviert, das Werkzeug ist Verschieben oder Drehen statt einer eingerasteten Achse, und die Figur, die Sie ziehen, ist die aktive in Charaktere. Klicken Sie zuerst auf einen Gelenkkreis; das Gizmo wird an diesem Gelenk befestigt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Die Kontrollkreise verschwanden.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schalten Sie Bedienelemente in der POSE-Karte wieder ein. Werkzeugansicht hat eine zweite Schaltfläche Steuerungen ausblenden, die dasselbe steuert; prüfen Sie also beide. Wenn das gesamte Rig ausgeblendet ist, verwenden Sie das Auge neben dem Namen des Charakters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Die Steuerung ist zu klein, um sie zu greifen.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Öffnen Sie Größen im linken Streifen und heben Sie Steuerung an, oder drücken Sie R im Viewport, um die Griffe von 150 auf 200, 250 und 300 zu erhöhen. Gizmo ist ein separater Schieberegler für den Achsengriff. Halten Sie Ctrl gedrückt, um eine feinere Bewegung zu erhalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Eine Einstellung aus diesem Leitfaden fehlt.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die meisten Karten sind eingeklappt: Klicken Sie auf den Kartentitel, um sie zu öffnen. Einige Zeilen erscheinen nur im Kontext. Ortho-Maßstab ersetzt Lens in Ortho, und Positionsfelder erscheinen nur für das Wurzelgelenk. Die Karte mit dem Namen Bild enthält die Lichter, keine Bilddatei."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Es bewegt sich überhaupt nichts, nicht einmal die Kamera.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drücken Sie Ctrl+3 oder klicken Sie auf 3D-Pose in der oberen Modusleiste, um sicherzustellen, dass der 3D-Raum aktiv ist. Schließen Sie den Aufnahme-Dialog mit Esc, falls er geöffnet ist. Drücken Sie dann F, um das Rig zu fokussieren; wenn es immer noch verloren ist, passt 0 die gesamte Szene an."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Die Figur ist verschwunden.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Öffnen Sie Charaktere und überprüfen Sie das Auge neben Mädchen oder Junge; ein geschlossenes Auge bedeutet, dass diese Figur ausgeblendet ist. Drücken Sie F, um das aktive Rig zurück in die Mitte zu bringen, oder 0, um jede Figur anzupassen. Eine Größe von 0,2× kann eine Figur ebenfalls zunächst verloren wirken lassen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Die Pose ist ein Durcheinander und ich möchte zum Anfang zurück.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drücken Sie Zurücksetzen in der POSE-Karte, um beide Figuren in die Bind-Pose zurückzusetzen. T-Pose und A-Pose setzen nur die Arme zurück. Strg+Z geht schrittweise durch die Pose-Historie zurück, und Alles zurücksetzen behält die gespeicherte Pose-Bibliothek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Das 3D-Panel wurde geschlossen und ich kann es nicht finden.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Klicken Sie in der oberen Modusleiste auf 3D-Pose oder drücken Sie Strg+3. Die In-App-Hilfe sagt noch immer „3D anklicken“; die Schaltfläche selbst heißt 3D-Pose. Die Tafel und die Zeichenräume bleiben an ihrem Platz."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<aside class="support-band" data-support-strip="" aria-label="Unterstütze TailRef">
+  <div class="wrap support-band-inner">
+    <span class="support-band-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+    </span>
+    <p class="support-band-copy"><strong>TailRef ist für alle kostenlos.</strong><span>Kein Abo, keine Werbung. Wenn es Ihnen bei der Arbeit hilft, können Sie die Entwicklung unterstützen.</span></p>
+    <a class="support-band-cta" href="/support/" data-track="support/band">Projekt unterstützen <span class="support-band-arrow" aria-hidden="true">→</span></a>
+    <button class="support-band-close" type="button" data-support-close="">Später erinnern</button>
+  </div>
+</aside>
+
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/de/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="Menü" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Haupt">
+      <a href="/de/3d-pose/" aria-current="page">3D-Pose</a>
+      <a href="/de/reference-board/">Referenz</a>
+      <a href="/de/drawing/">Zeichnen</a>
+      <a href="/de/#download">Herunterladen</a>
+    </nav>
+
+    <div class="head-actions">
+      <details class="lang-switch">
+        <summary aria-label="Sprache: Deutsch"><span class="lang-code" aria-hidden="true">DE</span></summary>
+        <div class="lang-menu"><a data-lang="en" lang="en" hreflang="en" href="/3d-pose/">English</a><a data-lang="tr" lang="tr" hreflang="tr" href="/tr/3d-pose/">Türkçe</a><a aria-current="true" data-lang="de" lang="de" hreflang="de" href="/de/3d-pose/">Deutsch</a><a data-lang="es" lang="es" hreflang="es" href="/es/3d-pose/">Español</a><a data-lang="fr" lang="fr" hreflang="fr" href="/fr/3d-pose/">Français</a><a data-lang="ja" lang="ja" hreflang="ja" href="/ja/3d-pose/">日本語</a><a data-lang="ko" lang="ko" hreflang="ko" href="/ko/3d-pose/">한국어</a><a data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/3d-pose/">Português (Brasil)</a><a data-lang="ru" lang="ru" hreflang="ru" href="/ru/3d-pose/">Русский</a><a data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN" href="/zh-cn/3d-pose/">简体中文</a></div>
+      </details>
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="Quellcode auf GitHub">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="head-link head-link-support" href="/support/" aria-label="Unterstütze TailRef">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h11v5.2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8.5Z" /><path d="M15 9.5h1.7a2.2 2.2 0 0 1 0 4.4H15" /><path d="M7.5 3.4v1.8M11 3v2.2" /></svg>
+        <span class="support-text">Unterstützung</span>
+      </a>
+      <a class="btn btn-sm head-download" href="/de/#download">Herunterladen</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="Brotkrumen">
+      <ol>
+        <li><a href="/de/">TailRef Studio</a></li>
+        <li><span aria-current="page">3D-Posen-Anleitung</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>Feldhandbuch 01</span><span>3D-Pose</span></p>
+        <h1 class="guide-title">Der 3D-Raum, <em>Panel für Panel.</em></h1>
+        <p class="guide-lede">Zwei Mannequins, eine Kamera, drei Lichter und ein Stapel Karten, der die Einstellungen versteckt, die Sie benötigen. Diese Anleitung öffnet jedes einzelne von ihnen, einschließlich der Panels, die eingeklappt bleiben, bis Sie wissen, dass sie existieren.</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">Beginnen Sie mit fünf Schritten</a>
+          <a class="link-arrow" href="#faq">Springen Sie zu den Korrekturen <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>12 Kapitel</span>
+          <span>Jedes Panel</span>
+          <span>Aktualisiert am 14. Dezember 2026</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Schönheits-Pass-Render vergrößern">
+            <img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" alt="Eine graue Schaufensterpuppe, aufgestellt mit einem angewinkelten Knie und entspannten Armen, von vorne links beleuchtet im 3D-Raum von TailRef Studio." fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no"> Abb. 01</span><span>Schönheitspass, direkt aus der App. Eine Figur, drei Lichter, nichts zusammengesetzt. </span> <span class="fig-hint"> Klicken Sie zum Vergrößern</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="Inhalt des Leitfadens">
+      <div class="rail-head"><b>Contents</b><span>12 Kapitel</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>Fünf Bewegungen, eine Pose</a></li>
+        <li><a href="#room"><span>02</span>Der Raum auf einen Blick</a></li>
+        <li><a href="#characters"><span>03</span>Zwei Figuren, eine Bühne</a></li>
+        <li><a href="#left-strip"><span>04</span>Der linke Streifen</a></li>
+        <li><a href="#camera"><span>05</span>Kamera und Ansichten</a></li>
+        <li><a href="#lights"><span>06</span>Das Lichtlabor</a></li>
+        <li><a href="#joint"><span>07</span>Ausgewähltes Gelenk</a></li>
+        <li><a href="#tool-view"><span>08</span>Werkzeugansicht</a></li>
+        <li><a href="#scene-parts"><span>09</span>Szenenteile</a></li>
+        <li><a href="#advanced"><span>10</span>Erweitert</a></li>
+        <li><a href="#capture"><span>11</span>Aufnahme-Pässe</a></li>
+        <li><a href="#saving"><span>12</span>Posen und Schlüssel</a></li>
+        <li><a href="#faq"><span>—</span>Wenn etwas kaputt geht</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/de/#download">Herunterladen <span aria-hidden="true">→</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>Inhalt · 12 Kapitel</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>Fünf Bewegungen, eine Pose</a></li>
+          <li><a href="#room"><b>02</b>Der Raum auf einen Blick</a></li>
+          <li><a href="#characters"><b>03</b>Zwei Figuren, eine Bühne</a></li>
+          <li><a href="#left-strip"><b>04</b>Der linke Streifen</a></li>
+          <li><a href="#camera"><b>05</b>Kamera und Ansichten</a></li>
+          <li><a href="#lights"><b>06</b>Das Lichtlabor</a></li>
+          <li><a href="#joint"><b>07</b>Ausgewähltes Gelenk</a></li>
+          <li><a href="#tool-view"><b>08</b>Werkzeugansicht</a></li>
+          <li><a href="#scene-parts"><b>09</b>Szenenteile</a></li>
+          <li><a href="#advanced"><b>10</b>Erweitert</a></li>
+          <li><a href="#capture"><b>11</b>Aufnahme-Pässe</a></li>
+          <li><a href="#saving"><b>12</b>Posen und Schlüssel</a></li>
+          <li><a href="#faq"><b>—</b>Wenn etwas kaputt geht</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> Erste Pose <em>· fünf Schritte</em></p>
+          <h2 id="start-h">Fünf Bewegungen und <em>Sie posieren.</em></h2>
+          <p class="chapter-lede">Hier braucht nichts zuerst eine Anleitung. Machen Sie diese fünf Dinge einmal und der Raum fühlt sich nicht mehr wie ein Cockpit an.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure chapter-figure--sticky">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Dialog „Wie benutzen“ vergrößern">
+                <img src="/assets/guide-3d/howto.webp" width="720" height="549" loading="lazy" decoding="async" alt="Der Dialog „Wie benutzen“ in TailRef Studio, der fünf Schritte zum Posieren einer Figur und zum Senden an das Board auflistet.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Abb. 02</span><span>Die In-App-Anleitungskarte. Sie befindet sich oben am linken Streifen.</span><span class="fig-hint">Zum Vergrößern klicken</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">Schalten Sie die Kreise ein.</b><p>In der POSE-Karte schalten Sie <b>Bedienelemente</b> ein. Ein Greifkreis erscheint an jedem Hauptgelenk: Schultern, Ellbogen, Knie, Knöchel.</p></div></li>
+              <li class="step"><div><b class="step-t">Ziehen Sie einen Kreis.</b><p>Das Gelenk dreht sich, wie Sie ziehen. Halten Sie <span class="kbd">Ctrl</span> für feinere Bewegungen. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> macht einen Schritt zurück.</p></div></li>
+              <li class="step"><div><b class="step-t">Orbitieren Sie die Ansicht, nicht das Modell.</b><p><span class="kbd">Alt</span>+ziehen dreht die Kamera. <span class="kbd">Alt</span>+Mittelklick ziehen verschiebt; das Rad zoomt. Drücken Sie <span class="kbd">F</span>, wenn Sie die Figur verlieren, <span class="kbd">0</span>, um alles anzupassen.</p></div></li>
+              <li class="step"><div><b class="step-t">Speichern Sie, was Ihnen gefällt.</b><p>Im SPEICHERN geben Sie einen Namen ein und drücken <b>Speichern</b>. Drücken Sie später <b>Laden</b> auf einer gespeicherten Zeile, und beide Figuren kehren zu dieser Pose zurück.</p></div></li>
+              <li class="step"><div><b class="step-t">Senden Sie es an die Tafel.</b><p>Öffnen Sie <b>Capture</b> (<span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span>), aktivieren Sie <b>Vorschau-Rendering</b> und dann <b>Zur Tafel hinzufügen</b>. <span class="kbd"> Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> überspringt den Dialog und zeichnet direkt auf die Tafel auf.</p></div></li>
+            </ol>
+            <p class="guide-note"><b> Blender Hände? </b> Einstellungen → 3D-Pose schaltet das Kameraschema auf Mittelumlauf, Shift+Mittelschwenk und Ctrl+Mittelzoom. Das Standardschema bleibt Alt+linker Orbit.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> Der Arbeitsbereich</p>
+          <h2 id="room-h">Drei Zonen, <em>ein Zimmer. </em></h2>
+          <p class="chapter-lede">Der 3D-Raum ist ein Viewport mit zwei Arbeitsstapeln. Alles, was Sie berühren, befindet sich an einem von drei Orten.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Den gesamten 3D-Arbeitsbereich vergrößern">
+              <img src="/assets/guide-3d/hero.webp" width="2400" height="1500" loading="lazy" decoding="async" alt="Der vollständige TailRef Studio 3D-Arbeitsbereich: der linke Steuerstreifen, eine zentrierte Schaufensterpuppe im Ansichtsfenster und der rechte Stapel mit Bild-, Kamera- und Pose-Karten.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no"> Abb. 03</span><span>Der ganze Raum mit einer Figur, seinen Gelenkkreisen und dem rechten Stapel offen. Linker Streifen links, Bühne in der Mitte, Karten rechts. </span> <span class="fig-hint"> Klicken Sie zum Vergrößern</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Linker Streifen</h3>
+            <p>Wie man verwendet, Pose, Größen, Werkzeuge, Speichern und Hintergrund. Hier stellen Sie die Pose ein, ändern die Größe, speichern und erfassen.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Die Bühne</h3>
+            <p>Der Ansichtsbereich. Ziehen Sie einen Kreis, um die Pose anzupassen, Alt+Ziehen zum Rotieren. Die kleinen Symbole oben zeigen Kamera und Status an.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>Rechter Stapel</h3>
+            <p>Kamera, Bild und Pose. Szenenteile und Erweitert sind im Bild-Bereich unter den Lichtreglern verborgen.</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Jede Karte klappt zusammen.</b> Klicken Sie auf die Titelzeile, um sie zu öffnen oder zu schließen. Eine geschlossene Karte ist kein fehlendes Feature.</li>
+          <li><b>Die obere Modusleiste ist der Weg zurück.</b> Klicken Sie auf <b>3D-Pose</b> oder drücken Sie <span class="kbd">Strg</span>+<span class="kbd">3</span>. Die In-App-Hilfe sagt noch „3D“; die Schaltfläche zeigt „3D Pose“.</li>
+          <li><b>Zwei Ansichtssteuerungen sind getrennt.</b> Der Kopfbereich des Viewports enthält den Präsentationsmodus (<span class="kbd">Esc</span> beendet), Maximieren, Vollbild (<span class="kbd">Shift</span>+<span class="kbd">F</span>) und Schließen. Das Panel zu schließen ist sicher; <b>3D-Pose</b> oder <span class="kbd">Strg</span>+<span class="kbd">3</span> bringt es zurück.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="characters" aria-labelledby="characters-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> Charaktere</p>
+          <h2 id="characters-h">Zwei Figuren, <em>eine Bühne.</em></h2>
+          <p class="chapter-lede">Mädchen und Junge sind getrennte Rigs in derselben Szene. Es ist jeweils nur eines aktiv; beide bleiben sichtbar, bis man eines ausblendet.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Vergrößern Sie die Charakterkarte">
+                <img src="/assets/guide-3d/characters.webp" width="560" height="923" loading="lazy" decoding="async" alt="Die Charakterkarte listet Mädchen und Junge auf, jeweils mit einem Augen-Button und einem Größenschieberegler.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no"> Abb. 04</span><span>Charaktere. Der Name wählt ein Rig aus; das Auge verbirgt es; der Schieberegler legt seine Größe fest. </span> <span class="fig-hint"> Klicken Sie zum Vergrößern</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b> Der Name wird ausgewählt. </b> Klicken Sie auf Girl oder Boy und die Posing-Steuerungen werden an dieses Rig angeschlossen. Der aktive Name wird hervorgehoben.</li>
+              <li><b> Das Auge versteckt sich. </b> Es zeigt oder verbirgt diese Figur, ohne zu ändern, welches Rig aktiv ist. Die Notiz unter der Liste sagt, dass der Name die Sicht umschaltet; in der Praxis erfüllt das Auge diese Aufgabe.</li>
+              <li><b> Die Größe gilt pro Figur. </b> Jeder Schieberegler liegt von 0,2× bis 5×. Verwenden Sie ihn, um ein Kind neben einen Erwachsenen oder einen Riesen neben einen Helden zu stellen.</li>
+              <li><b> Das Speichern wird geteilt. </b> Ein Speicherstand schreibt beide Figuren zusammen. Das Laden dieser Pose stellt beide wieder her, sodass Sie nicht versehentlich nur eine Hälfte speichern können.</li>
+            </ul>
+            <p class="guide-note"><b> Basispose:</b> T-Pose und A-Pose setzen die Startarme vor der Pose. T-Pose öffnet die Arme vollständig horizontal; A-Pose senkt sie etwa 45°. Gespeicherte Posen werden auf die Basis gelegt.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="left-strip" aria-labelledby="left-strip-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> Linke Leiste</p>
+          <h2 id="left-strip-h">Die linke Leiste, <em>von oben nach unten.</em></h2>
+          <p class="chapter-lede">Dies ist das Pose-Cockpit: sechs Karten in einer Spalte, keine versteckten Menüs. Hier ist, was jede einzelne ändert.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--panel">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Vergrößern Sie den vollständigen linken Streifen">
+                <img src="/assets/guide-3d/strip.webp" width="500" height="2255" loading="lazy" decoding="async" alt="Der komplette linke Streifen in TailRef Studio: Anleitung, Pose, Größen, Werkzeuge, Speichern und Hintergrundkarten.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Abb. 05</span><span>Die linke Leiste in Reihenfolge: Verwendung, Pose, Größen, Werkzeuge, Speichern, Hintergrund. Eine hohe Platte ist leichter vergrößert zu lesen.</span><span class="fig-hint">Zum Vergrößern anklicken</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Verwendung</dt>
+                <dd>Öffnet die Fünf-Schritt-Karte aus dem Schnellstart erneut. Es ist eine Erinnerung, kein Zurücksetzen; das Drücken ändert nichts an der Szene.</dd>
+              </div>
+              <div>
+                <dt>Pose</dt>
+                <dd><b>Zurücksetzen</b> setzt beide Rigs in die Bindpose zurück und stellt zusammengedrückte Gelenkpositionen wieder her. <b>Bedienelemente</b> zeigt die Gelenkkreise an oder blendet sie aus.</dd>
+              </div>
+              <div>
+                <dt>Größen</dt>
+                <dd><b>Steuerung</b> ist der Gelenkkreis (5–300, Standard 150). <b>Gizmo</b> ist der Achsgriff (20–100). <b>Lineart</b> ist die Konturstärke (2–300).</dd>
+              </div>
+              <div>
+                <dt>WERKZEUGE</dt>
+                <dd><b>W</b> bewegen, <b>E</b> drehen, <b>R</b> Griffe vergrößern. <b>Fokus</b> ist F; <b>Capture</b> ist Strg+Shift+S. <b>Lokal</b> verwendet die eigenen Achsen des Gelenks; <b>Global</b> verwendet die Szenenachsen.</dd>
+              </div>
+              <div>
+                <dt>Speichern</dt>
+                <dd>Geben Sie einen Namen ein, dann <b>Speichern</b>. Die Suche filtert die Bibliothek; jede gespeicherte Zeile enthält ein Vorschaubild sowie <b>Laden</b>- und Löschkontrollen.</dd>
+              </div>
+              <div>
+                <dt>Hintergrundkulisse</dt>
+                <dd><b>Verlauf</b>, <b>Flächige Farbe</b>, <b>Transparent</b> oder <b>HDRI</b>. Laden Sie eine .hdr-Datei, legen Sie dann Rotation, Unschärfe und Stärke fest; <b>Entfernen</b> löscht es. <b>Bodenraster</b> schaltet den Boden um.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>Die rechte Stapel-Posekarte</b> wiederholt Rückgängig und Wiederholen und enthält Ausgewähltes Gelenk, Charaktere, T-Pose/A-Pose und die Library-Export/Import-Schaltflächen. Der linke Streifen ist die Schnellaktionsspalte.</p>
+
+            <ul class="takeaways">
+              <li><b>Steuerung und Gizmo haben unterschiedliche Größen.</b> Die Steuerung ist der Kreis, den Sie greifen; das Gizmo ist der Achsgriff. Wenn eines winzig ist, kann das andere dennoch in Ordnung sein.</li>
+              <li><b>R setzt die Griffe zurück</b> 150 → 200 → 250 → 300 → 150. Verwenden Sie den Größen-Schieberegler, wenn Sie einen genauen Wert möchten.</li>
+              <li><b>Zwei Zurücksetzungen, zwei Aufgaben.</b> Zurücksetzen in Pose behält Kamera, Sichtbarkeit und gespeicherte Bibliothek. Alles in Erweitert zurücksetzen bringt auch diese auf den Werkszustand.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="camera" aria-labelledby="camera-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> Kamera</p>
+          <h2 id="camera-h">Kamera, Objektiv, <em>drei Ansichten.</em></h2>
+          <p class="chapter-lede">Drehen Sie die Kamera, um sich umzuschauen; die Figur bleibt dort, wo Sie sie posiert haben. Die Kamerakarte ist der Unterschied zwischen Schnappschuss und Aufnahme.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Vergrößern Sie die Kamerakarte">
+                <img src="/assets/guide-3d/camera.webp" width="560" height="724" loading="lazy" decoding="async" alt="Die Kamerakarte mit Persp- und Ortho-Buttons, einem 38-mm-Objektivschieberegler, Front-, Seiten-, Ober- und Alles anpassen-Buttons sowie einem Kompositionsleitfaden-Menü.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no"> Abb. 06</span><span>Kamera in Persp. Ortho ersetzt den Linsenschieber durch die Ortho-Skala. </span> <span class="fig-hint"> Klicken Sie zum Vergrößern</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b> Persp oder Ortho. </b> Perspektive gibt Tiefe; Ortho bietet eine parallele, technische Sichtweise für Profile, Pläne und Umdrehungen. Die Ortho-Skala legt die Breite dieser Ansicht fest.</li>
+              <li><b> Das Objektiv misst 14–400 mm. </b> 24–35 mm ist breit und dramatisch, 50 mm ist natürlich, 85 mm+ komprimiert Details, 400 mm ist ein straffer Zuschnitt.</li>
+              <li><b>Vorne, Seite und Oben richten die Kamera aus.</b> <span class="kbd">Numpad 1</span>, <span class="kbd">3</span> und <span class="kbd">7</span> tun dasselbe; halten Sie <span class="kbd">Ctrl</span> für die gegenüberliegende Seite gedrückt. <span class="kbd">0</span> oder Alles einpassen rahmt jede Figur ein.</li>
+              <li><b>Kompositionshilfslinien</b> überlagert Drittelregel, Goldener Schnitt oder ein Mittelkreuz. Es ist eine Kompositionshilfe; aktivieren Sie <b>Hilfslinien einbeziehen</b> in Capture, wenn Sie es im Bild haben möchten.</li>
+              <li><b> Navigation:</b> <span class="kbd">Alt</span>+Ziehbahn, <span class="kbd">Alt</span>+Mittelschleife, Radzoom. Perspective ↔ Ortho ist <span class="kbd">5</span> oder <span class="kbd">Numpad 5</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="lights" aria-labelledby="lights-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> Lichter</p>
+          <h2 id="lights-h">Die IMAGE-Karte ist <em>ein Lichtlabor.</em></h2>
+          <p class="chapter-lede">IMAGE lädt kein Bild. Sie enthält die drei Lichter, die Belichtung und die Linienzeichnung für das Rendern.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Vergrößern Sie die Bildlichtkarte">
+                <img src="/assets/guide-3d/image.webp" width="560" height="1600" loading="lazy" decoding="async" alt="Die BILD-Karte mit Key-, Fill- und Rim-Light-Buttons, Intensität, Wärme, Richtung, Höhe, Schatten, Tonwertabgleich, Belichtung, Kontrast und Linienzeichnung.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Abb. 07</span><span>IMAGE ist die Beleuchtungs- und Abstufungskarte, kein Bildlader. Eine hohe Platte ist vergrößert leichter zu lesen.</span><span class="fig-hint">Zum Vergrößern klicken</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Wählen Sie ein Licht und bearbeiten Sie es dann.</b> Key ist das Hauptlicht, Fill hebt die Schattenseite, Rim zeichnet die Hinterkante. Jeder Schieberegler unten gilt für das ausgewählte Licht.</li>
+              <li><b>Intensität, Wärme und Ausrichtung.</b> Die Wärme liegt zwischen 2000–12000 K, von Kerzenrot bis Eisblau. Die horizontale Richtung bewegt das Licht um die Figur; Höhe kippt es vom Horizont gerade nach oben.</li>
+              <li><b>Schatten und Bodenschatten.</b> Schatten schaltet den Schattenwurf des Hauptlichts um. Bodenschatten legt die weiche Kontaktfläche unter der Figur fest.</li>
+              <li><b>Tonwertkorrektur, Belichtung, Kontrast.</b> Diese beeinflussen den Viewport und den Beauty-Pass. ACES Filmic ist cineastisch; AgX ist weicher; Linear und Aus sind technische Ansichten.</li>
+              <li><b>Lineart</b> zeichnet die Tintenumrandung über das 3D für jede Figur auf einmal. Es ist Teil des Beauty-Renders, kein separater Pass.</li>
+            </ul>
+            <p class="guide-note"><b>Hier verstecken sich zwei Karten.</b> Szenenteile und Erweitert befinden sich unter diesen Reglern, innerhalb von IMAGE. Sie haben keine eigenen Karten im rechten Stapel.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="joint" aria-labelledby="joint-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> Ausgewähltes Gelenk</p>
+          <h2 id="joint-h">Die zusammengeklappte Karte, die <em>Ihnen alles sagt.</em></h2>
+          <p class="chapter-lede">Ausgewähltes Gelenk bleibt still, bis Sie auf einen Gelenkkreis klicken. Dann wird der Knochen benannt und genaue Zahlen angezeigt.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Vergrößern Sie die ausgewählte Gelenkkarte">
+                <img src="/assets/guide-3d/selected-joint.webp" width="560" height="878" loading="lazy" decoding="async" alt="Die ausgewählte Gelenkkarte zeigt Becken, Rotationsfelder bei 12, -8 und 0 Grad, Positionsfelder bei null und Spiegel-Buttons.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Abb. 08</span><span>Becken befestigt. Die Rotation wird in Grad angezeigt; die Position erscheint für das Wurzelgelenk.</span><span class="fig-hint">Zum Vergrößern klicken</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Zuerst auf einen Kreis klicken.</b> Die Karte füllt sich mit dem Namen des Knochens und seiner lokalen Rotation auf X, Y und Z. Bis dahin steht dort „Gelenk auswählen“.</li>
+              <li><b>Zahlen sind absolut.</b> Geben Sie einen Wert ein, um das Gelenk genau einzustellen; der Ansichtsbereich wird bei Eingabe aktualisiert. Ziehen ist relativ, die Felder sind also der präzise Weg.</li>
+              <li><b>Position gilt nur für die Wurzel.</b> Pos X/Y/Z erscheint, wenn der Wurzelknochen befestigt ist, sodass Sie die gesamte Figur verschieben können. Andere Gelenke drehen sich, sie rutschen nicht.</li>
+              <li><b>Dieses Gelenk zurücksetzen</b> setzt nur diesen Knochen zurück. <b>L → R</b>, <b>R → L</b> und <b>Seiten tauschen</b> spiegeln die gesamte Pose, nicht nur das ausgewählte Gelenk.</li>
+              <li><b> Nichts Verbundenes? </b> Drücken Sie <span class="kbd">Q</span>, um das Gizmo abzukoppeln, und klicken Sie dann auf einen Kreis, um es erneut anzuhängen. <span class="kbd"> Ctrl</span>+<span class="kbd">Z</span> und <span class="kbd">Ctrl</span>+<span class="kbd">Y</span> Korrekturen rückgängig und wiederholen.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tool-view" aria-labelledby="tool-view-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> Werkzeugansicht</p>
+          <h2 id="tool-view-h">Werkzeugansicht: <em>das Rig unter der Haut. </em></h2>
+          <p class="chapter-lede">Eine Diagnosekarte, wenn Griffe, Knochen oder Knacken im Weg sind. Sie ist in Pose gefaltet.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Vergrößern Sie die Werkzeugansichtskarte">
+                <img src="/assets/guide-3d/tool-view.webp" width="560" height="1238" loading="lazy" decoding="async" alt="Die Werkzeugansicht-Karte mit Rig anzeigen, Steuerungen ausblenden, Alle Knochen, Gizmo-Achsen, Feine und Freie Empfindlichkeit und Rastereinstellungen.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no"> Abb. 09</span><span>Toolansicht, geöffnet. Der Skelettkäfig und die Schnappsteuerung sind hier zu sehen. </span> <span class="fig-hint"> Klicken Sie zum Vergrößern</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Rig einblenden</b> zeichnet den Skelettkäfig in Grün. <b>Alle Knochen</b> wechselt von den Hauptgelenken zu jedem Knochen und Finger.</li>
+              <li><b>Steuerungen ausblenden</b> ist derselbe Schalter wie Steuerungen in Pose. Wenn Sie nichts greifen können, überprüfen Sie beide Karten.</li>
+              <li><b>Die Gizmo-Taste wechselt zwischen Drehen und Bewegen.</b> <span class="kbd">W</span> und <span class="kbd">E</span> springen direkt zu diesen Werkzeugen; <span class="kbd">R</span> vergrößert die Griffe.</li>
+              <li><b>Eine Achse nach der anderen.</b> <span class="kbd">X</span>, <span class="kbd">Y</span> und <span class="kbd">Z</span> sperren das Gizmo; XYZ entsperrt es. <span class="kbd">A</span> setzt alle Achsen zurück, <span class="kbd">Q</span> löst das Gizmo.</li>
+              <li><b>Fein, Frei und Einrasten.</b> Strg und Shift ändern die Empfindlichkeit beim Ziehen. Einrasten sperrt auf Winkelraster (15°) und Gitternetzraster (0,1); beide Werte sind bearbeitbar.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="scene-parts" aria-labelledby="scene-parts-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> Szenenteile</p>
+          <h2 id="scene-parts-h">Szenenteile: <em>was tatsächlich vorhanden ist.</em></h2>
+          <p class="chapter-lede">Eine Liste jeder Mesh-Gruppe in der Szene, jede mit einem Auge und einer Isolierungstaste.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Die Szenenteile-Karte vergrößern">
+                <img src="/assets/guide-3d/scene-parts.webp" width="560" height="500" loading="lazy" decoding="async" alt="Die Szenenteile-Karte zeigt eine einzelne Group33585-Zeile mit einem Augen-Button und einem Isolieren-Button.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no"> Abb. 10</span><span>Szenenteile. Rohe Mesh-Namen werden bei den Standardpuppen erwartet. </span> <span class="fig-hint"> Klicken Sie zum Vergrößern</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b> Rohnamen sind normal. </b> Die Standard-Girl und Boy importieren jeweils als eine Mesh-Gruppe, sodass die Liste einen Namen wie <code>Group33585</code> anzeigen kann. Das ist kein defekter Import.</li>
+              <li><b> Das Auge versteckt sich; Rahmen isoliert. </b> Das Auge entfernt einen Teil aus der Szene. Das Bild zeigt nur diesen Teil; <span class="kbd"> Esc</span> oder <b>Sichtbarkeit rückgängig</b> bringt alles zurück.</li>
+              <li><b> Die Liste folgt dem aktiven Zeichen. </b> Wenn die Zeilen wie die falsche Abbildung aussehen, wählen Sie zuerst den richtigen Namen unter Zeichen aus.</li>
+              <li><b> Hintergründe sind hier nicht. </b> Verlauf, flache Farbe, transparent und HDRI live in Backdrop, im linken Streifen.</li>
+            </ul>
+            <p class="guide-note"><b>Warum nur eine Reihe?</b> Jede Standard-Figur ist ein einzelnes geskinntes Mesh, nicht ein Satz von getrennten Gliedmaßen. Szenenteile werden nützlicher mit importierten Mehrteilszenen.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="advanced" aria-labelledby="advanced-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> Fortgeschritten</p>
+          <h2 id="advanced-h">Fortgeschritten, ohne <em>das Rätselraten.</em></h2>
+          <p class="chapter-lede">Schattenqualität, Vignette, Tiefenschärfe, Umgebungsbeleuchtung und eine sehr nützliche Reset-Taste. Eingeklappt unter BILD.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Die Erweitert-Karte vergrößern">
+                <img src="/assets/guide-3d/advanced.webp" width="560" height="1432" loading="lazy" decoding="async" alt="Die Erweitert-Karte mit Schattenkarte, Vignette, Tiefenschärfenkontrollen, SSAO, Qualität und Alles zurücksetzen.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Abb. 11</span><span>Fortgeschritten. Tiefenschärfe und SSAO sind ausgeschaltet; Alles zurücksetzen befindet sich am unteren Ende.</span><span class="fig-hint">Zum Vergrößern anklicken</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Schattenkarte</b> legt die Schattenauflösung fest: Niedrig 1024, Mittel 2048, Hoch 4096. Hoch ist die Standardeinstellung und am saubersten; niedriger ist schneller.</li>
+              <li><b>Vignette</b> verdunkelt die Rahmenkanten. <b>Schärfentiefe</b> fügt Unschärfe hinzu; Fokus ist die Entfernung, Blende läuft von f/1.4–f/22, und Fokus auf Ziel wird auf das Kameraziel gesperrt.</li>
+              <li><b>SSAO</b> fügt Kontaktabschattung in Falten hinzu. <b>Qualität</b> legt die Ansicht und die Aufnahme-Kosten fest.</li>
+              <li><b>Alles zurücksetzen</b> setzt Rigs, Verlauf, Sichtbarkeit von Teilen, versteckte Figuren, Griffgröße und Kamerarahmung auf den Werkszustand zurück. Die Bibliothek der gespeicherten Posen bleibt erhalten.</li>
+              <li><b>Sanfte Aufnahme?</b> Überprüfen Sie Schärfentiefe und Qualität, bevor Sie dem Exporter die Schuld geben. Beides verändert, was die Kamera rendert.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="capture" aria-labelledby="capture-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Aufnahme</p>
+          <h2 id="capture-h">Fünf Durchgänge, <em>ein Klick je Durchgang.</em></h2>
+          <p class="chapter-lede">Capture schreibt PNGs. Wählen Sie, was Sie benötigen, überprüfen Sie die Vorschau und senden Sie es dann an die Tafel oder direkt auf die Festplatte.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Den Dialog zur Bildaufnahme vergrößern">
+              <img src="/assets/guide-3d/capture-dialog.webp" width="800" height="901" loading="lazy" decoding="async" alt="Der Dialog zur Bildaufnahme mit 1x, 2x, 4x, 4K und 8K Auflösung, einer gerenderten Vorschau, Hintergrund- und Schichten-Buttons sowie Kopieren, Zum Board hinzufügen und Auf Platte speichern Aktionen.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Abb. 12</span><span>Der Capture-Dialog: fünf Durchläufe, drei Hintergründe, drei Ziele.</span><span class="fig-hint">Zum Vergrößern klicken</span></figcaption>
+        </figure>
+
+        <div class="pass-strip">
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Den Beauty-Pass vergrößern"><img src="/assets/guide-3d/render-beauty.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Beauty-Pass: eine vollständig schattierte Schaufensterpuppe mit Licht, Schatten, Umriss und einem Farbverlauf-Hintergrund."></button></div>
+            <figcaption><span class="fig-no">Abb. 13</span>Beauty · Endrahmen</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Den Alpha-Pass vergrößern"><img src="/assets/guide-3d/pass-alpha.webp" width="720" height="450" loading="lazy" decoding="async" alt="Alpha-Pass: eine vollständig schwarze Silhouette der posierten Schaufensterpuppe auf weißem Hintergrund."></button></div>
+            <figcaption><span class="fig-no">Abb. 14</span>Alpha · Silhouette</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Den Tiefen-Pass vergrößern"><img src="/assets/guide-3d/pass-depth.webp" width="720" height="450" loading="lazy" decoding="async" alt="Tiefenpass: die Schaufensterpuppe in Graustufen, heller in der Nähe der Kamera."></button></div>
+            <figcaption><span class="fig-no">Abb. 15</span>Tiefe · 8-Bit-Grau</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Normalpass vergrößern"><img src="/assets/guide-3d/pass-normal.webp" width="720" height="450" loading="lazy" decoding="async" alt="Normalpass: die Schaufensterpuppe in magenta, blauen und grünen Oberflächennormalen."></button></div>
+            <figcaption><span class="fig-no">Abb. 16</span>Normal · Oberflächenfarben</figcaption>
+          </figure>
+          <figure>
+            <div class="plate-frame"><button class="plate-open" type="button" aria-label="Drahtgitterpass vergrößern"><img src="/assets/guide-3d/pass-wireframe.webp" width="720" height="450" loading="lazy" decoding="async" alt="Drahtgitterpass: die Schaufensterpuppe als cyanfarbene Dreiecks-Kanten auf Schwarz."></button></div>
+            <figcaption><span class="fig-no"> Abb. 17</span>Draht · Dreieckkanten</figcaption>
+          </figure>
+        </div>
+
+        <ul class="takeaways">
+          <li><b> Auflösung. </b> 1×, 2×, 4×, 4K oder 8K; 2× ist der Standard. Die Infozeile zeigt die endgültige Pixelgröße an. Die Ausgabe ist PNG.</li>
+          <li><b> Bestanden. </b> Schönheit (final), Alpha (schwarze Silhouette), Tiefe (8-Bit-Grau), Normal (Oberflächenfarben) und Draht (Drahtrahmen). Wählen Sie mehrere aus, um ein Set zu exportieren; mindestens ein Durchlauf muss aktiviert bleiben.</li>
+          <li><b> Hintergrund. </b> Szene, transparent oder weiß. Mit ausgewähltem Alpha erscheint <b>Weißer Grund im Alpha-Durchgang</b>. <b>Hilfslinien einbeziehen</b> fügt das Kompositions-Overlay hinzu.</li>
+          <li><b> Zuerst Vorschau. </b> Das Vorschau-Render überprüft den Frame. Bild kopieren, auf die Karte hinzufügen oder auf die Festplatte senden, und es dort gesendet, wo Sie es benötigen.</li>
+          <li><b> Verknüpfungen. </b> <span class="kbd"> Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span> öffnet diesen Dialog. <span class="kbd"> Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span> erfasst direkt auf das Spielfeld. Die Tiefe ist 8-Bit, nicht 16-Bit.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="saving" aria-labelledby="saving-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> Speichern und Tasten</p>
+          <h2 id="saving-h">Behalte die Pose. <em>Behalte die Tasten.</em></h2>
+          <p class="chapter-lede">Eine gespeicherte Pose ist ein Miniaturbild, ein Name und beide Figuren. Die Bibliothek überlebt 'Alles zurücksetzen' und exportiert als JSON.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Speicherkarte vergrößern">
+                <img src="/assets/guide-3d/left-save.webp" width="560" height="625" loading="lazy" decoding="async" alt="Die Speicherkarte mit einem Feld für den Pose-Namen, einer Speicher-Schaltfläche, einem Suchfeld und der Meldung für eine leere Bibliothek.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Abb. 18</span><span>Die Speicherkarte, bevor eine Pose gespeichert wird. Gespeicherte Zeilen erscheinen unter dem Suchfeld.</span><span class="fig-hint">Zum Vergrößern klicken</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Name, dann Speichern.</b> Ein leerer Name erhält automatisch einen. Die Bibliothek speichert bis zu 20 Posen.</li>
+              <li><b>Laden stellt beide Figuren wieder her.</b> Jede Zeile enthält ein Miniaturbild; Löschen entfernt die Zeile. Gespeicherte Posen sind nicht an einen bestimmten Charakter gebunden.</li>
+              <li><b>Exportieren und Importieren</b> schreibt die gesamte Bibliothek in eine.json-Datei und liest sie wieder ein. Verwenden Sie sie als Backup oder um Posen auf einen anderen Rechner zu übertragen.</li>
+              <li><b>Alles zurücksetzen behält die Bibliothek.</b> Es setzt die Rigs und die Ansicht zurück, nicht Ihre gespeicherte Arbeit.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">W</span></td><td>Verschiebe-Gizmo</td></tr>
+              <tr><td><span class="kbd">E</span></td><td>Rotations-Gizmo</td></tr>
+              <tr><td><span class="kbd">R</span></td><td>Griffe vergrößern, 150 → 300 → 150</td></tr>
+              <tr><td><span class="kbd">Q</span></td><td>Gizmo vom Gelenk lösen</td></tr>
+              <tr><td><span class="kbd">X</span> <span class="kbd">Y</span> <span class="kbd">Z</span></td><td>Gizmo auf eine Achse beschränken</td></tr>
+              <tr><td><span class="kbd">A</span></td><td>Alle Achsen frei (XYZ)</td></tr>
+              <tr><td><span class="kbd">F</span></td><td>Fokussieren Sie das ausgewählte Rig</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">3D pose keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">NumPad 0</span></td><td>Die ganze Szene anpassen</td></tr>
+              <tr><td><span class="kbd">5</span> / <span class="kbd">Numpad 5</span></td><td>Perspektive ↔ Orthogonal</td></tr>
+              <tr><td><span class="kbd">Numpad 1</span> <span class="kbd">3</span> <span class="kbd">7</span></td><td>Vorne, Seite, Oben (Strg für gegenüberliegend)</td></tr>
+              <tr><td><span class="kbd">Strg</span>+<span class="kbd">Z</span> / <span class="kbd">Strg</span>+<span class="kbd">Y</span></td><td>Pose rückgängig machen / wiederherstellen</td></tr>
+              <tr><td><span class="kbd">Strg</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span></td><td>Dialog zum Erfassen öffnen</td></tr>
+              <tr><td><span class="kbd">Strg</span>+<span class="kbd">Shift</span>+<span class="kbd">Alt</span>+<span class="kbd">S</span></td><td>Direkt auf die Tafel erfassen</td></tr>
+              <tr><td><span class="kbd">Shift</span>+<span class="kbd">F</span> / <span class="kbd">Esc</span></td><td>Vollbild / Isolation rückgängig machen</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>Behebt</span> Die am häufigsten gestellten Fragen</p>
+          <h2 id="faq-h">Wenn etwas <em>keinen Sinn mehr macht.</em></h2>
+          <p>Neun Dinge, die die Leute zuerst fragen, beantwortet mit der Steuerung, die sie tatsächlich behebt. Jeder Pfad unten befindet sich in der App, nicht auf dieser Seite.</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Das Modell ist kaputt oder ein Gelenk ist irgendwo seltsam gesprungen. Was nun?</summary>
+            <div class="faq-a"><p>Drücken Sie <b>Zurücksetzen</b> auf der POSE-Karte. Es stellt beide Rigs in die Bind-Pose zurück und stellt zusammengedrückte Gelenkpositionen wieder her. Wenn die gesamte Szene falsch ist, öffnen Sie <b>BILD → Erweitert → Alles zurücksetzen</b>. Dadurch werden auch Kamera, Sichtbarkeit und Griffgröße zurückgesetzt, aber Ihre gespeicherten Posen bleiben erhalten.</p></div>
+          </details>
+
+          <details>
+            <summary>Das Rig bewegt sich nicht, wenn ich ziehe.</summary>
+            <div class="faq-a"><p>Überprüfen Sie drei Dinge: <b>Bedienelemente</b> ist auf der POSE-Karte aktiviert, das Werkzeug ist <b>Verschieben</b> oder <b>Drehen</b> statt einer eingerasteten Achse, und die Figur, die Sie ziehen, ist die aktive in <b>Charaktere</b>. Klicken Sie zuerst auf einen Gelenkkreis; das Gizmo wird an diesem Gelenk befestigt.</p></div>
+          </details>
+
+          <details>
+            <summary>Die Kontrollkreise verschwanden.</summary>
+            <div class="faq-a"><p>Schalten Sie <b>Bedienelemente</b> in der POSE-Karte wieder ein. <b>Werkzeugansicht</b> hat eine zweite Schaltfläche <b>Steuerungen ausblenden</b>, die dasselbe steuert; prüfen Sie also beide. Wenn das gesamte Rig ausgeblendet ist, verwenden Sie das Auge neben dem Namen des Charakters.</p></div>
+          </details>
+
+          <details>
+            <summary>Die Steuerung ist zu klein, um sie zu greifen.</summary>
+            <div class="faq-a"><p>Öffnen Sie <b>Größen</b> im linken Streifen und heben Sie <b>Steuerung</b> an, oder drücken Sie <span class="kbd">R</span> im Viewport, um die Griffe von 150 auf 200, 250 und 300 zu erhöhen. <b>Gizmo</b> ist ein separater Schieberegler für den Achsengriff. Halten Sie <span class="kbd">Ctrl</span> gedrückt, um eine feinere Bewegung zu erhalten.</p></div>
+          </details>
+
+          <details>
+            <summary>Eine Einstellung aus diesem Leitfaden fehlt.</summary>
+            <div class="faq-a"><p>Die meisten Karten sind eingeklappt: Klicken Sie auf den Kartentitel, um sie zu öffnen. Einige Zeilen erscheinen nur im Kontext. <b>Ortho-Maßstab</b> ersetzt Lens in Ortho, und Positionsfelder erscheinen nur für das Wurzelgelenk. Die Karte mit dem Namen <b>Bild</b> enthält die Lichter, keine Bilddatei.</p></div>
+          </details>
+
+          <details>
+            <summary>Es bewegt sich überhaupt nichts, nicht einmal die Kamera.</summary>
+            <div class="faq-a"><p>Drücken Sie <span class="kbd">Ctrl</span>+<span class="kbd">3</span> oder klicken Sie auf <b>3D-Pose</b> in der oberen Modusleiste, um sicherzustellen, dass der 3D-Raum aktiv ist. Schließen Sie den Aufnahme-Dialog mit <span class="kbd">Esc</span>, falls er geöffnet ist. Drücken Sie dann <span class="kbd">F</span>, um das Rig zu fokussieren; wenn es immer noch verloren ist, passt <span class="kbd">0</span> die gesamte Szene an.</p></div>
+          </details>
+
+          <details>
+            <summary>Die Figur ist verschwunden.</summary>
+            <div class="faq-a"><p>Öffnen Sie <b>Charaktere</b> und überprüfen Sie das Auge neben Mädchen oder Junge; ein geschlossenes Auge bedeutet, dass diese Figur ausgeblendet ist. Drücken Sie <span class="kbd">F</span>, um das aktive Rig zurück in die Mitte zu bringen, oder <span class="kbd">0</span>, um jede Figur anzupassen. Eine Größe von 0,2× kann eine Figur ebenfalls zunächst verloren wirken lassen.</p></div>
+          </details>
+
+          <details>
+            <summary>Die Pose ist ein Durcheinander und ich möchte zum Anfang zurück.</summary>
+            <div class="faq-a"><p>Drücken Sie <b>Zurücksetzen</b> in der POSE-Karte, um beide Figuren in die Bind-Pose zurückzusetzen. <b>T-Pose</b> und <b>A-Pose</b> setzen nur die Arme zurück. <span class="kbd">Strg</span>+<span class="kbd">Z</span> geht schrittweise durch die Pose-Historie zurück, und <b>Alles zurücksetzen</b> behält die gespeicherte Pose-Bibliothek.</p></div>
+          </details>
+
+          <details>
+            <summary>Das 3D-Panel wurde geschlossen und ich kann es nicht finden.</summary>
+            <div class="faq-a"><p>Klicken Sie in der oberen Modusleiste auf <b>3D-Pose</b> oder drücken Sie <span class="kbd">Strg</span>+<span class="kbd">3</span>. Die In-App-Hilfe sagt noch immer „3D anklicken“; die Schaltfläche selbst heißt 3D-Pose. Die Tafel und die Zeichenräume bleiben an ihrem Platz.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">Nebenan</p>
+        <h2 id="next-h">Jetzt legen Sie etwas <em>auf die Tafel.</em></h2>
+        <p>Der Referenzleitfaden behandelt die unendliche Leinwand, Bild- und Videoimporte, Gruppen, Farbpaletten, Notizen und das ArtStation-Panel, das alles speist.</p>
+        <a class="next-link" href="/de/reference-board/">Öffnen Sie den Referenzleitfaden <span aria-hidden="true">→</span></a>
+        <div class="next-alt">
+          <a href="/de/drawing/">Zeichenanleitung</a>
+          <a href="/de/3d-pose/">3D-Pose-Anleitung</a>
+          <a href="/de/#download">TailRef herunterladen</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Sammeln. Zeichnen. Posieren. Abspielen.</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/de/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>Ein kostenloser Open-Source-Arbeitsbereich für Künstler, die mit Referenzen arbeiten.</p>
+      <p class="foot-version">Version 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Fußzeile">
+      <div>
+        <h3>Software</h3>
+        <a href="/de/#download">Herunterladen</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Versionen</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Quellcode</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Probleme</a>
+      </div>
+      <div>
+        <h3>Community</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io-Seite</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Entwicklerblog</a>
+        <a href="/support/">Projekt unterstützen</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Portfolio</a>
+      </div>
+      <div>
+        <h3>Leitfäden</h3>
+        <a href="/de/3d-pose/">3D-Pose</a>
+        <a href="/de/reference-board/">Referenzboard</a>
+        <a href="/de/drawing/">Zeichnen</a>
+      </div>
+      <div>
+        <h3>Projekt</h3>
+        <a href="/news/">Neuigkeiten</a>
+        <a href="/de/#faq">FAQ</a>
+        <a href="/de/pureref-alternative.html">Vergleich mit PureRef</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">Lizenz</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Dokumentation</a>
+        <a href="/stats/">Statistiken</a>
+        <a href="/privacy.html">Datenschutz</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">TailRef ist nicht mit Adobe, Autodesk oder Pinterest verbunden.</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Vergrößerte Figur" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="Vergrößerte Figur schließen">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>
