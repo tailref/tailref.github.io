@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reference Board Guide — Every Panel in TailRef Studio</title>
+<meta name="description" content="A visual guide to TailRef Studio's reference board: unlimited image and video imports, six clips playing at once, selection properties, crop and colour, text notes, palettes, groups, ArtStation panels, export and recovery.">
+<link rel="canonical" href="https://tailref.github.io/reference-board/">
+<link href="https://tailref.github.io/reference-board/" hreflang="en" rel="alternate">
+<link href="https://tailref.github.io/reference-board/" hreflang="x-default" rel="alternate">
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio news" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="Reference Board Guide — Every Panel in TailRef Studio">
+<meta property="og:description" content="Every panel on the reference board: imports, selection, crop and colour, notes, video, palettes, groups, the four web panels, export and recovery.">
+<meta property="og:url" content="https://tailref.github.io/reference-board/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-ref/og-ref.jpg">
+<meta property="og:image:alt" content="A TailRef Studio reference board with four mannequin renders and the selection panel open">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Guides">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reference Board Guide — Every Panel in TailRef Studio">
+<meta name="twitter:description" content="A plain-language tour of the reference board: what every panel does, including the photo-click panel, the right-click menu and the four web panels.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-ref/og-ref.jpg">
+<meta name="twitter:image:alt" content="A TailRef Studio reference board with four mannequin renders">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-ref/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/reference-board/#page",
+      "url": "https://tailref.github.io/reference-board/",
+      "name": "Reference Board Guide — Every Panel in TailRef Studio",
+      "description": "A visual guide to the reference board in TailRef Studio: unlimited image and video imports, six clips playing at once, selection properties, the canvas menu, the image editor, text, video controls, palettes, groups, the four web panels, export, settings and recovery.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/reference-board/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/reference-board/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/reference-board/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/reference-board/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-ref/og-ref.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-ref/og-ref.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "A TailRef Studio reference board with four mannequin renders"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/reference-board/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tailref.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reference board guide",
+          "item": "https://tailref.github.io/reference-board/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/reference-board/#howto",
+      "name": "Collect references on a board in TailRef Studio",
+      "description": "Five moves that take you from a new board to an exported reference sheet.",
+      "inLanguage": "en",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Pick a board",
+          "text": "Use the tabs at the top, or press Ctrl+Shift+N for a new board. Double-click a tab to rename it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bring something in",
+          "text": "Press Image or Ctrl+O, drag files onto the canvas, or paste with Ctrl+V. Images and video both land as items."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Click the photo",
+          "text": "Selection Properties opens at the top. Opacity, Edit, Important, Palette, Arrange, Start Drawing, Group, Bind, Export, Copy, Delete and Lock live here."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Move or edit it",
+          "text": "Drag to move, pull a corner to scale, and use the round handle to rotate. Shift snaps rotation to 15 degrees. F frames the selection."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Export it",
+          "text": "Press Ctrl+E. Choose Whole Board, Selection Only or Visible Area, then PNG or JPEG, 1x or 2x. Esc closes the dialog."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/reference-board/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "My photo disappeared. Where did it go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press F to fit the board; it may be off-screen. If it is gone, open the trash at the bottom of the board and press Restore all before the retention time runs out. Empty trash deletes it for good. A closed board is different: its contents are deleted after the confirmation, so use Settings, Storage & Backup, Choose backup file or Revert to last healthy save."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I cannot move anything.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click an empty part of the board first to leave text editing, then click the item once. A padlock on the item means Lock is on; unlock it in Selection Properties. Space+drag and middle-drag move the view, not the item. Ctrl+Z undoes a move."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The controls are too small.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Settings, then Appearance, then UI scale. The choices are 85, 90, 95, 100, 110 and 125 percent; raise it to 110 or 125. This scales the whole interface, including panels. It is separate from board zoom, which the wheel and Ctrl+0 control."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A setting from this guide is missing.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selection Properties only appears when something is selected. Some rows are conditional: Arrange and Group need two or more items, Bind needs two images, and Selection Only needs a selection. In Export, the extra formats sit under More settings. The canvas menu scrolls; Delete is below Lock."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nothing moves, not even the board.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Close any open dialog with its close button or Esc; Export, Settings and the Image Editor all sit above the board. Click the canvas once so a text field is not focused, then try Space+drag. If the window still ignores you, press Ctrl+2 or click Reference in the top bar to re-enter the room."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The board tabs are gone.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tabs sit above the toolbar. If you closed a board, its items were deleted after the confirmation; there is no trash for a whole board. Check Settings, Storage & Backup for a backup, or Settings, Reference, Open archive if the board was archived by a clean start. A new tab is + or Ctrl+Shift+N; up to ten boards can stay open."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My video will not play.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the video with a double-click and read the player status. If it says the source is missing, press Relink and choose the file. If it is preparing, wait for the proxy progress bar, or press Try again. Only six videos can hold a player at once; opening a seventh stops the least recent one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Everything shifted and I want my view back.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press F to fit the selection, or the whole board when nothing is selected. 1 returns to 100 percent, Ctrl+0 resets the zoom, and Space+drag or middle-drag pans. Ctrl+Z undoes item moves and edits; Esc only clears the selection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The panel closed and I cannot find it.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Panels button at the top right reopens Pomodoro, YouTube Music, Pinterest and ArtStation. Selection Properties returns when you click an item; Settings is behind the Settings button in the same top bar; Export is Ctrl+E. The Reference room is still Ctrl+2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The export is empty or has the wrong crop.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check Scope first: Whole Board exports everything, Selection Only exports the selected items, and Visible Area exports only what is on screen. PNG keeps transparency; JPEG fills it. The item bar's Export is a different command: it writes the selected photo as a PNG with its crop, filter, drawing and rotation."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/3d-pose/">3D Pose</a>
+      <a href="/reference-board/" aria-current="page">Reference</a>
+      <a href="/drawing/">Drawing</a>
+      <a href="/#download">Download</a>
+    </nav>
+
+    <div class="head-actions">
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="Source code on GitHub">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="btn btn-sm head-download" href="/#download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">TailRef Studio</a></li>
+        <li><span aria-current="page">Reference board guide</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>Field guide 02</span><span>Reference</span></p>
+        <h1 class="guide-title">The board, <em>panel by panel.</em></h1>
+        <p class="guide-lede">An endless canvas for images, video, notes and colour. This guide opens every panel, including the ones that only appear after you click a photo or right-click the canvas.</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">Start with five steps</a>
+          <a class="link-arrow" href="#faq">Jump to the fixes <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>12 chapters</span>
+          <span>Every panel</span>
+          <span>Updated 14 December 2026</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Enlarge the reference board">
+            <img src="/assets/guide-ref/hero.webp" width="2400" height="1500" alt="Four greyscale mannequin renders from TailRef Studio's 3D room arranged on a dark reference board." fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no">Fig. 01</span><span>Pose study. Four captures from the 3D room, pinned on one board.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="Guide contents">
+      <div class="rail-head"><b>Contents</b><span>12 chapters</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>Five moves, one board</a></li>
+        <li><a href="#room"><span>02</span>The board at a glance</a></li>
+        <li><a href="#imports"><span>03</span>Bring anything in</a></li>
+        <li><a href="#selection"><span>04</span>Click a photo</a></li>
+        <li><a href="#canvas-menu"><span>05</span>The right-click menu</a></li>
+        <li><a href="#editor"><span>06</span>The image editor</a></li>
+        <li><a href="#text"><span>07</span>Text on the board</a></li>
+        <li><a href="#video"><span>08</span>Video, frame by frame</a></li>
+        <li><a href="#groups"><span>09</span>Groups, links, palettes</a></li>
+        <li><a href="#panels"><span>10</span>The panels dock</a></li>
+        <li><a href="#export"><span>11</span>Export</a></li>
+        <li><a href="#settings"><span>12</span>Settings and recovery</a></li>
+        <li><a href="#faq"><span>—</span>If something breaks</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/#download">Download <span aria-hidden="true">→</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>Contents · 12 chapters</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>Five moves, one board</a></li>
+          <li><a href="#room"><b>02</b>The board at a glance</a></li>
+          <li><a href="#imports"><b>03</b>Bring anything in</a></li>
+          <li><a href="#selection"><b>04</b>Click a photo</a></li>
+          <li><a href="#canvas-menu"><b>05</b>The right-click menu</a></li>
+          <li><a href="#editor"><b>06</b>The image editor</a></li>
+          <li><a href="#text"><b>07</b>Text on the board</a></li>
+          <li><a href="#video"><b>08</b>Video, frame by frame</a></li>
+          <li><a href="#groups"><b>09</b>Groups, links, palettes</a></li>
+          <li><a href="#panels"><b>10</b>The panels dock</a></li>
+          <li><a href="#export"><b>11</b>Export</a></li>
+          <li><a href="#settings"><b>12</b>Settings and recovery</a></li>
+          <li><a href="#faq"><b>—</b>If something breaks</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> First board <em>· five steps</em></p>
+          <h2 id="start-h">Five moves and <em>you are collecting.</em></h2>
+          <p class="chapter-lede">No project setup, no import queue. A board, a file and one click on the photo are enough to learn the whole room.</p>
+        </header>
+
+        <div class="chapter-copy chapter-copy--wide">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">Pick a board.</b><p>The tabs at the top are separate boards. Click <b>+</b> or press <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">N</span> for a new one; double-click a tab to rename it. Up to ten can stay open, each with its own items and 3D/camera state.</p></div></li>
+              <li class="step"><div><b class="step-t">Bring something in.</b><p>Press <b>Image</b> or <span class="kbd">Ctrl</span>+<span class="kbd">O</span>, drag files onto the board, or paste with <span class="kbd">Ctrl</span>+<span class="kbd">V</span>. Images and video both land as items.</p></div></li>
+              <li class="step"><div><b class="step-t">Click the photo.</b><p><b>Selection Properties</b> opens at the top. This is the photo-click panel: opacity, Edit, Important, Palette, Arrange, Start Drawing, Group, Bind, Export, Copy, Delete and Lock.</p></div></li>
+              <li class="step"><div><b class="step-t">Move it.</b><p>Drag to move, pull a corner to scale, use the round handle to rotate. <span class="kbd">Shift</span> snaps rotation to 15°. <span class="kbd">F</span> frames the selection, or the whole board when nothing is selected.</p></div></li>
+              <li class="step"><div><b class="step-t">Send it out.</b><p><span class="kbd">Ctrl</span>+<span class="kbd">E</span> opens Export. Choose Whole Board, Selection Only or Visible Area; PNG or JPEG; 1× or 2×. <span class="kbd">Esc</span> closes the dialog.</p></div></li>
+            </ol>
+            <p class="guide-note"><b>Saving is automatic by default.</b> The app reopens where you left off. <span class="kbd">Ctrl</span>+<span class="kbd">S</span> forces a save; Settings → Storage &amp; Backup changes the mode and the backup interval.</p>
+          </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> The workspace</p>
+          <h2 id="room-h">Three zones, <em>one board.</em></h2>
+          <p class="chapter-lede">The reference room is an endless canvas with two control strips. Everything you touch lives in one of three places.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the full reference workspace">
+              <img src="/assets/guide-ref/workspace.webp" width="2400" height="1500" loading="lazy" decoding="async" alt="The full TailRef Studio Reference workspace: board tabs at the top, the main toolbar, an open canvas with four mannequin renders, and the mode bar at top right.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 02</span><span>The whole room. Tabs above, toolbar below, canvas in the middle, Panels and Settings at the top right.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Board tabs</h3>
+            <p>One tab per board. Click to switch, double-click to rename, X or middle-click to close, + to open a new one.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Main toolbar</h3>
+            <p>Image, Text, Fit, zoom, Grid, theme, background opacity, On Top and Export. The chevron at its right end folds it.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>The canvas</h3>
+            <p>The endless board. Drag items, marquee-select empty space, Space+drag or middle-drag to pan, wheel to zoom.</p>
+          </div>
+        </div>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the main toolbar">
+              <img src="/assets/guide-ref/toolbar.webp" width="1400" height="106" loading="lazy" decoding="async" alt="The Reference toolbar: Image, Text, Fit, 79% zoom, Grid, Obsidian theme, background opacity, On Top and Export.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 03</span><span>The toolbar at 100%. The slider near the right sets background opacity.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <ul class="takeaways">
+          <li><b>Tabs are boards, not files.</b> Each tab keeps its own items, view and 3D/camera data. Closing a board with items asks first, then deletes them; back up work you want to keep.</li>
+          <li><b>The mode bar is the way back.</b> <b>3D Pose</b>, <b>Reference</b> and <b>Drawing</b> sit at the top right; <span class="kbd">Ctrl</span>+<span class="kbd">2</span> returns to Reference. <b>Panels</b> opens the four web tiles; the Settings button beside it opens Settings.</li>
+          <li><b>Two chevrons, two folds.</b> The one at the toolbar's right end hides the toolbar (<span class="kbd">H</span> also does). The one at the top right folds the whole top bar.</li>
+          <li><b>Navigation is direct.</b> <span class="kbd">F</span> fits the selection or the whole board, <span class="kbd">1</span> is actual size, <span class="kbd">Ctrl</span>+<span class="kbd">0</span> resets the zoom, and <span class="kbd">Esc</span> clears the selection.</li>
+          <li><b>The theme is per room.</b> The toolbar theme menu and Settings → Reference → Theme hold all ten themes. They apply to Reference mode only.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="imports" aria-labelledby="imports-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> Imports</p>
+          <h2 id="imports-h">Bring anything in. <em>Keep it there.</em></h2>
+          <p class="chapter-lede">There is no import queue and no project format to choose. Drop it on the board and it becomes a reference.</p>
+        </header>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Image button</h3>
+            <p>The <b>Image</b> button in the toolbar, or <span class="kbd">Ctrl</span>+<span class="kbd">O</span>, opens the file picker. Pick one file or many.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Drag and drop</h3>
+            <p>Drop image and video files straight onto the canvas. They land where you drop them and are selected when the import finishes.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>Paste</h3>
+            <p><span class="kbd">Ctrl</span>+<span class="kbd">V</span> pastes an image or video from the clipboard. Handy for screenshots and browser grabs.</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>One picker, images and video.</b> Images use the formats your system can decode. Video covers MP4, M4V, MOV, WebM, MKV, AVI, WMV, FLV, MPG/MPEG and 3GP.</li>
+          <li><b>Unlimited imports.</b> The board has no import cap. Add as many clips as the project needs; each is a normal item you can move, group or export.</li>
+          <li><b>Six players at once.</b> Six videos can hold a decoder session. Open a seventh and the least recently used one stops, with a toast; its poster and board item stay exactly where they were.</li>
+          <li><b>Codec safety net.</b> When the exact codec is not supported natively, TailRef prepares an H.264/AAC proxy in the background. The player shows progress while it works.</li>
+          <li><b>A video is a poster until you open it.</b> Double-click the item to bring up the player. Close it and the poster frame is what stays on the board.</li>
+        </ul>
+
+        <p class="guide-note"><b>What gets saved:</b> item geometry, video speed, volume, mute, loop and video zoom/pan persist with the board. The playhead position is deliberately transient, so a reopened board starts at the beginning of the clip.</p>
+      </section>
+
+      <section class="chapter" id="selection" aria-labelledby="selection-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> Selection</p>
+          <h2 id="selection-h">Click a photo. <em>The panel knows.</em></h2>
+          <p class="chapter-lede">The panel at the top is not a board toolbar; it is the panel for the current selection. One photo and four photos give it different powers.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge Selection Properties for one image">
+                <img src="/assets/guide-ref/selection-single.webp" width="1120" height="1508" loading="lazy" decoding="async" alt="Selection Properties for one image, showing opacity, Edit, Important, Palette, Arrange, Start Drawing, Group, Bind, Export, Copy, Delete and Lock.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 04</span><span>Selection Properties with one photo. Arrange and Group are waiting for a second item.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Opacity</dt>
+                <dd>Runs from 5% to 100% and affects the photo, not the board. Drag the slider or use the percentage as the readout.</dd>
+              </div>
+              <div>
+                <dt>Edit</dt>
+                <dd>Opens the <b>Image Editor</b>: colour, brightness, contrast, warmth, rotation, flip and crop.</dd>
+              </div>
+              <div>
+                <dt>Important</dt>
+                <dd>Gives the photo a random colour frame and an X badge. Press <span class="kbd">X</span> to toggle it; hover the button to pick the frame colour yourself.</dd>
+              </div>
+              <div>
+                <dt>Palette</dt>
+                <dd>Samples the photo and pins a ten-colour palette card beside it. The card is a normal image on the board.</dd>
+              </div>
+              <div>
+                <dt>Arrange</dt>
+                <dd>Lays out two or more selected images with small even gaps, keeping their sizes. It is greyed out for a single item.</dd>
+              </div>
+              <div>
+                <dt>Start Drawing</dt>
+                <dd>Centres the photo and opens the drawing room, so you draw inside the photo instead of on the whole board.</dd>
+              </div>
+              <div>
+                <dt>Group</dt>
+                <dd>Groups or ungroups the selection (<span class="kbd">G</span>). A group gets a frame and an editable title.</dd>
+              </div>
+              <div>
+                <dt>Bind</dt>
+                <dd>Links two or more images with a line (<span class="kbd">L</span>). Press again to unlink. A link is not a group.</dd>
+              </div>
+              <div>
+                <dt>Export</dt>
+                <dd>Writes the selected photo as a PNG with its crop, filter, drawing and rotation baked in. This is separate from the board Export.</dd>
+              </div>
+              <div>
+                <dt>Copy / Delete / Lock</dt>
+                <dd><b>Copy</b> duplicates the item, <b>Delete</b> sends it to the trash, and <b>Lock</b> stops it from being moved or resized.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Select more than one.</b> Click, then <span class="kbd">Shift</span>+click to add or remove; drag a rectangle on empty canvas to marquee. <span class="kbd">Ctrl</span>+<span class="kbd">A</span> selects everything.</li>
+          <li><b>Three handles do three jobs.</b> Drag the item to move, pull a corner to scale, and use the round handle above it to rotate. <span class="kbd">Shift</span> snaps rotation to 15°.</li>
+          <li><b>Groups scale together.</b> With a group selected, the frame edge and corner handles resize every photo inside it at once.</li>
+          <li><b>Lock is not hide.</b> A locked item still shows and can still be selected; it just refuses to move. Unlock it in the same panel.</li>
+          <li><b>Right-click adds another door.</b> The same selection commands live in the canvas menu, next to clipboard and stacking commands.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="canvas-menu" aria-labelledby="canvas-menu-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> Canvas menu</p>
+          <h2 id="canvas-menu-h">Right-click. <em>Everything is there.</em></h2>
+          <p class="chapter-lede">The canvas menu is the keyboard-free route to every board action. It opens wherever you right-click, with or without a selection.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the canvas menu">
+                <img src="/assets/guide-ref/context-menu.webp" width="1120" height="2386" loading="lazy" decoding="async" alt="The canvas context menu listing Add image, Text add, Fit selected, Fit whole board, Actual size, Duplicate, Copy, Paste, Bring forward, Send to back, Group / ungroup, Link / unlink and Lock / unlock.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 05</span><span>The canvas menu. It scrolls; Delete is the last row, below Lock.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Add</dt>
+                <dd><b>Add image…</b> (<span class="kbd">Ctrl</span>+<span class="kbd">O</span>) and <b>Text add</b> (<span class="kbd">T</span>) start the two item types.</dd>
+              </div>
+              <div>
+                <dt>View</dt>
+                <dd><b>Fit selected</b> (<span class="kbd">F</span>), <b>Fit whole board</b> and <b>Actual size</b> (<span class="kbd">1</span>) control the camera, not the items.</dd>
+              </div>
+              <div>
+                <dt>Clipboard</dt>
+                <dd><b>Duplicate</b> (<span class="kbd">Ctrl</span>+<span class="kbd">D</span>), <b>Copy</b> (<span class="kbd">Ctrl</span>+<span class="kbd">C</span>) and <b>Paste</b> (<span class="kbd">Ctrl</span>+<span class="kbd">V</span>). Paste is grey until the internal clipboard holds items.</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd><b>Bring forward</b> (<span class="kbd">B</span>) and <b>Send to back</b> (<span class="kbd">Shift</span>+<span class="kbd">B</span>) change draw order.</dd>
+              </div>
+              <div>
+                <dt>Structure</dt>
+                <dd><b>Group / ungroup</b> (<span class="kbd">G</span>), <b>Link / unlink</b> (<span class="kbd">L</span>), <b>Lock / unlock</b> and <b>Delete</b> (<span class="kbd">Del</span>).</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>Grey is information.</b> A disabled row tells you what the selection cannot do yet: Fit selected needs a selection, Group needs two items, Link needs two images. Close the menu by clicking away or pressing <span class="kbd">Esc</span>.</p>
+
+            <ul class="takeaways">
+              <li><b>Same menu, anywhere.</b> Right-click empty canvas or an item; commands apply to the current selection, or to the board when nothing is selected.</li>
+              <li><b>Delete is at the bottom.</b> The menu scrolls when the window is short, so scroll inside it or use <span class="kbd">Del</span>.</li>
+              <li><b>Paste has two meanings.</b> The menu pastes copied board items. <span class="kbd">Ctrl</span>+<span class="kbd">V</span> with a fresh screenshot still arrives through the system clipboard.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="editor" aria-labelledby="editor-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> Image editor</p>
+          <h2 id="editor-h">Fix the photo <em>without leaving.</em></h2>
+          <p class="chapter-lede">The Image Editor is a floating panel with three folded sections. It grades, rotates and crops one photo while the board stays behind it.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the Image Editor">
+                <img src="/assets/guide-ref/image-editor.webp" width="1120" height="1380" loading="lazy" decoding="async" alt="The Image Editor panel with Color and Appearance, Rotate and Flip, and Crop Settings sections.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 06</span><span>The Image Editor, opened from <b>Edit</b> in Selection Properties.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Colour</dt>
+                <dd><b>Saturation</b> runs 0–100: 0 keeps the original colour, 100 is black and white. <b>Warmth</b> runs −100 to 100 for cool to warm.</dd>
+              </div>
+              <div>
+                <dt>Light</dt>
+                <dd><b>Brightness</b> and <b>Contrast</b> run 0–200, with 100 as neutral. <b>Opacity</b> runs 5–100 and matches the selection slider.</dd>
+              </div>
+              <div>
+                <dt>Reset</dt>
+                <dd>Returns warmth, colour, brightness and contrast to neutral. It does not undo rotation, crop or opacity.</dd>
+              </div>
+              <div>
+                <dt>Rotate and Flip</dt>
+                <dd><b>Rotate 90° left</b>, <b>Rotate 90° right</b>, <b>Flip Horizontal</b> and <b>Flip Vertical</b> change the item's orientation.</dd>
+              </div>
+              <div>
+                <dt>Crop Settings</dt>
+                <dd><b>Free</b>, <b>1:1</b>, <b>16:9</b> and <b>4:3</b> presets, plus Top, Right, Bottom and Left sliders that trim up to 45% from each edge.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>Changes are live.</b> There is no Apply button; close the panel when the photo looks right. The item keeps the edit, and the item bar's <b>Export</b> bakes crop, filter, drawing and rotation into a PNG.</p>
+
+            <ul class="takeaways">
+              <li><b>Saturation is the black-and-white slider.</b> The label means “towards black and white”, not “already black and white” at zero.</li>
+              <li><b>Reset is not a cancel.</b> It resets the tone controls only. Use <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> to step back through edits.</li>
+              <li><b>Crop is edge-based.</b> The four sliders trim percentages from each side; combine them with a preset when you need an exact ratio.</li>
+              <li><b>The editor follows the selection.</b> Click another photo and the panel switches to that item.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="text" aria-labelledby="text-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> Text</p>
+          <h2 id="text-h">Notes that <em>sit on the board.</em></h2>
+          <p class="chapter-lede">Text is an item, not a comment layer. Move it, scale it, group it with photos or export it as part of the board.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the Text inspector">
+                <img src="/assets/guide-ref/text-toolbar.webp" width="1120" height="452" loading="lazy" decoding="async" alt="The Text inspector with a size slider at 34 px, bold, Background, six colour swatches, Copy and Delete.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 07</span><span>The Text inspector. A background and a colour are already set on this note.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Size</dt>
+                <dd>The slider runs 8–240 px; type a value up to 400 in the box. The two <b>A</b> buttons step by 4 px.</dd>
+              </div>
+              <div>
+                <dt>Bold</dt>
+                <dd>The <b>B</b> button toggles the weight. It stays lit while the selected note is bold.</dd>
+              </div>
+              <div>
+                <dt>Background</dt>
+                <dd>Cycles four states: none, dark 35%, dark 72% and light 88%. The button lights when a background is on.</dd>
+              </div>
+              <div>
+                <dt>Colour</dt>
+                <dd>Six swatches: white, black, yellow, red, blue and green. The change applies to the whole note.</dd>
+              </div>
+              <div>
+                <dt>Copy / Delete</dt>
+                <dd><b>Copy</b> duplicates the note; <b>Delete</b> sends it to the trash. Both act on the selected text item.</dd>
+              </div>
+            </dl>
+
+            <ul class="takeaways">
+              <li><b>Two ways in.</b> Press <b>Text</b> or <span class="kbd">T</span>, or double-click empty canvas. Double-click an existing note to edit it.</li>
+              <li><b>Width follows the line.</b> The note auto-sizes to its longest line as you type; use Enter for a new line.</li>
+              <li><b>Text is a full item.</b> Drag, scale and rotate it like a photo, and group it with the images it annotates.</li>
+              <li><b>The inspector follows the note.</b> Click a different note and the size, weight, background and colour update to that item.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="video" aria-labelledby="video-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> Video</p>
+          <h2 id="video-h">Frame by frame, <em>without leaving the board.</em></h2>
+          <p class="chapter-lede">The player is a bar docked under the video, not a separate window. The board stays interactive while the clip runs.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the video player and its settings">
+              <img src="/assets/guide-ref/video-player.webp" width="2000" height="884" loading="lazy" decoding="async" alt="A video playing on the reference board with its playback bar and settings panel open, showing speed, loop, zoom, Add current frame and Set poster.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 08</span><span>The player bar and its settings panel. The clip is the project's own animation, not a personal reference.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <div class="chapter-split">
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Main bar</dt>
+                <dd>Play/pause, current time and duration, mute, volume, settings, close, and a full-width seek bar.</dd>
+              </div>
+              <div>
+                <dt>Playback</dt>
+                <dd>Previous frame, back 5 seconds, forward 5 seconds, next frame; speed 0.25×, 0.5×, 1× or 2×; and <b>Loop</b>.</dd>
+              </div>
+              <div>
+                <dt>View</dt>
+                <dd>Zoom out, the current percentage, and zoom in. Double-click the percentage to fit the video.</dd>
+              </div>
+              <div>
+                <dt>Frame</dt>
+                <dd><b>Add current frame to board</b> creates an image item. <b>Set poster from current frame</b> changes the thumbnail on the board.</dd>
+              </div>
+              <div>
+                <dt>Recovery</dt>
+                <dd><b>Relink</b> appears when the source file is missing. <b>Cancel</b> and <b>Try again</b> appear while a proxy is being prepared.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Double-click to open.</b> A double-click on a video item brings up the player; <span class="kbd">Esc</span> or the close button dismisses it.</li>
+              <li><b>One bar, several clips.</b> The bar follows the last video you touched. Other videos keep playing; double-click another to move the bar there.</li>
+              <li><b>Six sessions.</b> Opening a seventh video stops the least recently used player. The item, poster and settings stay on the board.</li>
+              <li><b>Scrub is precise.</b> Frame step and 0.25× speed are the tools for a pose, a turn or a contact point you want to draw.</li>
+              <li><b>Make stills fast.</b> Add current frame drops the exact frame onto the board as a new image; set poster changes the item's cover without adding a file.</li>
+            </ul>
+            <p class="guide-note"><b>The bar fades while playback runs.</b> Move the pointer over the video to wake it. Geometry, speed, volume, mute, loop and zoom are saved; the playhead position is not.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="groups" aria-labelledby="groups-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> Groups and colour</p>
+          <h2 id="groups-h">Groups, links and <em>a palette from the photo.</em></h2>
+          <p class="chapter-lede">The last three board tools turn a pile of references into a sheet: group the set, link the pair, and pull the colours out of the image.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge Selection Properties for four images">
+                <img src="/assets/guide-ref/selection-multi.webp" width="1120" height="1508" loading="lazy" decoding="async" alt="Selection Properties for four images, with Arrange, Group and Bind enabled.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 09</span><span>Four images selected. Arrange, Group and Bind wake up; the panel title becomes “4 images”.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Group</dt>
+                <dd>Press <span class="kbd">G</span> or <b>Group</b> with two or more items selected. A frame and an editable title appear. Click the title to select the whole group; press <span class="kbd">G</span> again to ungroup.</dd>
+              </div>
+              <div>
+                <dt>Bind</dt>
+                <dd>Press <span class="kbd">L</span> or <b>Bind</b> with two or more images selected. A line connects them in selection order; press again to remove it. A link is a relationship, not a container.</dd>
+              </div>
+              <div>
+                <dt>Arrange</dt>
+                <dd>With two or more selected, lays the images out in a tidy run with small even gaps. Their sizes stay as they are.</dd>
+              </div>
+              <div>
+                <dt>Important</dt>
+                <dd>Press <span class="kbd">X</span> to give the selection a random colour frame and an X badge. Hover the button to open the colour wheel and pick the frame yourself.</dd>
+              </div>
+              <div>
+                <dt>Palette</dt>
+                <dd>Select a photo and press <b>Palette</b>. TailRef samples it and pins a ten-colour card beside it, with hex codes, ready to move or export.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the generated colour palette card">
+              <img src="/assets/guide-ref/palette.webp" width="1680" height="848" loading="lazy" decoding="async" alt="A TailRef colour palette card with ten swatches and hex codes, sampled from a photo.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 10</span><span>The generated palette card: ten key colours, chosen by hue and value, each with its hex code.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <ul class="takeaways">
+          <li><b>A group is a frame, not a folder.</b> Items stay on the board and remain individually visible; the frame lets you move or scale them together.</li>
+          <li><b>Group titles are editable.</b> Click the title to select the group, then edit the text in place. Enter commits; Esc restores the previous title.</li>
+          <li><b>Links survive movement.</b> The line follows the items as you move them, so it is useful for relationships, sequences and before/after pairs.</li>
+          <li><b>The palette is a real image.</b> It lands on the board as a PNG, so you can crop it, group it with the reference or export it with the sheet.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="panels" aria-labelledby="panels-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> Panels</p>
+          <h2 id="panels-h">Four panels, <em>one button.</em></h2>
+          <p class="chapter-lede">The Panels button at the top right opens Pomodoro, YouTube Music, Pinterest and ArtStation. Each one floats over the board and closes on its own.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the Panels menu">
+                <img src="/assets/guide-ref/panels-dock.webp" width="1200" height="904" loading="lazy" decoding="async" alt="The Panels menu with four tiles: Pomodoro, YouTube Music, Pinterest and ArtStation.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 11</span><span>The Panels menu. Each tile opens a floating panel over the board.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Pomodoro</dt>
+                <dd>A focus timer with 25/5 and 50/10 presets, a custom 1–180 minute length, Start, Reset and a completed-round counter.</dd>
+              </div>
+              <div>
+                <dt>YouTube Music</dt>
+                <dd>Paste a YouTube or playlist link, press <b>Load</b>, and set the Sound slider. <b>Open in YouTube</b> hands the track to the browser.</dd>
+              </div>
+              <div>
+                <dt>Pinterest</dt>
+                <dd>Browse pins, paste a pin or image link and press <b>Add</b>, or use <b>Add visible ones</b> to take every image on screen. <b>Also save to disk</b> keeps a copy; <b>Open folder</b> shows it.</dd>
+              </div>
+              <div>
+                <dt>ArtStation</dt>
+                <dd>Browse artwork with back, forward, full screen and refresh. The URL row works the same way: <b>Add</b> for one link, <b>Add visible ones</b> for the screen, plus save-to-disk and folder controls.</dd>
+              </div>
+              <div>
+                <dt>Sessions</dt>
+                <dd>Pinterest and ArtStation keep their own sign-in data. <b>Reset Pinterest session</b> and <b>Reset ArtStation session</b> sit at the bottom of their panels; Settings → Storage &amp; Backup can reset both.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Panels are optional.</b> The board works without them. Pomodoro is offline; YouTube Music, Pinterest and ArtStation need a connection.</li>
+          <li><b>Add visible ones is literal.</b> It takes the images currently rendered in the panel, not the whole page. Scroll first if you want a different set.</li>
+          <li><b>Save to disk is a second copy.</b> The image still lands on the board; the checkbox also writes a file to the folder that <b>Open folder</b> reveals.</li>
+          <li><b>Close the panel, not the board.</b> Each panel has its own X. The board and its items stay exactly where they are.</li>
+          <li><b>Sign-in is per panel.</b> Resetting a session signs you out of that service and clears its cookies; you will need to sign in again.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="export" aria-labelledby="export-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Export</p>
+          <h2 id="export-h">Save what you see, <em>or all of it.</em></h2>
+          <p class="chapter-lede">Export is one dialog with three scopes, five extra formats under More settings, and a live preview of the exact output before you commit.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the Export dialog">
+              <img src="/assets/guide-ref/export.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="The Export dialog with Whole Board, Selection Only and Visible Area, PNG and JPEG, quality, scale and a preview.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 12</span><span>The Export dialog: scope, format, quality, scale and a live preview with pixel size and estimated file size.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <div class="chapter-split">
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Scope</dt>
+                <dd><b>Whole Board</b> takes everything on the board. <b>Selection Only</b> takes the selected items and stays grey with no selection. <b>Visible Area</b> takes exactly what is on screen.</dd>
+              </div>
+              <div>
+                <dt>Format</dt>
+                <dd><b>PNG</b> is lossless and keeps transparency. <b>JPEG</b> is small and opaque. <b>More settings</b> adds WebP, AVIF, BMP, ICO (256 px) and PDF.</dd>
+              </div>
+              <div>
+                <dt>Quality</dt>
+                <dd>The quality slider runs 50–100 and appears for the lossy formats. PNG ignores it.</dd>
+              </div>
+              <div>
+                <dt>Scale</dt>
+                <dd><b>1×</b> exports at the board's pixel size; <b>2×</b> doubles it for cleaner crops and print. <b>More settings</b> adds 3×, 4×, a custom pixel size, DPI and margin.</dd>
+              </div>
+              <div>
+                <dt>Destination</dt>
+                <dd><b>Save folder</b> is the browser default until you press <b>Browse…</b>. <b>File name</b> is editable. The preview shows final pixels, format and approximate size.</dd>
+              </div>
+              <div>
+                <dt>More settings</dt>
+                <dd>Includes the drawing layer, a drawings-only export, PNG metadata, and a background of transparent, board, white or a chosen colour.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Ctrl+E opens, Esc closes.</b> The Export button in the toolbar does the same. <b>Back</b> returns to the board from the dialog's action row.</li>
+              <li><b>Choose scope before format.</b> Whole Board, Selection Only and Visible Area can produce very different files from the same screen.</li>
+              <li><b>Transparency lives in PNG and WebP.</b> JPEG, BMP and PDF fill the background. Under <b>More settings</b>, the background row can force transparent, board, white or a chosen colour.</li>
+              <li><b>The item bar's Export is narrower.</b> It writes only the selected photo as a PNG with its crop, filter, drawing and rotation applied.</li>
+              <li><b>Grey Selection Only?</b> Nothing is selected. Close the dialog, click an item, and open Export again.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="settings" aria-labelledby="settings-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> Settings</p>
+          <h2 id="settings-h">The settings that <em>keep the board yours.</em></h2>
+          <p class="chapter-lede">Settings holds the Reference theme, the trash window, the archive, the UI scale and the backups. Most fixes start here.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge Settings on the Reference category">
+                <img src="/assets/guide-ref/settings.webp" width="1600" height="1666" loading="lazy" decoding="async" alt="Settings open on the Reference category, showing Theme, Trash retention and Archived boards.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 13</span><span>Settings → Reference. The three rows that only affect this room.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Reference</dt>
+                <dd><b>Theme</b> applies only in Reference mode. <b>Trash retention</b> runs 1, 3, 5, 10, 15, 30 or 60 minutes. <b>Archived boards</b> opens the archive of old boards kept before a clean start.</dd>
+              </div>
+              <div>
+                <dt>Appearance</dt>
+                <dd><b>UI scale</b> is 85, 90, 95, 100, 110 or 125%. The same page holds accent colour, density, interface theme, theme gallery and panel opacity.</dd>
+              </div>
+              <div>
+                <dt>Storage &amp; Backup</dt>
+                <dd>Save mode <b>Auto</b> or <b>Manual</b>; ask before closing boards; auto backup Off, every 1, 5 or 15 minutes; keep 5, 10, 20 or 50 automatic backups.</dd>
+              </div>
+              <div>
+                <dt>Recovery</dt>
+                <dd><b>Load save</b>, <b>Open backup folder</b>, <b>Choose backup file</b> and <b>Revert to last healthy save</b> (<span class="kbd">Ctrl</span>+<span class="kbd">Alt</span>+<span class="kbd">Shift</span>+<span class="kbd">R</span>).</dd>
+              </div>
+              <div>
+                <dt>Trash</dt>
+                <dd>The trash sits at the bottom of the board. Its count shows what is inside; <b>Restore all</b> brings it back, <b>Empty trash</b> removes it for good. Items expire after the retention time.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>Settings is not Panels.</b> The Panels button opens the four web tiles; the Settings button beside it opens this window. Both sit at the top right.</li>
+          <li><b>The Reference theme is local.</b> Changing it does not recolour the drawing room, which has its own theme under Settings → Drawing. The 3D cards follow the interface theme.</li>
+          <li><b>Trash is not the archive.</b> Trash holds deleted items for minutes. The archive holds whole boards kept by a clean start and is opened from the Reference page.</li>
+          <li><b>Auto save is the default.</b> Manual mode makes <span class="kbd">Ctrl</span>+<span class="kbd">S</span> write a .tail file and <span class="kbd">Ctrl</span>+<span class="kbd">O</span> open one instead of importing. Backups run on their own interval.</li>
+          <li><b>UI scale fixes tiny controls.</b> It is the first thing to try before blaming the panel layout; drawing accuracy is preserved at every step.</li>
+        </ul>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">Reference board keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">O</span></td><td>Import images or video</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">E</span></td><td>Open Export</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">S</span></td><td>Save now (or write .tail in Manual)</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>Undo / redo</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">A</span></td><td>Select all items</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">D</span></td><td>Duplicate selection</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">C</span> / <span class="kbd">Ctrl</span>+<span class="kbd">V</span></td><td>Copy items / paste</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">Reference board keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">F</span></td><td>Fit selection or whole board</td></tr>
+              <tr><td><span class="kbd">1</span></td><td>Actual size (100%)</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">0</span></td><td>Reset zoom</td></tr>
+              <tr><td><span class="kbd">Space</span>+drag / middle-drag</td><td>Pan the board</td></tr>
+              <tr><td><span class="kbd">T</span> / <span class="kbd">G</span> / <span class="kbd">L</span></td><td>Text / group / link</td></tr>
+              <tr><td><span class="kbd">X</span> / <span class="kbd">B</span> / <span class="kbd">Shift</span>+<span class="kbd">B</span></td><td>Important / front / back</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">2</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">N</span></td><td>Reference room / new board</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>Fixes</span> The most asked questions</p>
+          <h2 id="faq-h">If something <em>stops making sense.</em></h2>
+          <p>Ten things people ask first, answered with the control that actually fixes them. Every path below is in the app, not in this page.</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>My photo disappeared. Where did it go?</summary>
+            <div class="faq-a"><p>Press <span class="kbd">F</span> to fit the board; it may be off-screen. If it is gone, open the <b>trash</b> at the bottom of the board and press <b>Restore all</b> before the retention time runs out. <b>Empty trash</b> deletes it for good. A closed board is different: its contents are deleted after the confirmation, so use <b>Settings → Storage &amp; Backup → Choose backup file</b> or <b>Revert to last healthy save</b>.</p></div>
+          </details>
+
+          <details>
+            <summary>I cannot move anything.</summary>
+            <div class="faq-a"><p>Click an empty part of the board first to leave text editing, then click the item once. A padlock on the item means <b>Lock</b> is on; unlock it in Selection Properties. <span class="kbd">Space</span>+drag and middle-drag move the view, not the item. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> undoes a move.</p></div>
+          </details>
+
+          <details>
+            <summary>The controls are too small.</summary>
+            <div class="faq-a"><p>Open <b>Settings → Appearance → UI scale</b>. The choices are 85, 90, 95, 100, 110 and 125%; raise it to 110 or 125. This scales the whole interface, including panels. It is separate from board zoom, which the wheel and <span class="kbd">Ctrl</span>+<span class="kbd">0</span> control.</p></div>
+          </details>
+
+          <details>
+            <summary>A setting from this guide is missing.</summary>
+            <div class="faq-a"><p>Selection Properties only appears when something is selected. Some rows are conditional: <b>Arrange</b> and <b>Group</b> need two or more items, <b>Bind</b> needs two images, and <b>Selection Only</b> needs a selection. In Export, the extra formats sit under <b>More settings</b>. The canvas menu scrolls; <b>Delete</b> is below <b>Lock</b>.</p></div>
+          </details>
+
+          <details>
+            <summary>Nothing moves, not even the board.</summary>
+            <div class="faq-a"><p>Close any open dialog with its close button or <span class="kbd">Esc</span>; Export, Settings and the Image Editor all sit above the board. Click the canvas once so a text field is not focused, then try <span class="kbd">Space</span>+drag. If the window still ignores you, press <span class="kbd">Ctrl</span>+<span class="kbd">2</span> or click <b>Reference</b> in the top bar to re-enter the room.</p></div>
+          </details>
+
+          <details>
+            <summary>The board tabs are gone.</summary>
+            <div class="faq-a"><p>The tabs sit above the toolbar. If you closed a board, its items were deleted after the confirmation; there is no trash for a whole board. Check <b>Settings → Storage &amp; Backup</b> for a backup, or <b>Settings → Reference → Open archive</b> if the board was archived by a clean start. A new tab is <b>+</b> or <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">N</span>; up to ten boards can stay open.</p></div>
+          </details>
+
+          <details>
+            <summary>My video will not play.</summary>
+            <div class="faq-a"><p>Open the video with a double-click and read the player status. If it says the source is missing, press <b>Relink</b> and choose the file. If it is preparing, wait for the proxy progress bar, or press <b>Try again</b>. Only six videos can hold a player at once; opening a seventh stops the least recent one.</p></div>
+          </details>
+
+          <details>
+            <summary>Everything shifted and I want my view back.</summary>
+            <div class="faq-a"><p>Press <span class="kbd">F</span> to fit the selection, or the whole board when nothing is selected. <span class="kbd">1</span> returns to 100%, <span class="kbd">Ctrl</span>+<span class="kbd">0</span> resets the zoom, and <span class="kbd">Space</span>+drag or middle-drag pans. <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> undoes item moves and edits; <span class="kbd">Esc</span> only clears the selection.</p></div>
+          </details>
+
+          <details>
+            <summary>The panel closed and I cannot find it.</summary>
+            <div class="faq-a"><p>The <b>Panels</b> button at the top right reopens Pomodoro, YouTube Music, Pinterest and ArtStation. Selection Properties returns when you click an item; <b>Settings</b> is behind the Settings button in the same top bar; <b>Export</b> is <span class="kbd">Ctrl</span>+<span class="kbd">E</span>. The Reference room is still <span class="kbd">Ctrl</span>+<span class="kbd">2</span>.</p></div>
+          </details>
+
+          <details>
+            <summary>The export is empty or has the wrong crop.</summary>
+            <div class="faq-a"><p>Check <b>Scope</b> first: <b>Whole Board</b> exports everything, <b>Selection Only</b> exports the selected items, and <b>Visible Area</b> exports only what is on screen. <b>PNG</b> keeps transparency; <b>JPEG</b> fills it. The item bar's <b>Export</b> is a different command: it writes the selected photo as a PNG with its crop, filter, drawing and rotation.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">Next door</p>
+        <h2 id="next-h">Now draw <em>on the reference.</em></h2>
+        <p>The Drawing guide covers layers, pressure-sensitive brushes, your own <code>.abr</code> brushes, the FX stack and photo grading — all in the same window.</p>
+        <a class="next-link" href="/drawing/">Open the Drawing guide <span aria-hidden="true">→</span></a>
+        <div class="next-alt">
+          <a href="/3d-pose/">3D Pose guide</a>
+          <a href="/reference-board/">Reference guide</a>
+          <a href="/#download">Download TailRef</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Collect. Draw. Pose. Press play.</span>
+    <span class="kicker">TailRef Studio · 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>A free, open source workspace for artists who work from references.</p>
+      <p class="foot-version">Version 1.4.6 · GPL-3.0-or-later · Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Footer">
+      <div>
+        <h3>Software</h3>
+        <a href="/#download">Download</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Releases</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Source code</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issues</a>
+      </div>
+      <div>
+        <h3>Community</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io page</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Devlog</a>
+        <a href="https://www.buymeacoffee.com/roxsmb" rel="noopener">Support the project</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Portfolio</a>
+      </div>
+      <div>
+        <h3>Guides</h3>
+        <a href="/3d-pose/">3D Pose</a>
+        <a href="/reference-board/">Reference board</a>
+        <a href="/drawing/">Drawing</a>
+      </div>
+      <div>
+        <h3>Project</h3>
+        <a href="/news/">News</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/pureref-alternative.html">Compare with PureRef</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">License</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Documentation</a>
+        <a href="/stats/">Stats</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>© <span id="year">2026</span> Emre Melik Nameli · GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged figure" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="Close enlarged figure">×</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

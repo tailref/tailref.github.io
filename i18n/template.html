@@ -440,32 +440,84 @@
     <div class="wrap">
       <h2 class="section-title">A look inside</h2>
       <p class="section-sub">Captured from the app, not mockups.</p>
-      <div class="gallery">
-        <figure>
-          <a href="assets/board.jpg" target="_blank" rel="noopener"><picture><source srcset="assets/board.webp" type="image/webp"><img src="assets/board.jpg" width="1920" height="1080" loading="lazy" alt="Reference board with grouped images and palettes" decoding="async"></picture></a>
-          <figcaption>Reference board</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/pose.jpg" target="_blank" rel="noopener"><picture><source srcset="assets/pose.webp" type="image/webp"><img src="assets/pose.jpg" width="1920" height="1080" loading="lazy" alt="3D mannequin posed and captured to the board" decoding="async"></picture></a>
-          <figcaption>3D pose and capture</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/draw.jpg" target="_blank" rel="noopener"><picture><source srcset="assets/draw.webp" type="image/webp"><img src="assets/draw.jpg" width="1920" height="1080" loading="lazy" alt="Drawing over a reference with the FX stack open" decoding="async"></picture></a>
-          <figcaption>Drawing and FX stack</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/editor.jpg" target="_blank" rel="noopener"><picture><source srcset="assets/editor.webp" type="image/webp"><img src="assets/editor.jpg" width="1920" height="1080" loading="lazy" alt="The built-in image editor" decoding="async"></picture></a>
-          <figcaption>Image editor</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/themes.jpg" target="_blank" rel="noopener"><picture><source srcset="assets/themes.webp" type="image/webp"><img src="assets/themes.jpg" width="1320" height="742" loading="lazy" alt="Interface themes" decoding="async"></picture></a>
-          <figcaption>Themes and skins</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/export.jpg" target="_blank" rel="noopener"><picture><source srcset="assets/export.webp" type="image/webp"><img src="assets/export.jpg" width="1600" height="900" loading="lazy" alt="Export dialog" decoding="async"></picture></a>
-          <figcaption>Export</figcaption>
-        </figure>
+      <div class="look" data-look data-en-only>
+        <div class="look-index" role="tablist" aria-label="Chapters inside TailRef Studio">
+          <button class="look-tab" type="button" role="tab" id="look-tab-1" aria-controls="look-panel-1" aria-selected="true" data-look-tab>
+            <span class="look-tab-no">01</span><span class="look-tab-name">3D pose</span>
+          </button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-2" aria-controls="look-panel-2" aria-selected="false" tabindex="-1" data-look-tab>
+            <span class="look-tab-no">02</span><span class="look-tab-name">FX stack</span>
+          </button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-3" aria-controls="look-panel-3" aria-selected="false" tabindex="-1" data-look-tab>
+            <span class="look-tab-no">03</span><span class="look-tab-name">Reference board</span>
+          </button>
+          <button class="look-tab" type="button" role="tab" id="look-tab-4" aria-controls="look-panel-4" aria-selected="false" tabindex="-1" data-look-tab>
+            <span class="look-tab-no">04</span><span class="look-tab-name">Drawing</span>
+          </button>
+        </div>
+
+        <div class="look-stage">
+          <figure class="look-panel" id="look-panel-1" role="tabpanel" aria-labelledby="look-tab-1" data-look-panel>
+            <div class="look-media is-paused">
+              <video data-look-video data-look-name="3D pose" muted loop playsinline preload="metadata" poster="assets/gallery-pose-poster.jpg" width="1280" height="720" aria-label="Two posed characters orbiting in the 3D viewport">
+                <source src="assets/gallery-pose.mp4" type="video/mp4">
+              </video>
+              <button class="look-toggle" type="button" data-look-toggle aria-label="Play the 3D pose loop">
+                <svg class="icon-pause" viewBox="0 0 12 12" width="9" height="9" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="3.2" height="10"/><rect x="7.8" y="1" width="3.2" height="10"/></svg>
+                <svg class="icon-play" viewBox="0 0 12 12" width="9" height="9" fill="currentColor" aria-hidden="true"><path d="M2.2 1.1v9.8L10.6 6 2.2 1.1Z"/></svg>
+              </button>
+            </div>
+            <figcaption class="look-caption">
+              <p>Two figures on one stage. Pose, orbit and capture to the board.</p>
+              <a class="look-link" href="/3d-pose/">Open the 3D guide<span class="look-arrow" aria-hidden="true">&rarr;</span></a>
+            </figcaption>
+          </figure>
+
+          <figure class="look-panel" id="look-panel-2" role="tabpanel" aria-labelledby="look-tab-2" data-look-panel hidden>
+            <div class="look-media is-paused">
+              <video data-look-video data-look-name="FX" muted loop playsinline preload="metadata" poster="assets/fx-loop-poster.jpg" width="1280" height="720" aria-label="The FX stack turning a captured pose into a halftone print">
+                <source src="assets/fx-loop.mp4" type="video/mp4">
+              </video>
+              <button class="look-toggle" type="button" data-look-toggle aria-label="Play the FX loop">
+                <svg class="icon-pause" viewBox="0 0 12 12" width="9" height="9" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="3.2" height="10"/><rect x="7.8" y="1" width="3.2" height="10"/></svg>
+                <svg class="icon-play" viewBox="0 0 12 12" width="9" height="9" fill="currentColor" aria-hidden="true"><path d="M2.2 1.1v9.8L10.6 6 2.2 1.1Z"/></svg>
+              </button>
+            </div>
+            <figcaption class="look-caption">
+              <p>Halftone, dithering, contour. Twenty effects stacked on the base image.</p>
+              <a class="look-link" href="/drawing/#fx-h">Open the FX chapter<span class="look-arrow" aria-hidden="true">&rarr;</span></a>
+            </figcaption>
+          </figure>
+
+          <figure class="look-panel" id="look-panel-3" role="tabpanel" aria-labelledby="look-tab-3" data-look-panel hidden>
+            <div class="look-media">
+              <img src="assets/guide-ref/hero.webp" width="2400" height="1500" decoding="async" alt="A reference board with a posed render, a silhouette and colour passes">
+            </div>
+            <figcaption class="look-caption">
+              <p>Renders, silhouettes and passes, pinned together on one board.</p>
+              <a class="look-link" href="/reference-board/">Open the reference guide<span class="look-arrow" aria-hidden="true">&rarr;</span></a>
+            </figcaption>
+          </figure>
+
+          <figure class="look-panel" id="look-panel-4" role="tabpanel" aria-labelledby="look-tab-4" data-look-panel hidden>
+            <div class="look-media">
+              <img src="assets/guide-draw/hero.webp" width="1920" height="1080" decoding="async" alt="The drawing workspace with the brush library, layers and colour panels">
+            </div>
+            <figcaption class="look-caption">
+              <p>Brush library, layers and colour beside the reference.</p>
+              <a class="look-link" href="/drawing/">Open the drawing guide<span class="look-arrow" aria-hidden="true">&rarr;</span></a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
+      <noscript>
+        <style>
+          .look-panel[hidden]{display:block}
+          .look-index{display:none}
+          .look-toggle{display:none}
+          .look-panel+.look-panel{margin-top:32px}
+        </style>
+      </noscript>
     </div>
   </section>
 

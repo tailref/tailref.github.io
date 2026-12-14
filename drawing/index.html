@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawing Guide — Every Panel in TailRef Studio</title>
+<meta name="description" content="A visual guide to TailRef Studio's drawing room: layers, pressure-sensitive brushes, your own brushes, colour, twenty FX effects, drawing over a photo, export and recovery.">
+<link rel="canonical" href="https://tailref.github.io/drawing/">
+<link href="https://tailref.github.io/drawing/" hreflang="en" rel="alternate">
+<link href="https://tailref.github.io/drawing/" hreflang="x-default" rel="alternate">
+<link rel="alternate" type="application/rss+xml" title="TailRef Studio news" href="https://tailref.github.io/feed.xml">
+<meta name="theme-color" content="#f5f2eb">
+<meta name="google-site-verification" content="Hau06cwuIc7WL7mLHuSHcD2M19Qq3v9BF9eWDsz3ze4">
+<meta name="author" content="Emre Melik Nameli">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TailRef Studio">
+<meta property="og:title" content="Drawing Guide — Every Panel in TailRef Studio">
+<meta property="og:description" content="Every panel in the drawing room: tools, brush library, custom brushes, colour, layers, twenty FX effects, drawing over a photo, export and recovery.">
+<meta property="og:url" content="https://tailref.github.io/drawing/">
+<meta property="og:image" content="https://tailref.github.io/assets/guide-draw/og-draw.jpg">
+<meta property="og:image:alt" content="The TailRef Studio drawing workspace with a mannequin photo, brush library, colour wheel and layer stack">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta property="article:section" content="Guides">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Drawing Guide — Every Panel in TailRef Studio">
+<meta name="twitter:description" content="A plain-language tour of the drawing room: brushes, pressure, layers, FX, photo tracing, export and the fixes people ask for first.">
+<meta name="twitter:image" content="https://tailref.github.io/assets/guide-draw/og-draw.jpg">
+<meta name="twitter:image:alt" content="The TailRef Studio drawing workspace">
+<link rel="icon" href="/assets/favicon.png" sizes="256x256" type="image/png">
+<link rel="preload" as="image" href="/assets/guide-draw/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tailref.github.io/drawing/#page",
+      "url": "https://tailref.github.io/drawing/",
+      "name": "Drawing Guide — Every Panel in TailRef Studio",
+      "description": "A visual guide to TailRef Studio's drawing room: layers, pressure-sensitive brushes, custom brushes, colour, twenty FX effects, drawing over a photo, export, settings and recovery.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://tailref.github.io/#website"
+      },
+      "about": {
+        "@id": "https://tailref.github.io/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://tailref.github.io/drawing/#primaryimage"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@id": "https://tailref.github.io/drawing/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://tailref.github.io/drawing/#howto"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://tailref.github.io/drawing/#primaryimage",
+      "url": "https://tailref.github.io/assets/guide-draw/og-draw.jpg",
+      "contentUrl": "https://tailref.github.io/assets/guide-draw/og-draw.jpg",
+      "width": 1200,
+      "height": 750,
+      "caption": "The TailRef Studio drawing workspace with a mannequin photo, brush library, colour wheel and layer stack"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tailref.github.io/drawing/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tailref.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Drawing guide",
+          "item": "https://tailref.github.io/drawing/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tailref.github.io/drawing/#howto",
+      "name": "Draw over a reference in TailRef Studio",
+      "description": "Five moves that take you from a photo or a blank canvas to an exported drawing.",
+      "inLanguage": "en",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Choose your surface",
+          "text": "Select a photo on the board and press Start Drawing, or create a blank canvas from the Reference panel. A photo becomes Layer 1; a blank canvas opens at the size you choose."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Pick a brush",
+          "text": "Press B, then choose a brush card in the Brush Library. The bracket keys shrink and grow the tip without leaving the canvas."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Set colour and flow",
+          "text": "Press C for the colour wheel, X to swap swatches, I to pick a colour from the canvas. Size, Opacity and Smoothing sit in the options bar."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Choose a layer",
+          "text": "Add a layer with + in the Layers panel. Keep the photo on Layer 1 and draw the sketch and shading on their own layers above it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Finish and export",
+          "text": "The toolbar's PNG button writes a quick PNG. Ctrl+E opens the full Export dialog for format, scale, background and drawing layers. Finish leaves the drawing room."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tailref.github.io/drawing/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "The brush does nothing.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the active layer first: it must be visible with the eye, unlocked, and selected with the orange outline. Alpha lock in the toolbar also blocks new pixels. Raise Size and Opacity in the options bar; [ and ] change size. If the Eraser is active, press B to return to the brush."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My tablet pressure does nothing.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Settings, then Input and Tablet. Set Pressure curve to Linear and check Detected pointer; if it says Mouse, the tablet is not reaching the app. Turn Mouse pressure on only when you are drawing with a mouse. If Smoothing is very high, lower it to feel the pressure range again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The colour will not change.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Colour panel edits the foreground swatch; click the front swatch first. X swaps the two swatches, and I picks a colour from the canvas. If the layer blend mode is Hue, Saturation, Color or Luminosity, the paint mixes differently; set it to Normal while you check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A panel disappeared.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press Tab once to hide or show all panels. If one is still missing, open Settings, then Drawing, and switch that panel back on; Reset panels returns every panel to its default place. A panel header also has collapse, popout and close buttons."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "An FX effect does nothing.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FX processes the image under the drawing, so the selected ink layer does not matter; the base photo or canvas is what changes. Add an effect from the browser, make sure its row is visible, then check Enabled / Visible, Opacity, and the effect's own sections. A fully transparent canvas has no pixels for the effect to read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My custom brush is gone.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look under Custom Brushes, not the pack you started from. The creator saves new brushes there. Importing an .abr tip only loads the tip; you still need to name it and press Create brush in the creator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I cannot undo a layer delete.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press Ctrl+Z within the undo limit. The limit is in Settings, then Performance, under Undo step limit; it runs from 5 to 200 and the editor default is 30. Once the history is past that limit, check Storage and Backup for a save or a backup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The canvas is tiny and I cannot see the photo.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press 0 to fit the drawing to the window and 1 for actual size. Pan with the Pan tool when you are zoomed in. The wheel zooms around the cursor; Settings, then Drawing, has Cursor-anchored zoom if you prefer the canvas centre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The export is empty or transparent.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check Scope first: Selection Only needs a selection, Visible Area exports only what is on screen, and Whole Board exports the board. Turn off Transparent if you want the board or a white background. Drawings only is meant to remove the photo and leave the strokes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The drawing looks low-resolution when exported.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Export and raise Scale to 2x, 3x or 4x, or use Custom. Watch the pixel size in the preview before pressing Export. DPI writes the print resolution field; Scale changes the number of pixels."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="guide-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="guide-progress" aria-hidden="true"><i></i></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo.png" width="36" height="36" alt="" decoding="async">
+      <span class="brand-text">TailRef<em>Studio</em></span>
+    </a>
+
+    <button class="nav-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/3d-pose/">3D Pose</a>
+      <a href="/reference-board/">Reference</a>
+      <a href="/drawing/" aria-current="page">Drawing</a>
+      <a href="/#download">Download</a>
+    </nav>
+
+    <div class="head-actions">
+      <a class="head-link" href="https://github.com/Roxsmb/tailref" rel="noopener" aria-label="Source code on GitHub">
+        <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>
+      </a>
+      <a class="btn btn-sm head-download" href="/#download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="guide-crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">TailRef Studio</a></li>
+        <li><span aria-current="page">Drawing guide</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="guide-hero">
+    <div class="wrap guide-hero-grid">
+      <div class="guide-hero-copy">
+        <p class="guide-eyebrow"><span>Field guide 03</span><span>Drawing</span></p>
+        <h1 class="guide-title">The desk, <em>panel by panel.</em></h1>
+        <p class="guide-lede">Layers, pressure, brushes you build yourself and a stack of printmaking effects. This guide opens every panel in the drawing room, including the ones behind a collapsed header.</p>
+        <div class="guide-actions">
+          <a class="btn" href="#start">Start with five steps</a>
+          <a class="link-arrow" href="#faq">Jump to the fixes <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="guide-meta">
+          <span>12 chapters</span>
+          <span>Every panel</span>
+          <span>Updated 14 December 2026</span>
+        </div>
+      </div>
+
+      <figure class="guide-hero-figure">
+        <div class="plate-frame">
+          <button class="plate-open" type="button" aria-label="Enlarge the drawing workspace">
+            <img src="/assets/guide-draw/hero.webp" width="2400" height="1350" alt="The TailRef Studio drawing workspace: a mannequin photo on the canvas, the brush library and reference board on the left, colour and layers on the right." fetchpriority="high" decoding="async">
+          </button>
+        </div>
+        <figcaption><span class="fig-no">Fig. 01</span><span>The clean desk. Reference on the left, canvas in the middle, colour and layers on the right.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-rail" aria-label="Guide contents">
+      <div class="rail-head"><b>Contents</b><span>12 chapters</span></div>
+      <ol class="rail-toc">
+        <li><a href="#start"><span>01</span>Five moves, one drawing</a></li>
+        <li><a href="#room"><span>02</span>The drawing room</a></li>
+        <li><a href="#tools"><span>03</span>Tools and the brush bar</a></li>
+        <li><a href="#library"><span>04</span>The brush library</a></li>
+        <li><a href="#pressure"><span>05</span>Pressure and smoothing</a></li>
+        <li><a href="#custom"><span>06</span>Build your own brush</a></li>
+        <li><a href="#colour"><span>07</span>Colour</a></li>
+        <li><a href="#layers"><span>08</span>Layers</a></li>
+        <li><a href="#fx"><span>09</span>FX and printmaking</a></li>
+        <li><a href="#photo"><span>10</span>Drawing over a photo</a></li>
+        <li><a href="#export"><span>11</span>Export</a></li>
+        <li><a href="#settings"><span>12</span>Settings and recovery</a></li>
+        <li><a href="#faq"><span>&mdash;</span>If something breaks</a></li>
+      </ol>
+      <div class="rail-progress">Read <span class="rail-pct">0%</span><i aria-hidden="true"></i></div>
+      <div class="rail-card">TailRef Studio is free and open source for Windows, macOS and Linux. <a href="/#download">Download <span aria-hidden="true">&rarr;</span></a></div>
+    </aside>
+
+    <div class="guide-main">
+      <details class="guide-toc-mobile">
+        <summary>Contents &middot; 12 chapters</summary>
+        <ol>
+          <li><a href="#start"><b>01</b>Five moves, one drawing</a></li>
+          <li><a href="#room"><b>02</b>The drawing room</a></li>
+          <li><a href="#tools"><b>03</b>Tools and the brush bar</a></li>
+          <li><a href="#library"><b>04</b>The brush library</a></li>
+          <li><a href="#pressure"><b>05</b>Pressure and smoothing</a></li>
+          <li><a href="#custom"><b>06</b>Build your own brush</a></li>
+          <li><a href="#colour"><b>07</b>Colour</a></li>
+          <li><a href="#layers"><b>08</b>Layers</a></li>
+          <li><a href="#fx"><b>09</b>FX and printmaking</a></li>
+          <li><a href="#photo"><b>10</b>Drawing over a photo</a></li>
+          <li><a href="#export"><b>11</b>Export</a></li>
+          <li><a href="#settings"><b>12</b>Settings and recovery</a></li>
+          <li><a href="#faq"><b>&mdash;</b>If something breaks</a></li>
+        </ol>
+      </details>
+
+      <section class="chapter" id="start" aria-labelledby="start-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>01</span> First stroke <em>&middot; five steps</em></p>
+          <h2 id="start-h">Five moves and <em>you are drawing.</em></h2>
+          <p class="chapter-lede">There is no project wizard. A photo, a brush and one layer are enough to learn the room; a blank canvas is one button away.</p>
+        </header>
+
+        <div class="chapter-copy chapter-copy--wide">
+          <ol class="steps">
+            <li class="step"><div><b class="step-t">Choose your surface.</b><p>Select a photo on the board and press <b>Start Drawing</b> in Selection Properties, or create a blank canvas from the Reference panel's <b>New drawing canvas</b>. A photo keeps its crop and becomes <b>Layer 1</b>; a blank canvas opens at the size you choose, up to 8192 px.</p></div></li>
+            <li class="step"><div><b class="step-t">Pick a brush.</b><p>Press <span class="kbd">B</span>, then click a brush card in the <b>Brush Library</b>. The orange outline marks the live brush. <span class="kbd">[</span> and <span class="kbd">]</span> shrink and grow the tip without leaving the canvas.</p></div></li>
+            <li class="step"><div><b class="step-t">Set colour and flow.</b><p>Press <span class="kbd">C</span> for the colour wheel, <span class="kbd">X</span> to swap the two swatches, and <span class="kbd">I</span> to pick a colour from the canvas. <b>Size</b>, <b>Opacity</b> and <b>Smoothing</b> sit in the options bar under the tools.</p></div></li>
+            <li class="step"><div><b class="step-t">Choose a layer.</b><p>Add a layer with <b>+</b> in the Layers panel. Keep the photo on <b>Layer 1</b>; draw the sketch on <b>Sketch</b> and the shading on <b>Shading</b> above it. The active row has the orange outline.</p></div></li>
+            <li class="step"><div><b class="step-t">Finish and export.</b><p>The toolbar's <b>PNG</b> button writes a quick PNG. <span class="kbd">Ctrl</span>+<span class="kbd">E</span> opens the full Export dialog for format, scale and background. <b>Finish</b> in the status bar leaves the drawing room without closing the board.</p></div></li>
+          </ol>
+          <p class="guide-note"><b>Start Drawing is clipped to the photo.</b> The editor keeps the canvas inside the photo's frame, so you cannot paint into the surrounding board. Use a blank canvas when the drawing needs more room than the reference.</p>
+        </div>
+      </section>
+
+      <section class="chapter" id="room" aria-labelledby="room-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>02</span> The drawing room</p>
+          <h2 id="room-h">Three zones, <em>one desk.</em></h2>
+          <p class="chapter-lede">The drawing room keeps the reference board, the canvas and the paint controls in the same window. Nothing opens a separate document.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the drawing room with Brush Settings open">
+              <img src="/assets/guide-draw/room-brush-settings.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="The full TailRef Studio drawing room with the reference board, brush library, canvas, colour wheel and layer stack.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 02</span><span>The room with Brush Settings open. Reference and brushes left; canvas in the middle; colour and layers right.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <div class="zones">
+          <div class="zone">
+            <span class="zone-no">1</span>
+            <h3>Left dock</h3>
+            <p>The <b>Reference board</b> and the <b>Brush Library</b>. Both can collapse, pop out or close from their headers.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">2</span>
+            <h3>Canvas and two bars</h3>
+            <p>The canvas fills the middle. The tool bar and the context options bar float above it and can fold away.</p>
+          </div>
+          <div class="zone">
+            <span class="zone-no">3</span>
+            <h3>Right dock</h3>
+            <p><b>Colour</b> and <b>Layers</b> share the right column. Scroll the layer list when the stack grows.</p>
+          </div>
+        </div>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the docked reference board">
+                <img src="/assets/guide-draw/reference-panel.webp" width="600" height="785" loading="lazy" decoding="async" alt="The docked Reference board panel showing four mannequin renders and zoom controls.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 03</span><span>The reference board stays docked while you draw. It is the same board you collect on.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ul class="takeaways">
+              <li><b>Panels move, not documents.</b> Drag the outside edge of either dock to resize it. The header buttons expand, pop out and close a panel; <b>Settings &rarr; Drawing &rarr; Reset panels</b> puts everything back.</li>
+              <li><b>Tab hides all panels.</b> One key gives you the whole canvas; press it again to bring the desk back. <b>Hide panels</b> in Settings &rarr; Drawing is the same switch.</li>
+              <li><b>The reference board is live.</b> Zoom, pan, add an image or open a second one without leaving the canvas. Your boards from Reference mode are the same boards here.</li>
+              <li><b>The mode bar is the way back.</b> <b>3D Pose</b>, <b>Reference</b> and <b>Drawing</b> sit at the top right. <span class="kbd">Ctrl</span>+<span class="kbd">1</span> enters Drawing; <span class="kbd">Ctrl</span>+<span class="kbd">2</span> returns to Reference.</li>
+              <li><b>Quick controls on the edge.</b> <b>Canvas edge strips</b> put size and opacity on the left edge of the canvas. They are off by default; turn them on in Settings &rarr; Drawing.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tools" aria-labelledby="tools-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>03</span> Tools and the brush bar</p>
+          <h2 id="tools-h">The tool you need, <em>one click away.</em></h2>
+          <p class="chapter-lede">The floating bar keeps the tools in the same order, and the bar under it changes with the tool. Learn the two rows once and the rest follows.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the drawing tool bar and options bar">
+              <img src="/assets/guide-draw/toolbar.webp" width="1400" height="231" loading="lazy" decoding="async" alt="The TailRef drawing tool bar with Select, Brush, Eraser, Fill, Smudge, Gradient and Pan, and the brush options bar with size, opacity and smoothing.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 04</span><span>The tool bar and the brush options bar at 100%. The orange tool is active.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <div class="chapter-split">
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Select</dt>
+                <dd><b>V</b> moves the layer or the selection. The small triangle opens rectangular selection (<b>M</b>) and lasso (<b>L</b>); the options bar follows the active mode.</dd>
+              </div>
+              <div>
+                <dt>Brush</dt>
+                <dd><b>B</b>. Size from 1 to 400 px, opacity and smoothing; the tip comes from the Brush Library. The brush cursor shows its size on the canvas.</dd>
+              </div>
+              <div>
+                <dt>Pencil</dt>
+                <dd><b>P</b>. A harder, more even edge than the brush, with its own size, opacity and smoothing. Useful for construction lines and clean hatching.</dd>
+              </div>
+              <div>
+                <dt>Eraser</dt>
+                <dd><b>E</b>. Size, opacity, hardness and smoothing. It erases on the active layer only, so a sketch and a shading pass can be cleaned separately.</dd>
+              </div>
+              <div>
+                <dt>Fill</dt>
+                <dd><b>Paint bucket.</b> Fills with the current colour; the options bar adds opacity and tolerance. A selection limits where the fill lands.</dd>
+              </div>
+              <div>
+                <dt>Smudge</dt>
+                <dd><b>Drag colour.</b> Size, strength and smoothing. It pushes the pixels already on the layer, so it is a blending tool, not a brush.</dd>
+              </div>
+              <div>
+                <dt>Gradient</dt>
+                <dd><b>G</b>. Draws from the foreground colour to transparent. The options bar holds the stop bar, opacity and the gradient type: arrow, rectangle or ellipse.</dd>
+              </div>
+              <div>
+                <dt>Shape</dt>
+                <dd><b>U</b> when the shape tool is enabled. Rectangle, ellipse and arrow with fill and stroke controls. It is a quick way to block a frame or a pointer.</dd>
+              </div>
+              <div>
+                <dt>Text</dt>
+                <dd><b>T</b>. Drops a text note on the drawing; the text inspector controls the font, size and colour. Text stays an item, not baked pixels.</dd>
+              </div>
+              <div>
+                <dt>Eyedropper</dt>
+                <dd><b>I</b>. Picks a colour from the canvas into the foreground swatch. Handy when you are matching a photo.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="chapter-copy">
+            <p>At the right end of the bar: <b>Pan</b> for moving a zoomed canvas, zoom in and out, <b>Alpha lock</b>, undo and redo, the quick <b>PNG</b> export and the chevron that folds the bar.</p>
+            <ul class="takeaways">
+              <li><b>The options bar is contextual.</b> It only shows the controls the active tool uses. If a slider disappears, switch tools and it comes back with the right one.</li>
+              <li><b>Alpha lock stops transparency.</b> The padlock in the bar locks the active layer's alpha, so paint only lands on pixels that already exist. It is the fastest way to recolour a line without painting outside it.</li>
+              <li><b>Undo is local to the drawing.</b> <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> and <span class="kbd">Ctrl</span>+<span class="kbd">Y</span> walk the drawing history. The limit is in Settings &rarr; Performance.</li>
+              <li><b>The PNG button is not the full export.</b> It writes a PNG immediately; <span class="kbd">Ctrl</span>+<span class="kbd">E</span> opens the dialog with scope, scale and background.</li>
+              <li><b>Size is shared across the brush tools.</b> <span class="kbd">[</span> and <span class="kbd">]</span> change it while you paint, and the options bar shows the number in pixels.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="library" aria-labelledby="library-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>04</span> The brush library</p>
+          <h2 id="library-h">A hundred brushes, <em>one library.</em></h2>
+          <p class="chapter-lede">The left panel is a real library, not a dropdown. Packs are on the left, brush cards in the middle, and the brush settings fold at the bottom.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the Brush Library with Brush Settings open">
+              <img src="/assets/guide-draw/brush-settings.webp" width="660" height="1085" loading="lazy" decoding="async" alt="The TailRef Brush Library with categories, brush cards, favourites stars and the Brush Settings fold open.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 05</span><span>The Brush Library with Brush Settings open. The star saves a favourite; the two actions import an .abr tip or open the creator.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Categories</dt>
+            <dd><b>Favorites</b>, <b>Ink Pack</b>, <b>Graphite Pack</b>, <b>Charcoal Pack</b>, <b>Chalk Pack</b>, <b>Airbrush Pack</b>, <b>Watercolor Pack</b>, <b>Concept Pack</b>, <b>Calligraphy Pack</b>, <b>Texture FX Pack</b> and <b>Custom Brushes</b>. The arrow marks the open pack.</dd>
+          </div>
+          <div>
+            <dt>Brush cards</dt>
+            <dd>A live preview, the brush name and its default size. Click a card to make it live; the orange outline and the options bar both show the active tip.</dd>
+          </div>
+          <div>
+            <dt>Favourites</dt>
+            <dd>The star on a card adds it to <b>Favorites</b>. It is a filter, not a copy: unstar it and it leaves the list. The brush itself stays in its pack.</dd>
+          </div>
+          <div>
+            <dt>Brush Settings fold</dt>
+            <dd><b>Import .abr tip</b> loads a tip from an .abr file. <b>Create your own brush</b> opens the full creator. Size, opacity and smoothing are not here; they live in the options bar.</dd>
+          </div>
+          <div>
+            <dt>Panel controls</dt>
+            <dd>The header expands, pops out and closes the panel. Drag the dock edge to make the library wider; the brush cards are in their own scroll column.</dd>
+          </div>
+        </dl>
+
+        <ul class="takeaways">
+          <li><b>Pick a brush, not a preset.</b> The card chooses the tip and its starting behaviour; the options bar and the creator tune the rest.</li>
+          <li><b>The library ships with 103 brushes.</b> The packs cover ink, graphite, charcoal, chalk, airbrush, watercolour, concept, calligraphy and texture effects.</li>
+          <li><b>Custom Brushes is its own category.</b> Brushes you build or finish in the creator land there, away from the built-in packs.</li>
+          <li><b>Import is for tips.</b> The button says <b>Import .abr tip</b>; it loads a tip, not a whole brush preset. Name it and create the brush in the creator.</li>
+          <li><b>The list scrolls inside the panel.</b> If a pack looks short, scroll the brush column; the category rail stays put.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="pressure" aria-labelledby="pressure-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>05</span> Pressure and smoothing</p>
+          <h2 id="pressure-h">Make the line <em>feel like yours.</em></h2>
+          <p class="chapter-lede">The same brush can feel stiff or loose. Three controls decide the feel: pressure, smoothing and the cursor.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge Settings, Input and Tablet">
+                <img src="/assets/guide-draw/settings-input.webp" width="1600" height="1667" loading="lazy" decoding="async" alt="Settings, Input and Tablet with Pressure curve, Mouse pressure and Detected pointer.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 06</span><span>Settings &rarr; Input &amp; Tablet on a machine that reports a mouse. A connected tablet appears under Detected pointer.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Pressure curve</dt>
+                <dd><b>Soft</b>, <b>Linear</b> or <b>Hard</b>. Linear keeps the full tablet range; Soft fills in light strokes sooner; Hard asks for more pressure before the stroke reaches full size.</dd>
+              </div>
+              <div>
+                <dt>Mouse pressure</dt>
+                <dd>When the mouse has no pressure sensor, this generates pressure from cursor speed. Leave it off for a tablet.</dd>
+              </div>
+              <div>
+                <dt>Detected pointer</dt>
+                <dd>What the computer reports right now. If it says <b>Mouse</b> while a tablet is connected, the app is not receiving the tablet as a pressure device.</dd>
+              </div>
+              <div>
+                <dt>Smoothing</dt>
+                <dd>In the options bar. Higher values calm hand shake but add a little lag; 5% is the clean default for line work. It is stored per tool.</dd>
+              </div>
+              <div>
+                <dt>Brush cursor</dt>
+                <dd>Settings &rarr; Drawing: <b>Brush size ring</b>, <b>Crosshair only</b> or <b>Hidden</b>. The ring shows the exact tip diameter.</dd>
+              </div>
+              <div>
+                <dt>Size and opacity</dt>
+                <dd>In the options bar. Size runs from 1 to 400 px; opacity runs from 0 to 100%. <span class="kbd">[</span> and <span class="kbd">]</span> change size without opening the bar.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note"><b>If the line is stepped,</b> raise Smoothing a little before changing the brush. If the line is sluggish, lower it. Pressure and smoothing are separate: one changes the shape of the stroke, the other changes how quickly the cursor follows.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="custom" aria-labelledby="custom-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>06</span> Build your own brush</p>
+          <h2 id="custom-h">From the tip <em>to the behaviour.</em></h2>
+          <p class="chapter-lede">The creator is a full editor, not a name field. Load a PNG tip, tune how it stamps, test the stroke, then save it into the library.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the top of the custom brush creator">
+              <img src="/assets/guide-draw/brush-creator.webp" width="1500" height="975" loading="lazy" decoding="async" alt="Create Your Own Brush: brush name, category, PNG tip button, Brush Tip Shape sliders, live preview and brush test area.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 07</span><span>The top of the creator: name, category, a PNG tip or a shaped tip, then the tip-shape sliders and the live preview.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Brush name and Category</dt>
+            <dd>Name the brush and choose where it lives. Custom brushes sit under <b>Custom Brushes</b> in the library.</dd>
+          </div>
+          <div>
+            <dt>Pick brush tip from PNG image</dt>
+            <dd>Loads a stamp from a PNG. A transparent PNG is recommended; a white background is converted to a mask automatically.</dd>
+          </div>
+          <div>
+            <dt>Brush Tip Shape</dt>
+            <dd><b>Tip type</b>, <b>Size</b>, <b>Hardness</b>, <b>Angle</b>, <b>Roundness</b>, <b>Spacing</b>, <b>Spacing jitter</b>, <b>Opacity</b> and <b>Flow</b>. These decide how the tip is stamped along the stroke.</dd>
+          </div>
+          <div>
+            <dt>Stack and dynamics</dt>
+            <dd><b>Tip Stack (multi-variant)</b>, <b>Shape Dynamics</b>, <b>Scatter</b>, <b>Texture</b>, <b>Dual Brush</b>, <b>Color Dynamics</b> and <b>Other Dynamics and Edge</b>. Open a section only when the stroke needs it.</dd>
+          </div>
+          <div>
+            <dt>Live preview</dt>
+            <dd>The curve at the top right shows the stamp rhythm before you touch the canvas.</dd>
+          </div>
+        </dl>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the lower half of the custom brush creator">
+              <img src="/assets/guide-draw/brush-creator-bottom.webp" width="1500" height="975" loading="lazy" decoding="async" alt="The lower half of Create Your Own Brush: Tip Stack, Shape Dynamics, Scatter, Texture, Dual Brush, Color Dynamics, Other Dynamics and Edge, Create brush and Delete selected custom brush.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 08</span><span>The lower half: the folded behaviour sections, the test canvas and the Create brush button.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <ul class="takeaways">
+          <li><b>Test before you save.</b> The <b>Brush Test Area</b> draws with the current settings. <b>Undo</b> steps back, <b>Clear</b> wipes the test, and the colour box changes the test ink.</li>
+          <li><b>One tip, many behaviours.</b> The tip shape is the mark; the folded sections decide how it scatters, varies and mixes. Start with the tip shape, then add one section at a time.</li>
+          <li><b>A custom brush is saved in the library.</b> Press <b>Create brush</b>; it lands under <b>Custom Brushes</b>. There is no separate export step.</li>
+          <li><b>Import, then create.</b> An .abr import loads a tip. Name it, tune it and press <b>Create brush</b>; otherwise it is not a brush in the library yet.</li>
+          <li><b>Delete is scoped to custom brushes.</b> The button reads <b>Delete selected custom brush</b>; the built-in packs stay untouched.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="colour" aria-labelledby="colour-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>07</span> Colour</p>
+          <h2 id="colour-h">Pick a colour, <em>keep a palette.</em></h2>
+          <p class="chapter-lede">The Colour panel is a wheel, a hex field, a history strip and as many palettes as you need. Everything is one click from the brush.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the Colour panel">
+                <img src="/assets/guide-draw/color.webp" width="600" height="994" loading="lazy" decoding="async" alt="The TailRef Colour panel: foreground and background swatches, colour wheel, hex field, colour history and palettes.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 09</span><span>The Colour panel. The wheel, the hex field, the recent strip and the palette row all set the same foreground colour.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Foreground and background</dt>
+                <dd>The two swatches at the top left. The front swatch is what the brush paints; click the back swatch to make it active. The arrows swap them, and the black-and-white button resets them.</dd>
+              </div>
+              <div>
+                <dt>Wheel</dt>
+                <dd>Hue runs around the ring; saturation and value live in the triangle. Drag either marker, or type a value in the hex field.</dd>
+              </div>
+              <div>
+                <dt>Hex and eyedropper</dt>
+                <dd>Type or paste a hex code. The dropper button picks a colour from the canvas, and <span class="kbd">I</span> does the same without opening the panel.</dd>
+              </div>
+              <div>
+                <dt>Colour history</dt>
+                <dd>The recent strip keeps the last colours. Click one to bring it back; it is the fastest way to return to a colour you mixed two strokes ago.</dd>
+              </div>
+              <div>
+                <dt>Palettes</dt>
+                <dd>Choose a palette, add one with <b>+</b>, rename or delete it, and add the current colour as a swatch. The swatch row is the palette; the plus at the end adds the live colour.</dd>
+              </div>
+            </dl>
+
+            <ul class="takeaways">
+              <li><b>C opens the wheel.</b> <span class="kbd">X</span> swaps the two swatches; <span class="kbd">I</span> picks from the canvas.</li>
+              <li><b>The front swatch is the brush colour.</b> If the canvas keeps painting the old colour, check which swatch is active.</li>
+              <li><b>Palettes keep a project consistent.</b> A character palette, a lighting palette and a background palette can live side by side.</li>
+              <li><b>History is automatic.</b> You do not have to save a colour to find it again; the recent strip remembers the last picks.</li>
+              <li><b>Hex is exact.</b> When a reference gives you a hex code, paste it instead of matching by eye.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="layers" aria-labelledby="layers-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>08</span> Layers</p>
+          <h2 id="layers-h">The stack is <em>the drawing.</em></h2>
+          <p class="chapter-lede">Layers are the only way to keep a sketch, a shading pass and the photo separate. The right panel is the whole stack.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the Layers panel">
+                <img src="/assets/guide-draw/layers.webp" width="600" height="1150" loading="lazy" decoding="async" alt="The TailRef Layers panel with Shading, Sketch and Layer 1, blend mode, opacity and layer action icons.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 10</span><span>The layer stack. Layer 1 is the photo; Sketch and Shading sit above it. The active row is outlined.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Layer rows</dt>
+                <dd>Eye for visibility, thumbnail, name, then lock, clipping, mask and delete on the right. The orange row is the one the brush will paint on.</dd>
+              </div>
+              <div>
+                <dt>+ and ...</dt>
+                <dd><b>+</b> adds a layer above the active one. <b>...</b> opens the layer actions, and the popout button moves the panel into its own window.</dd>
+              </div>
+              <div>
+                <dt>Blend and opacity</dt>
+                <dd><b>Normal</b>, Darken, Multiply, Color burn, Lighten, Screen, Color dodge, Overlay, Soft Light, Hard Light, Difference, Exclusion, Hue, Saturation, Color and Luminosity. The slider sets the active layer's opacity from 0 to 100%.</dd>
+              </div>
+              <div>
+                <dt>Layers / FX tabs</dt>
+                <dd><b>Layers</b> is the stack; <b>FX</b> is the effect browser for the base image. They share the panel, and the layer you select stays selected when you switch.</dd>
+              </div>
+              <div>
+                <dt>Layer 1</dt>
+                <dd>When you start from a photo, the photo is <b>Layer 1</b>. Keep it at the bottom and draw the sketch and shading above it; lower its opacity to use it as tracing paper.</dd>
+              </div>
+            </dl>
+
+            <ul class="takeaways">
+              <li><b>If the brush seems dead, read the row.</b> A hidden eye, a locked layer, a mask or the wrong active layer will all stop paint from appearing.</li>
+              <li><b>The photo is not flattened.</b> Layer 1 stays an image layer; the drawing layers above it remain separate for export and edits.</li>
+              <li><b>Blend mode is part of the look.</b> Multiply is the usual choice for shading over a photo; Normal keeps a sketch opaque.</li>
+              <li><b>Opacity is your tracing paper.</b> Lower Layer 1 to see the construction lines, then raise it when you shade.</li>
+              <li><b>Delete is undoable while it is in history.</b> <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> brings the layer back until the undo limit is reached.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="fx" aria-labelledby="fx-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>09</span> FX and printmaking</p>
+          <h2 id="fx-h">Twenty effects, <em>one stack.</em></h2>
+          <p class="chapter-lede">Halftone, risograph, watercolour, charcoal, glitch. The FX tab turns the image under the drawing into a print, a sketch or a signal failure. This chapter takes all twenty one at a time: what each one does, the controls that matter, and the presets worth trying first.</p>
+        </header>
+
+        <div class="chapter-split">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the FX browser">
+                <img src="/assets/guide-draw/fx.webp" width="600" height="1150" loading="lazy" decoding="async" alt="The FX tab of the Layers panel with Printmaking, Traditional Media and Experimental Illustration effects.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 11</span><span>The FX browser. Twenty effects in three groups; the list scrolls inside the panel.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <dl class="panel-list">
+              <div>
+                <dt>Where it lives</dt>
+                <dd>The <b>FX</b> tab beside <b>Layers</b> in the right panel. The browser lists the effects; each one you add becomes a row above it.</dd>
+              </div>
+              <div>
+                <dt>What it affects</dt>
+                <dd>The image under the drawing - the photo, or the blank canvas created from <b>New drawing canvas</b>. <b>Sketch</b> and <b>Shading</b> stay untouched above it, so you can keep painting while an effect is live.</dd>
+              </div>
+              <div>
+                <dt>Stack order</dt>
+                <dd>Rows run from top to bottom. The first row receives the original image, the next receives that result, and <b>Move up</b> / <b>Move down</b> changes what each effect sees.</dd>
+              </div>
+              <div>
+                <dt>Shared controls</dt>
+                <dd><b>Opacity</b> and <b>Blend Mode</b> sit above the effect's own sections; <b>Enabled / Visible</b> is the same switch as the row's eye. Lower the opacity to let the original image through.</dd>
+              </div>
+              <div>
+                <dt>Presets</dt>
+                <dd>Every effect ships with named presets. Pick one as a starting point, then tune the sliders. Type a name and press <b>Save</b> to keep your own; <b>Delete</b> removes only a custom preset.</dd>
+              </div>
+              <div>
+                <dt>Reset</dt>
+                <dd><b>Reset Parameters</b> returns to the selected preset's values; <b>Reset All</b> returns the effect to its defaults. Neither removes the row or closes the panel.</dd>
+              </div>
+              <div>
+                <dt>Compare</dt>
+                <dd>Toggle the eye or <b>Enabled / Visible</b> to see the image before and after without losing the settings. The effect stays in the stack while it is hidden.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="guide-note"><b>Quick picks.</b> Comic page &rarr; <b>Halftone</b>. Zine cover &rarr; <b>Risograph</b>. Screen-printed poster &rarr; <b>CMYK Color Separation</b> or <b>Posterization</b>. Old book plate &rarr; <b>Woodcut</b>. Photo into line art &rarr; <b>Contour Extraction</b>. Lo-fi screen &rarr; <b>Dithering</b>. Film still &rarr; <b>Color Halation</b>. Broken video &rarr; <b>Glitch Art</b>.</div>
+
+        <nav class="fx-index" aria-label="Effects in this chapter">
+          <p class="fx-index-head"><b>All twenty</b><span>Jump to an effect</span></p>
+          <ol>
+            <li><a href="#fx-halftone"><span>01</span>Halftone</a></li>
+            <li><a href="#fx-risograph"><span>02</span>Risograph</a></li>
+            <li><a href="#fx-cmyk"><span>03</span>CMYK Color Separation</a></li>
+            <li><a href="#fx-linocut"><span>04</span>Linocut</a></li>
+            <li><a href="#fx-woodcut"><span>05</span>Woodcut</a></li>
+            <li><a href="#fx-paper-grain"><span>06</span>Paper Grain / Distress</a></li>
+            <li><a href="#fx-watercolor"><span>07</span>Watercolor</a></li>
+            <li><a href="#fx-colored-pencil"><span>08</span>Colored Pencil</a></li>
+            <li><a href="#fx-crosshatching"><span>09</span>Crosshatching</a></li>
+            <li><a href="#fx-oil-paint"><span>10</span>Oil Paint / Impasto</a></li>
+            <li><a href="#fx-charcoal"><span>11</span>Charcoal</a></li>
+            <li><a href="#fx-stippling"><span>12</span>Stippling</a></li>
+            <li><a href="#fx-dry-brush"><span>13</span>Dry Brush</a></li>
+            <li><a href="#fx-dithering"><span>14</span>Dithering</a></li>
+            <li><a href="#fx-chromatic-aberration"><span>15</span>Chromatic Aberration</a></li>
+            <li><a href="#fx-ink-bleed"><span>16</span>Ink Bleed</a></li>
+            <li><a href="#fx-glitch-art"><span>17</span>Glitch Art</a></li>
+            <li><a href="#fx-contour"><span>18</span>Contour Extraction</a></li>
+            <li><a href="#fx-posterization"><span>19</span>Posterization</a></li>
+            <li><a href="#fx-color-halation"><span>20</span>Color Halation</a></li>
+          </ol>
+        </nav>
+
+        <section class="fx-cat" id="fx-printmaking" aria-labelledby="fx-printmaking-h">
+          <header class="fx-cat-head">
+            <h3 id="fx-printmaking-h">Printmaking <em>&middot; ink and paper</em></h3>
+            <span>01-06 &middot; 6 effects</span>
+          </header>
+          <p class="fx-cat-lede">Marks that belong to a press: dot screens, spot inks, carved blocks and the wear of the sheet. Start here when the image should look printed rather than painted.</p>
+
+          <article class="fx-item" id="fx-halftone">
+            <div class="fx-item-head">
+              <span class="fx-no">01</span>
+              <h4>Halftone</h4>
+              <p class="fx-tag">The dot screen behind every comic</p>
+            </div>
+            <div class="fx-body">
+              <p>Rebuilds tone as a grid of dots. A dark area gets a large dot, a light area a small one, and <b>Dot Angle</b> decides whether the screen reads as a comic page, a newspaper or a fabric weave. <b>Dot Shape</b> can be a circle, square, diamond or line; <b>Threshold</b> and <b>Tonal Sensitivity</b> decide where the dots start and how quickly they grow. <b>Color Mode</b> keeps the screen black or lets the image's colours through the dots.</p>
+              <p class="fx-meta"><b>Controls</b> Dot Size, Dot Spacing, Dot Angle, Dot Shape, Dot Scale, Threshold, Tonal Sensitivity, Edge Preservation, Color Mode, Dot Color, Invert Pattern.</p>
+              <p class="fx-meta"><b>Presets</b> Classic Comic, Fine Newspaper, Large Graphic Dots, Vintage Manga.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-risograph">
+            <div class="fx-item-head">
+              <span class="fx-no">02</span>
+              <h4>Risograph</h4>
+              <p class="fx-tag">Spot inks, off-register on purpose</p>
+            </div>
+            <div class="fx-body">
+              <p>Separates the image into one to four spot-ink layers and prints them on top of each other. Each layer gets its own <b>Ink Color</b>, <b>Density</b> and <b>Opacity</b>; <b>Registration Offset X/Y</b> moves the whole plate while <b>Independent Channel Offset</b> moves one channel; <b>Registration Irregularity</b> makes the misalignment wobble from print to print. <b>Paper Grain</b>, <b>Ink Grain</b>, <b>Ink Absorption</b>, <b>Ink Bleeding</b> and <b>Print Imperfections</b> supply the texture of a real drum print.</p>
+              <p class="fx-meta"><b>Controls</b> Number of Ink Layers, Ink 1-4 Color, Ink Density, Ink Opacity, Registration Offset X/Y, Independent Channel Offset, Registration Irregularity, Paper Grain, Ink Bleeding, Print Imperfections.</p>
+              <p class="fx-meta"><b>Presets</b> Two-Color Print, Retro Poster, Misregistered Ink, Experimental Layers.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-cmyk">
+            <div class="fx-item-head">
+              <span class="fx-no">03</span>
+              <h4>CMYK Color Separation</h4>
+              <p class="fx-tag">Process print, registration error and all</p>
+            </div>
+            <div class="fx-body">
+              <p>Splits the image into cyan, magenta, yellow and black plates, the way a process printer does. Each plate has its own X/Y offset, so one colour can slip while the others stay put; <b>Registration Error</b> moves all four together, <b>Channel Blur</b> softens the edge of each plate and <b>Ink Density</b> controls the weight of the impression. <b>Color Separation Strength</b> decides how far the original colour is pushed toward the four inks.</p>
+              <p class="fx-meta"><b>Controls</b> Cyan, Magenta, Yellow and Black Offset X/Y, Registration Error, Channel Blur, Channel Intensity, Ink Density, Color Separation Strength, Background Color.</p>
+              <p class="fx-meta"><b>Presets</b> Tight Press, Vintage Offset, Bold Posters.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-linocut">
+            <div class="fx-item-head">
+              <span class="fx-no">04</span>
+              <h4>Linocut</h4>
+              <p class="fx-tag">A gouge, a block, one colour</p>
+            </div>
+            <div class="fx-body">
+              <p>Turns tone into carved marks. <b>Carving Density</b> and <b>Line Thickness</b> decide how much of the block is cut away, <b>Carving Direction</b> sets the gouge, and <b>Carving Detail</b> controls how much small shape survives. <b>Edge Roughness</b> breaks the outline like a hand-cut block; <b>Negative / Positive Mode</b> flips which side of the block holds ink.</p>
+              <p class="fx-meta"><b>Controls</b> Carving Density, Line Thickness, Carving Direction, Carving Detail, Edge Roughness, Contrast, Threshold, Negative / Positive Mode, Ink Color, Paper Color.</p>
+              <p class="fx-meta"><b>Presets</b> Bold Cut, Fine Engraving, Rough Block.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-woodcut">
+            <div class="fx-item-head">
+              <span class="fx-no">05</span>
+              <h4>Woodcut</h4>
+              <p class="fx-tag">Grain first, image second</p>
+            </div>
+            <div class="fx-body">
+              <p>Builds the image from engraved lines that follow the grain. <b>Wood Grain Direction</b> and <b>Grain Scale</b> set the grain; <b>Engraving Density</b>, <b>Line Spacing</b> and <b>Line Thickness</b> build the tone; <b>Carving Depth Simulation</b> makes the cut feel deeper than a flat line. <b>Edge Irregularity</b> keeps the line from looking plotted. Woodcut is more linear and more directional than Linocut; choose it for old-book plates, folk prints and poster titles.</p>
+              <p class="fx-meta"><b>Controls</b> Wood Grain Direction, Grain Scale, Engraving Density, Line Thickness, Line Spacing, Directional Variation, Contrast, Edge Irregularity, Carving Depth Simulation, Ink Color, Background Color.</p>
+              <p class="fx-meta"><b>Presets</b> Dürer Line, Bold Block, End Grain.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-paper-grain">
+            <div class="fx-item-head">
+              <span class="fx-no">06</span>
+              <h4>Paper Grain / Distress</h4>
+              <p class="fx-tag">The paper is part of the drawing</p>
+            </div>
+            <div class="fx-body">
+              <p>Puts a paper surface into the image itself. <b>Grain Intensity</b>, <b>Grain Scale</b> and <b>Paper Roughness</b> set the tooth; <b>Fiber Density</b> and <b>Surface Variation</b> keep it from tiling; <b>Paper Aging</b>, <b>Stains</b>, <b>Scratches</b> and <b>Edge Wear</b> add the history of a sheet that has been handled. <b>Paper Color</b> tints the stock and <b>Texture Contrast</b> decides how much grain survives in the shadows. Run it on the base image before Export when the piece should look scanned rather than rendered.</p>
+              <p class="fx-meta"><b>Controls</b> Grain Intensity, Grain Scale, Paper Roughness, Fiber Density, Surface Variation, Paper Aging, Stains, Scratches, Edge Wear, Paper Color, Texture Contrast.</p>
+              <p class="fx-meta"><b>Presets</b> Fresh Sketchbook, Old Letter, Heavy Distress.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="fx-cat" id="fx-traditional" aria-labelledby="fx-traditional-h">
+          <header class="fx-cat-head">
+            <h3 id="fx-traditional-h">Traditional Media <em>&middot; by hand</em></h3>
+            <span>07-13 &middot; 7 effects</span>
+          </header>
+          <p class="fx-cat-lede">The hand tools: watercolour, pencil, charcoal, oil, ink lines and dry bristles. Start here when the image should look made on paper by a hand, not by a filter.</p>
+
+          <article class="fx-item" id="fx-watercolor">
+            <div class="fx-item-head">
+              <span class="fx-no">07</span>
+              <h4>Watercolor</h4>
+              <p class="fx-tag">Pigment, water and paper, separately</p>
+            </div>
+            <div class="fx-body">
+              <p>Simulates a wash, not a brushstroke. <b>Pigment Diffusion</b> and <b>Water Spread</b> move colour into the paper; <b>Pigment Granulation</b> and <b>Pooling</b> collect it in the tooth; <b>Wetness</b>, <b>Absorption</b> and <b>Bleeding</b> soften the boundary. <b>Edge Darkening</b> puts the darker rim around a drying shape, while <b>Transparency</b> and <b>Paper Texture</b> keep the white of the sheet visible.</p>
+              <p class="fx-meta"><b>Controls</b> Pigment Diffusion, Pigment Density, Granulation, Pooling, Pigment Variation, Water Spread, Absorption, Bleeding, Edge Darkening, Paper Texture, Transparency.</p>
+              <p class="fx-meta"><b>Presets</b> Soft Wash, Granulated Pigment, Heavy Pigment, Wet-on-Wet.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-colored-pencil">
+            <div class="fx-item-head">
+              <span class="fx-no">08</span>
+              <h4>Colored Pencil</h4>
+              <p class="fx-tag">Wax on tooth</p>
+            </div>
+            <div class="fx-body">
+              <p>Draws the image as layered pencil strokes. <b>Paper Tooth</b> and <b>Pencil Grain</b> decide how much white shows through; <b>Stroke Direction</b>, <b>Length</b>, <b>Density</b> and <b>Irregularity</b> set the hatching; <b>Pressure Variation</b> and <b>Pencil Hardness</b> change the darkness; <b>Pigment Coverage</b> and <b>Layered Pigment</b> build colour the way a second and third pass would.</p>
+              <p class="fx-meta"><b>Controls</b> Pencil Grain, Paper Tooth, Stroke Density, Stroke Direction, Stroke Length, Pressure Variation, Pigment Coverage, Pencil Hardness, Layered Pigment, Texture Scale.</p>
+              <p class="fx-meta"><b>Presets</b> Fine Pencil, Rough Sketch, Dense Pigment, Soft Coloring.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-crosshatching">
+            <div class="fx-item-head">
+              <span class="fx-no">09</span>
+              <h4>Crosshatching</h4>
+              <p class="fx-tag">Four angles, one tone</p>
+            </div>
+            <div class="fx-body">
+              <p>Replaces tone with sets of parallel lines. <b>Primary</b>, <b>Secondary</b>, <b>Third</b> and <b>Fourth Angle</b> define the directions; <b>Line Thickness</b> and <b>Spacing</b> set the pen; <b>Hatch Density</b> and <b>Tone Sensitivity</b> decide how quickly the shadows fill in. <b>Directional Variation</b> keeps the hatching hand-drawn and <b>Edge Preservation</b> holds faces and silhouettes together under the lines.</p>
+              <p class="fx-meta"><b>Controls</b> Primary, Secondary, Third and Fourth Angle, Line Thickness, Line Spacing, Hatch Density, Tone Sensitivity, Directional Variation, Line Color, Background Color, Edge Preservation.</p>
+              <p class="fx-meta"><b>Presets</b> Classic Etching, Loose Sketch, Dense Shading.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-oil-paint">
+            <div class="fx-item-head">
+              <span class="fx-no">10</span>
+              <h4>Oil Paint / Impasto</h4>
+              <p class="fx-tag">Paint with a thickness you can see</p>
+            </div>
+            <div class="fx-body">
+              <p>Renders the image as brushstrokes with body. <b>Brushstroke Size</b>, <b>Direction</b>, <b>Length</b> and <b>Density</b> lay the strokes; <b>Paint Thickness</b> and <b>Impasto Depth</b> raise them off the canvas; <b>Surface Relief</b> and <b>Lighting Intensity</b> catch light on the ridges. <b>Canvas Texture</b>, <b>Surface Roughness</b> and <b>Color Variation</b> keep the painted surface from going flat.</p>
+              <p class="fx-meta"><b>Controls</b> Brushstroke Size, Direction, Length, Density, Paint Thickness, Impasto Depth, Surface Relief, Lighting Intensity, Canvas Texture, Surface Roughness, Color Variation.</p>
+              <p class="fx-meta"><b>Presets</b> Impasto Bold, Smooth Blend, Palette Knife.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-charcoal">
+            <div class="fx-item-head">
+              <span class="fx-no">11</span>
+              <h4>Charcoal</h4>
+              <p class="fx-tag">Soft edges, black dust</p>
+            </div>
+            <div class="fx-body">
+              <p>Turns the image into charcoal on paper. <b>Charcoal Grain</b> and <b>Grain Scale</b> give the stick its tooth; <b>Smudge Intensity</b> and <b>Radius</b> pull the darks sideways; <b>Softness</b> and <b>Edge Roughness</b> break the contour; <b>Powder Density</b> and <b>Black Intensity</b> set the weight. <b>Highlight Preservation</b> keeps the light areas open instead of filling them with dust.</p>
+              <p class="fx-meta"><b>Controls</b> Charcoal Grain, Grain Scale, Smudge Intensity, Smudge Radius, Softness, Edge Roughness, Powder Density, Contrast, Black Intensity, Highlight Preservation.</p>
+              <p class="fx-meta"><b>Presets</b> Crisp Stick, Soft Smudge, Newsprint Sketch.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-stippling">
+            <div class="fx-item-head">
+              <span class="fx-no">12</span>
+              <h4>Stippling</h4>
+              <p class="fx-tag">Tone made of dots, not lines</p>
+            </div>
+            <div class="fx-body">
+              <p>Builds tone from dots instead of lines. <b>Dot Density</b> and <b>Minimum / Maximum Dot Size</b> set the range; <b>Dot Size Variation</b> and <b>Distribution Randomness</b> keep the field from looking mechanical; <b>Clustering</b> groups dots in the shadows. <b>Tone Sensitivity</b> decides how quickly the dots grow, and <b>Edge Preservation</b> keeps the silhouette readable.</p>
+              <p class="fx-meta"><b>Controls</b> Dot Density, Minimum / Maximum Dot Size, Dot Size Variation, Distribution Randomness, Distribution Scale, Clustering, Tone Sensitivity, Edge Preservation, Dot Color, Background Color.</p>
+              <p class="fx-meta"><b>Presets</b> Fine Pen, Bold Pointillism, Scientific Plate.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-dry-brush">
+            <div class="fx-item-head">
+              <span class="fx-no">13</span>
+              <h4>Dry Brush</h4>
+              <p class="fx-tag">Broken coverage, visible bristles</p>
+            </div>
+            <div class="fx-body">
+              <p>Pulls a brush with too little paint across the surface. <b>Brush Size</b>, <b>Direction</b>, <b>Stroke Length</b> and <b>Broken Coverage</b> leave the gaps; <b>Bristle Texture</b> and <b>Edge Roughness</b> make the streaks; <b>Paint Density</b> and <b>Grain Intensity</b> decide how much pigment survives. <b>Surface Texture</b> adds tooth underneath, and <b>Color Variation</b> keeps repeated strokes from matching.</p>
+              <p class="fx-meta"><b>Controls</b> Brush Size, Brush Direction, Stroke Length, Broken Coverage, Bristle Texture, Edge Roughness, Paint Density, Grain Intensity, Color Variation, Surface Texture.</p>
+              <p class="fx-meta"><b>Presets</b> Watercolor Dry, Oil Scrub, Rough Edge.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="fx-cat" id="fx-experimental" aria-labelledby="fx-experimental-h">
+          <header class="fx-cat-head">
+            <h3 id="fx-experimental-h">Experimental Illustration <em>&middot; signal and system</em></h3>
+            <span>14-20 &middot; 7 effects</span>
+          </header>
+          <p class="fx-cat-lede">The lab: limited palettes, edge extraction, lens faults, signal corruption and glow. Start here when the drawing needs a system or an accident rather than a material.</p>
+
+          <article class="fx-item" id="fx-dithering">
+            <div class="fx-item-head">
+              <span class="fx-no">14</span>
+              <h4>Dithering</h4>
+              <p class="fx-tag">Few colours, every pixel counted</p>
+            </div>
+            <div class="fx-body">
+              <p>Reduces the image to a small palette and fakes the missing tones with a pattern. <b>Bayer</b> uses an ordered 8x8 grid and keeps its structure at any zoom; <b>Floyd-Steinberg</b>, <b>Atkinson</b>, <b>Jarvis-Judice-Ninke</b> and <b>Stucki</b> diffuse the error between pixels and give a finer, noisier result. <b>Palette</b> offers mono, Game Boy, CGA, four greys or custom levels, and <b>Cell Size</b> sets the pixel scale.</p>
+              <p class="fx-meta"><b>Controls</b> Dithering Algorithm, Palette, Number of Colors, Cell Size, Threshold, Contrast, Brightness, Dither Intensity, Pattern Scale, Monochrome / Color Mode.</p>
+              <p class="fx-meta"><b>Presets</b> Retro CGA, Gameboy Green, Stucki Fine, Bayer Poster.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-chromatic-aberration">
+            <div class="fx-item-head">
+              <span class="fx-no">15</span>
+              <h4>Chromatic Aberration</h4>
+              <p class="fx-tag">The lens misses a channel</p>
+            </div>
+            <div class="fx-body">
+              <p>Offsets the red, green and blue channels from each other, like a lens that cannot focus all three colours on the same plane. The per-channel <b>X/Y</b> sliders give exact control; <b>Separation Distance</b> moves all three together. <b>Radial Intensity</b>, <b>Center Position</b>, <b>Radius</b> and <b>Edge Falloff</b> make the fringing grow toward the frame edge, while <b>Blend Intensity</b> mixes the result back over the original.</p>
+              <p class="fx-meta"><b>Controls</b> Red, Green and Blue Offset X/Y, Separation Distance, Radial Intensity, Direction, Center Position X/Y, Radius, Edge Falloff, Blend Intensity.</p>
+              <p class="fx-meta"><b>Presets</b> Subtle Lens, Anaglyph, Wide Split.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-ink-bleed">
+            <div class="fx-item-head">
+              <span class="fx-no">16</span>
+              <h4>Ink Bleed</h4>
+              <p class="fx-tag">Ink finding the fibres</p>
+            </div>
+            <div class="fx-body">
+              <p>Spreads the image into the paper. <b>Bleed Amount</b> and <b>Spread Radius</b> set how far; <b>Diffusion Strength</b> and <b>Edge Expansion</b> soften the boundary; <b>Fiber Influence</b> and <b>Organic Variation</b> make the edge wander along the fibres. <b>Pigment Density</b>, <b>Paper Absorption</b> and <b>Edge Darkening</b> control how dark the bleed becomes, and <b>Color Bleeding</b> pulls neighbouring hues into the spread.</p>
+              <p class="fx-meta"><b>Controls</b> Bleed Amount, Spread Radius, Diffusion Strength, Edge Expansion, Directional Distortion, Pigment Density, Paper Absorption, Organic Variation, Edge Darkening, Fiber Influence, Color Bleeding.</p>
+              <p class="fx-meta"><b>Presets</b> Fine Nib, Wet Ink, Blotting Paper.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-glitch-art">
+            <div class="fx-item-head">
+              <span class="fx-no">17</span>
+              <h4>Glitch Art</h4>
+              <p class="fx-tag">A signal that lost its place</p>
+            </div>
+            <div class="fx-body">
+              <p>Breaks the image into displaced blocks and channels. <b>Block Size</b> and <b>Block Frequency</b> set the scale; <b>Horizontal</b> and <b>Vertical Displacement</b> choose the direction; <b>Distortion Strength</b> pushes the blocks and <b>Distortion Direction</b> can be horizontal, vertical or both. <b>RGB Displacement</b> and <b>Channel Separation</b> split the colour, while <b>Scanline Intensity</b>, <b>Noise Amount</b> and <b>Color Shift</b> add the screen.</p>
+              <p class="fx-meta"><b>Controls</b> Block Size, Block Frequency, Horizontal / Vertical Displacement, Distortion Strength, Distortion Direction, RGB Displacement, Channel Separation, Scanline Intensity, Noise Amount, Color Shift.</p>
+              <p class="fx-meta"><b>Presets</b> Signal Fault, Datamosh, VHS Tracking.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-contour">
+            <div class="fx-item-head">
+              <span class="fx-no">18</span>
+              <h4>Contour Extraction</h4>
+              <p class="fx-tag">A photo becomes a line drawing</p>
+            </div>
+            <div class="fx-body">
+              <p>Finds edges and draws them as lines. The algorithm chooses the detector: <b>Sobel</b> for a clean outline, <b>Canny</b> for a tighter edge, <b>Laplacian</b> for a sketchier line. <b>Edge Threshold</b> and <b>Edge Sensitivity</b> decide what counts as an edge; <b>Edge Thickness</b>, <b>Detail Level</b> and <b>Smoothing</b> set the line; <b>Noise Reduction</b> removes small texture before it becomes a dot. <b>Invert</b> and <b>Transparent Background</b> turn the result into a line layer you can paint under.</p>
+              <p class="fx-meta"><b>Controls</b> Edge Detection Algorithm, Edge Threshold, Edge Thickness, Edge Sensitivity, Detail Level, Smoothing, Noise Reduction, Line Color, Background Color, Invert, Transparent Background.</p>
+              <p class="fx-meta"><b>Presets</b> Clean Line, Canny Precise, Sketch Contour.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-posterization">
+            <div class="fx-item-head">
+              <span class="fx-no">19</span>
+              <h4>Posterization</h4>
+              <p class="fx-tag">Tone cut into flat steps</p>
+            </div>
+            <div class="fx-body">
+              <p>Reduces tone to a fixed number of flat steps. <b>Tonal Levels</b> sets how many steps each channel keeps; <b>Color Reduction</b> pulls the palette down; <b>Color Mode</b>, <b>Color Palette</b> and <b>Saturation</b> can shift the result to warm, cool, greyscale or full colour. <b>Contrast</b>, <b>Brightness</b>, <b>Highlight</b> and <b>Shadow Control</b> tune the input, <b>Edge Preservation</b> keeps the shapes crisp, and <b>Dither Integration</b> softens the banding between steps.</p>
+              <p class="fx-meta"><b>Controls</b> Number of Tonal Levels, Color Reduction, Contrast, Brightness, Saturation, Threshold, Color Palette, Color Mode, Highlight / Shadow Control, Edge Preservation, Dither Integration.</p>
+              <p class="fx-meta"><b>Presets</b> Flat 4 Tones, Screen Print, Warm Pop.</p>
+            </div>
+          </article>
+
+          <article class="fx-item" id="fx-color-halation">
+            <div class="fx-item-head">
+              <span class="fx-no">20</span>
+              <h4>Color Halation</h4>
+              <p class="fx-tag">Light that spills past the edge</p>
+            </div>
+            <div class="fx-body">
+              <p>Adds a glow around the brightest parts of the image, the way film halates red light in the emulsion. <b>Highlight Threshold</b> chooses what glows; <b>Glow Radius</b>, <b>Spread Amount</b> and <b>Falloff</b> shape the bloom; <b>Halation Color</b> tints it and <b>Color Saturation</b> sets how far the tint goes. <b>Edge Softness</b> and <b>Highlight Preservation</b> keep the core white; <b>Blend Intensity</b> mixes the glow with the original.</p>
+              <p class="fx-meta"><b>Controls</b> Highlight Threshold, Glow Radius, Spread Amount, Glow Intensity, Halation Color, Color Saturation, Edge Softness, Falloff, Highlight Preservation, Highlight Mask, Blend Intensity.</p>
+              <p class="fx-meta"><b>Presets</b> Cine Red, Dream Bloom, Subtle Film.</p>
+            </div>
+          </article>
+        </section>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge Halftone applied to the mannequin photo">
+              <img src="/assets/guide-draw/fx-halftone.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="Halftone applied to the mannequin photo in TailRef Studio, with Dot Settings and Image Processing sliders open.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 12</span><span>Halftone on the mannequin photo. Dot Size, Spacing, Angle, Shape, Scale and the image-processing sliders stay live.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <ul class="takeaways">
+          <li><b>FX belongs to the image, not the ink.</b> The stack changes the photo or canvas base; Sketch and Shading stay live above it.</li>
+          <li><b>Order is part of the recipe.</b> Halftone then paper grain is a different print from paper grain then halftone.</li>
+          <li><b>Build one effect at a time.</b> Get the first close, then add the next; toggling the eye tells you whether it is helping.</li>
+          <li><b>Presets are starting points, not answers.</b> <b>Reset Parameters</b> returns to the preset; <b>Reset All</b> to the effect's defaults.</li>
+          <li><b>The canvas is the preview.</b> There is no render queue: Export writes what the drawing room shows.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="photo" aria-labelledby="photo-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>10</span> Drawing over a photo</p>
+          <h2 id="photo-h">The photo is <em>the first layer.</em></h2>
+          <p class="chapter-lede">Start Drawing turns a reference into a canvas without flattening it. The photo stays on Layer 1; your sketch and shading sit above it.</p>
+        </header>
+
+        <div class="chapter-split chapter-split--figure-right">
+          <figure class="chapter-figure">
+            <div class="plate-frame">
+              <button class="plate-open" type="button" aria-label="Enlarge the reference board docked beside the drawing">
+                <img src="/assets/guide-draw/reference-panel.webp" width="600" height="785" loading="lazy" decoding="async" alt="The reference board docked beside the drawing canvas.">
+              </button>
+            </div>
+            <figcaption><span class="fig-no">Fig. 13</span><span>The reference board stays live while you draw. Keep the pose, the crop and the colour notes in view.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+          </figure>
+
+          <div class="chapter-copy">
+            <ol class="steps">
+              <li class="step"><div><b class="step-t">Start from the board.</b><p>Select the photo and press <b>Start Drawing</b>. The editor opens with the photo as <b>Layer 1</b>, cropped to its frame.</p></div></li>
+              <li class="step"><div><b class="step-t">Add a sketch layer.</b><p>Press <b>+</b> in Layers and draw the construction lines on the new layer. Lower Layer 1's opacity if the photo is too strong under the line.</p></div></li>
+              <li class="step"><div><b class="step-t">Add a shading layer.</b><p>Add another layer above the sketch. Set its blend mode to <b>Multiply</b> and build the shadow pass; the photo and the line stay underneath.</p></div></li>
+              <li class="step"><div><b class="step-t">Use the reference.</b><p>The left Reference board stays live. Zoom and pan it without leaving the canvas, or add a second image for a hand or a colour note.</p></div></li>
+              <li class="step"><div><b class="step-t">Finish when the drawing holds.</b><p>The drawing is saved with the board. <b>Finish</b> leaves the drawing room; <span class="kbd">Ctrl</span>+<span class="kbd">2</span> goes back to Reference, where the item is waiting.</p></div></li>
+            </ol>
+
+            <p class="guide-note"><b>Start Drawing is clipped to the photo.</b> The canvas is the photo's frame, so paint cannot spill onto the board. When the drawing needs to run past the reference, create a blank canvas instead and import the photo as a layer.</p>
+          </div>
+        </div>
+
+        <ul class="takeaways">
+          <li><b>The photo is not flattened.</b> Layer 1 stays an image layer, and the sketch and shading remain separate layers for later edits.</li>
+          <li><b>Layer opacity is tracing paper.</b> Drop Layer 1 to 30–50% to see the construction lines; bring it back for the final pass.</li>
+          <li><b>FX belongs to the image layer.</b> Apply a halftone or a paper grain to Layer 1, then draw on top with a clean brush.</li>
+          <li><b>Export can keep or drop the photo.</b> <b>Include drawing layer</b> keeps the ink; <b>Drawings only — without items</b> leaves the photo and the board out.</li>
+          <li><b>Finish is not delete.</b> It leaves the drawing room. The board, the layers and the drawing stay where they were.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="export" aria-labelledby="export-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>11</span> Export</p>
+          <h2 id="export-h">Save what you see, <em>or just the ink.</em></h2>
+          <p class="chapter-lede">One dialog covers the whole board, the selection or the visible area. The quick PNG button is for speed; this is for control.</p>
+        </header>
+
+        <figure class="plate plate--wide">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge the Export dialog">
+              <img src="/assets/guide-draw/export.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="The TailRef Export dialog with scope, format, quality, scale, DPI, margin, advanced options, background and a live preview.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 14</span><span>The Export dialog: scope, format, quality, scale and a live preview with pixel size and estimated file size.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Scope</dt>
+            <dd><b>Whole Board</b> exports everything on the board. <b>Selection Only</b> needs at least one selected item. <b>Visible Area</b> exports exactly what is on screen.</dd>
+          </div>
+          <div>
+            <dt>Format</dt>
+            <dd><b>PNG</b> (lossless, transparency), <b>JPEG</b> (lossy, no transparency), <b>WebP</b>, <b>AVIF</b>, <b>BMP</b>, <b>ICO</b> and <b>PDF</b>. The format tiles sit under More settings.</dd>
+          </div>
+          <div>
+            <dt>Quality and resolution</dt>
+            <dd>A 1–100% quality slider for lossy formats. <b>Scale</b> at 1x, 2x, 3x, 4x or Custom; <b>DPI</b> at 72, 150 or 300; <b>Margin</b> at None, Slight or Normal; the pixel size with a link to keep the ratio.</dd>
+          </div>
+          <div>
+            <dt>Background</dt>
+            <dd><b>Transparent</b>, <b>Board</b>, <b>White</b> or a custom <b>Colour</b>. Transparent is the one to check when a PNG arrives with a black or white box around the drawing.</dd>
+          </div>
+          <div>
+            <dt>Advanced options</dt>
+            <dd><b>Include drawing layer</b>, <b>Drawings only — without items</b> and <b>Embed metadata (PNG)</b>. The preview shows the pixel size, the format and the estimated file size before you commit.</dd>
+          </div>
+        </dl>
+
+        <ul class="takeaways">
+          <li><b>PNG keeps transparency; JPEG fills it.</b> If the background matters, choose PNG and set the background to Transparent.</li>
+          <li><b>Whole Board is not the same as Visible Area.</b> Whole Board exports everything, even what is off-screen; Visible Area exports the current view.</li>
+          <li><b>Drawings only strips the reference.</b> It leaves the strokes and removes the photo and board items — the clean line layer for a portfolio sheet.</li>
+          <li><b>Scale changes pixels; DPI writes print metadata.</b> Watch the preview's pixel size, not only the DPI number.</li>
+          <li><b>Esc closes without exporting.</b> <span class="kbd">Ctrl</span>+<span class="kbd">E</span> opens the dialog again; the toolbar's PNG button is the one-click route.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="settings" aria-labelledby="settings-h">
+        <header class="chapter-head">
+          <p class="chapter-kicker"><span>12</span> Settings and recovery</p>
+          <h2 id="settings-h">The switches <em>behind the desk.</em></h2>
+          <p class="chapter-lede">Settings &rarr; Drawing controls the room; Input &amp; Tablet controls the hand; Storage &amp; Backup gets you out of trouble.</p>
+        </header>
+
+        <figure class="plate plate--l plate--center">
+          <div class="plate-frame">
+            <button class="plate-open" type="button" aria-label="Enlarge Settings, Drawing category">
+              <img src="/assets/guide-draw/settings.webp" width="1600" height="1667" loading="lazy" decoding="async" alt="Settings, Drawing category, with the Drawing theme, panel switches, hide panels, canvas edge strips, symmetry, shape tool and brush cursor.">
+            </button>
+          </div>
+          <figcaption><span class="fig-no">Fig. 15</span><span>Settings &rarr; Drawing. Theme, panel switches, symmetry, the shape tool, the cursor and the editor grid all live here.</span><span class="fig-hint">Click to enlarge</span></figcaption>
+        </figure>
+
+        <dl class="panel-list">
+          <div>
+            <dt>Theme</dt>
+            <dd>Specific to Drawing mode. The Reference board keeps its own theme; changing this one does not recolour the board.</dd>
+          </div>
+          <div>
+            <dt>Panels</dt>
+            <dd><b>Reference board</b>, <b>Color</b>, <b>Layers</b> and <b>Brush Library</b> switches. <b>Hide panels</b> maps to <span class="kbd">Tab</span>; <b>Canvas edge strips</b> puts size and opacity on the left edge; <b>Reset panels</b> restores the default layout.</dd>
+          </div>
+          <div>
+            <dt>Symmetry</dt>
+            <dd><b>Off</b>, <b>Mirror X</b>, <b>Mirror Y</b>, <b>Mirror X+Y</b>, <b>Radial 4</b> or <b>Radial 8</b>. Mirrored and radially repeated strokes are drawn live.</dd>
+          </div>
+          <div>
+            <dt>Shape tool and cursor</dt>
+            <dd><b>Shape tool</b> enables the <span class="kbd">U</span> shape tools. <b>Brush cursor</b> switches between the size ring, a crosshair and a hidden cursor. <b>Cursor-anchored zoom</b> keeps the point under the pointer fixed; <b>Editor grid step</b> sets the grid to 32, 64, 128 or 256 px.</dd>
+          </div>
+          <div>
+            <dt>Input &amp; Tablet</dt>
+            <dd><b>Pressure curve</b>, <b>Mouse pressure</b> and <b>Detected pointer</b>. The pressure plate is Fig. 06; this is the panel behind it.</dd>
+          </div>
+          <div>
+            <dt>Performance and Storage</dt>
+            <dd><b>Undo step limit</b> (5–200; editor default 30) and tile size live under Performance. <b>Storage &amp; Backup</b> holds Auto or Manual save, backup interval, keep count, load save, open backup folder, choose backup file and <b>Revert to last healthy save</b>.</dd>
+          </div>
+        </dl>
+
+        <ul class="takeaways">
+          <li><b>Panels can always come back.</b> <span class="kbd">Tab</span> hides and shows all; Settings &rarr; Drawing toggles each one; <b>Reset panels</b> restores the default places.</li>
+          <li><b>The drawing theme is local.</b> Reference and Drawing each keep their own theme; changing one does not change the other.</li>
+          <li><b>Undo has a ceiling.</b> The default is 30 actions in the editor. Raise it in Performance if a long session needs more history; the memory budget still protects big canvases.</li>
+          <li><b>Recovery is one panel away.</b> Storage &amp; Backup can load a save, open the backup folder, choose a backup file or revert to the last healthy save.</li>
+          <li><b>Reset is not the same as delete.</b> Reset panels only moves panels; Reset all settings in Settings returns the preferences, not the drawings.</li>
+        </ul>
+
+        <div class="keymap">
+          <table>
+            <caption class="sr-only">Drawing keyboard shortcuts, part one</caption>
+            <tbody>
+              <tr><td><span class="kbd">B</span> / <span class="kbd">P</span> / <span class="kbd">E</span></td><td>Brush / pencil / eraser</td></tr>
+              <tr><td><span class="kbd">V</span> / <span class="kbd">M</span> / <span class="kbd">L</span></td><td>Move / rectangular selection / lasso</td></tr>
+              <tr><td><span class="kbd">G</span> / <span class="kbd">U</span> / <span class="kbd">T</span></td><td>Gradient / shape / text note</td></tr>
+              <tr><td><span class="kbd">I</span> / <span class="kbd">C</span> / <span class="kbd">X</span></td><td>Eyedropper / colour wheel / swap colours</td></tr>
+              <tr><td><span class="kbd">[</span> / <span class="kbd">]</span></td><td>Shrink / grow the brush</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span> / <span class="kbd">Ctrl</span>+<span class="kbd">Y</span></td><td>Undo / redo</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption class="sr-only">Drawing keyboard shortcuts, part two</caption>
+            <tbody>
+              <tr><td><span class="kbd">0</span> / <span class="kbd">1</span></td><td>Fit to screen / actual size</td></tr>
+              <tr><td><span class="kbd">Tab</span></td><td>Hide or show all panels</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">1</span> / <span class="kbd">Ctrl</span>+<span class="kbd">2</span></td><td>Drawing room / Reference room</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">E</span> / <span class="kbd">Esc</span></td><td>Open Export / close the dialog</td></tr>
+              <tr><td><span class="kbd">Space</span>+drag</td><td>Pan while another tool is active</td></tr>
+              <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">S</span></td><td>Save the board now</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-h">
+        <header class="faq-head">
+          <p class="chapter-kicker"><span>Fixes</span> The most asked questions</p>
+          <h2 id="faq-h">If something <em>stops making sense.</em></h2>
+          <p>Ten things people ask first, answered with the control that actually fixes them. Every path below is in the app, not in this page.</p>
+        </header>
+
+        <div class="faq-list">
+          <details open>
+            <summary>The brush does nothing.</summary>
+            <div class="faq-a"><p>Check the active layer first: it must be visible with the eye, unlocked, and selected with the orange outline. <b>Alpha lock</b> in the toolbar also blocks new pixels. Raise <b>Size</b> and <b>Opacity</b> in the options bar; <span class="kbd">[</span> and <span class="kbd">]</span> change size. If the Eraser is active, press <span class="kbd">B</span> to return to the brush.</p></div>
+          </details>
+
+          <details>
+            <summary>My tablet pressure does nothing.</summary>
+            <div class="faq-a"><p>Open <b>Settings &rarr; Input &amp; Tablet</b>. Set <b>Pressure curve</b> to <b>Linear</b> and check <b>Detected pointer</b>; if it says <b>Mouse</b>, the tablet is not reaching the app. Turn <b>Mouse pressure</b> on only when you are drawing with a mouse. If <b>Smoothing</b> is very high, lower it to feel the pressure range again.</p></div>
+          </details>
+
+          <details>
+            <summary>The colour will not change.</summary>
+            <div class="faq-a"><p>The Colour panel edits the foreground swatch; click the front swatch first. <span class="kbd">X</span> swaps the two swatches, and <span class="kbd">I</span> picks a colour from the canvas. If the layer blend mode is <b>Hue</b>, <b>Saturation</b>, <b>Color</b> or <b>Luminosity</b>, the paint mixes differently; set it to <b>Normal</b> while you check.</p></div>
+          </details>
+
+          <details>
+            <summary>A panel disappeared.</summary>
+            <div class="faq-a"><p>Press <span class="kbd">Tab</span> once to hide or show all panels. If one is still missing, open <b>Settings &rarr; Drawing</b> and switch that panel back on; <b>Reset panels</b> returns every panel to its default place. A panel header also has collapse, popout and close buttons.</p></div>
+          </details>
+
+          <details>
+            <summary>An FX effect does nothing.</summary>
+            <div class="faq-a"><p>FX processes the image under the drawing, so the selected ink layer does not matter; the base photo or canvas is what changes. Add an effect from the browser, make sure its row is visible, then check <b>Enabled / Visible</b>, <b>Opacity</b>, and the effect's own sections. A fully transparent canvas has no pixels for the effect to read.</p></div>
+          </details>
+
+          <details>
+            <summary>My custom brush is gone.</summary>
+            <div class="faq-a"><p>Look under <b>Custom Brushes</b>, not the pack you started from. The creator saves new brushes there. Importing an .abr tip only loads the tip; you still need to name it and press <b>Create brush</b> in the creator.</p></div>
+          </details>
+
+          <details>
+            <summary>I cannot undo a layer delete.</summary>
+            <div class="faq-a"><p>Press <span class="kbd">Ctrl</span>+<span class="kbd">Z</span> within the undo limit. The limit is in <b>Settings &rarr; Performance &rarr; Undo step limit</b>; it runs from 5 to 200 and the editor default is 30. Once the history is past that limit, check <b>Storage &amp; Backup</b> for a save or a backup.</p></div>
+          </details>
+
+          <details>
+            <summary>The canvas is tiny and I cannot see the photo.</summary>
+            <div class="faq-a"><p>Press <span class="kbd">0</span> to fit the drawing to the window and <span class="kbd">1</span> for actual size. Pan with the <b>Pan</b> tool when you are zoomed in. The wheel zooms around the cursor; <b>Settings &rarr; Drawing</b> has <b>Cursor-anchored zoom</b> if you prefer the canvas centre.</p></div>
+          </details>
+
+          <details>
+            <summary>The export is empty or transparent.</summary>
+            <div class="faq-a"><p>Check <b>Scope</b> first: <b>Selection Only</b> needs a selection, <b>Visible Area</b> exports only what is on screen, and <b>Whole Board</b> exports the board. Turn off <b>Transparent</b> if you want the board or a white background. <b>Drawings only</b> is meant to remove the photo and leave the strokes.</p></div>
+          </details>
+
+          <details>
+            <summary>The drawing looks low-resolution when exported.</summary>
+            <div class="faq-a"><p>Open <b>Export</b> and raise <b>Scale</b> to 2x, 3x or 4x, or use <b>Custom</b>. Watch the pixel size in the preview before pressing Export. <b>DPI</b> writes the print resolution field; <b>Scale</b> changes the number of pixels.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="next-guide" aria-labelledby="next-h">
+        <p class="kicker">Next door</p>
+        <h2 id="next-h">Now put the figure <em>in the room.</em></h2>
+        <p>The 3D Pose guide covers the two-figure mannequin, camera and three views, key, fill and rim lights, the selected-joint card, scene parts, capture passes and recovery.</p>
+        <a class="next-link" href="/3d-pose/">Open the 3D Pose guide <span aria-hidden="true">&rarr;</span></a>
+        <div class="next-alt">
+          <a href="/reference-board/">Reference guide</a>
+          <a href="/drawing/">Drawing guide</a>
+          <a href="/#download">Download TailRef</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-signoff">
+    <span class="serif">Collect. Draw. Pose. Press play.</span>
+    <span class="kicker">TailRef Studio &middot; 2026</span>
+  </div>
+
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="/">
+        <img class="brand-mark" src="/assets/logo-light.png" width="36" height="36" alt="" decoding="async">
+        <span class="brand-text">TailRef<em>Studio</em></span>
+      </a>
+      <p>A free, open source workspace for artists who work from references.</p>
+      <p class="foot-version">Version 1.4.6 &middot; GPL-3.0-or-later &middot; Windows, macOS, Linux</p>
+    </div>
+
+    <nav class="foot-cols" aria-label="Footer">
+      <div>
+        <h3>Software</h3>
+        <a href="/#download">Download</a>
+        <a href="https://github.com/Roxsmb/tailref/releases" rel="noopener">Releases</a>
+        <a href="https://github.com/Roxsmb/tailref" rel="noopener">Source code</a>
+        <a href="https://github.com/Roxsmb/tailref/issues" rel="noopener">Issues</a>
+      </div>
+      <div>
+        <h3>Community</h3>
+        <a href="https://roxsmb.itch.io/tailref" rel="noopener">itch.io page</a>
+        <a href="https://roxsmb.itch.io/tailref/devlog" rel="noopener">Devlog</a>
+        <a href="https://www.buymeacoffee.com/roxsmb" rel="noopener">Support the project</a>
+        <a href="https://roxsmb.github.io" rel="noopener">Portfolio</a>
+      </div>
+      <div>
+        <h3>Guides</h3>
+        <a href="/3d-pose/">3D Pose</a>
+        <a href="/reference-board/">Reference board</a>
+        <a href="/drawing/">Drawing</a>
+      </div>
+      <div>
+        <h3>Project</h3>
+        <a href="/news/">News</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/pureref-alternative.html">Compare with PureRef</a>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">License</a>
+        <a href="https://github.com/Roxsmb/tailref/blob/main/README.md" rel="noopener">Documentation</a>
+        <a href="/stats/">Stats</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot-legal">
+    <span>&copy; <span id="year">2026</span> Emre Melik Nameli &middot; GPL-3.0-or-later</span>
+    <span>TailRef is not affiliated with Adobe, Autodesk or Pinterest.</span>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged figure" hidden>
+  <div class="zoom-bar">
+    <span class="zoom-cap"></span>
+    <button class="zoom-close" type="button" aria-label="Close enlarged figure">&times;</button>
+  </div>
+  <img alt="">
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="/nav.js" defer></script>
+<script src="/guide.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

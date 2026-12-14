@@ -43,6 +43,9 @@ function skipEl(el) {
 }
 
 function walk(el, units) {
+  // Sections marked data-en-only stay in English on every locale. New copy is
+  // never machine-translated; it ships as written until a human translates it.
+  if (el.hasAttribute("data-en-only")) return;
   if (SKIP.has(el.tagName) || skipEl(el)) return;
   const isUnit = BLOCK.has(el.tagName) && !hasBlockChild(el) && !hasSkipDescendant(el);
   if (isUnit) {
@@ -110,8 +113,8 @@ function localizeUrls(document, lang) {
     return value;
   };
 
-  for (const el of document.querySelectorAll("[href], [src]")) {
-    for (const attr of ["href", "src"]) {
+  for (const el of document.querySelectorAll("[href], [src], [poster]")) {
+    for (const attr of ["href", "src", "poster"]) {
       const value = el.getAttribute(attr);
       if (value) el.setAttribute(attr, rewrite(value));
     }
@@ -362,7 +365,13 @@ function buildLanguage(lang) {
 }
 
 for (const lang of LANGS) {
-  if (lang.code !== "en" && !fs.existsSync(path.join(ROOT, "i18n", `${lang.code}.json`))) {
+  if (lang.code === "en") {
+    // The English homepage is hand-authored (art direction, 1.4.6 video section).
+    // Keep it out of the generator so a build can never overwrite it.
+    console.log("skip  en    -> index.html is hand-built, not generated");
+    continue;
+  }
+  if (!fs.existsSync(path.join(ROOT, "i18n", `${lang.code}.json`))) {
     console.warn(`skip ${lang.code}: i18n/${lang.code}.json not found`);
     continue;
   }
@@ -403,6 +412,12 @@ const newsPages = [
   ["news/release.html", "2026-12-08", "0.5"],
 ];
 
+const guidePages = [
+  ["3d-pose", "0.8"],
+  ["reference-board", "0.8"],
+  ["drawing", "0.8"],
+];
+
 const entries = [
   ...LANGS.map((lang) =>
     sitemapEntry({
@@ -411,6 +426,14 @@ const entries = [
       changefreq: "weekly",
       priority: lang.code === "en" ? "1.0" : "0.9",
       alternates,
+    })
+  ),
+  ...guidePages.map(([slug, priority]) =>
+    sitemapEntry({
+      loc: `${SITE}/${slug}/`,
+      lastmod: "2026-12-14",
+      changefreq: "monthly",
+      priority,
     })
   ),
   ...LANGS.map((lang) =>
