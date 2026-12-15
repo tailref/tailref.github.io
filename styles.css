@@ -514,7 +514,13 @@ code{
   margin:0;max-width:34em;
   font-size:18.5px;line-height:1.6;color:var(--muted);
 }
-.hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:flex-start}
+.hero-actions{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;justify-content:flex-start}
+.hero-stack{display:grid;gap:14px;width:max-content;justify-items:stretch}
+.store-badge{display:block;line-height:0;border-radius:4px}
+.store-badge img{display:block;width:100%;height:auto}
+.store-badge:hover{opacity:.86}
+.store-badge:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-actions .link-arrow{display:inline-flex;align-items:center;min-height:52px}
 .hero-actions .hero-meta{width:100%;margin-top:2px}
 
 .hero-plate{
@@ -1891,6 +1897,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{
   .head-inner{gap:8px}
   .hero-title{font-size:clamp(36px,12vw,52px)}
   .hero-meta{font-size:11px;gap:7px}
+  .hero-actions{gap:16px}
   .hero-actions .btn{font-size:14px}
   .plate-head{font-size:7.5px}
   .spec-grid{grid-template-columns:1fr}
