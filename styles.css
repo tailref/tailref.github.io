@@ -515,7 +515,7 @@ code{
   font-size:18.5px;line-height:1.6;color:var(--muted);
 }
 .hero-actions{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;justify-content:flex-start}
-.hero-stack{display:grid;gap:14px;width:max-content;justify-items:stretch}
+.hero-stack{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:max-content}
 .store-badge{display:block;line-height:0;border-radius:4px}
 .store-badge img{display:block;width:100%;height:auto}
 .store-badge:hover{opacity:.86}
