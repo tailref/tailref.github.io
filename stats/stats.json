@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:44:37.817Z",
+  "generated": "2026-12-16T15:37:57.146Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 64,
+        "downloads": 66,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.6-Setup.exe",
-            "downloads": 41
+            "downloads": 43
           }
         ]
       },
@@ -178,17 +178,17 @@
         ]
       }
     ],
-    "total": 295,
-    "allFiles": 441,
+    "total": 297,
+    "allFiles": 444,
     "byPlatform": {
-      "windows": 150,
+      "windows": 152,
       "macos": 56,
       "linux": 89,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 110,
+      "latest.yml": 111,
       "Linux-TailRef-1.4.6-amd64.deb": 3,
       "Linux-TailRef-1.4.6-x86_64.AppImage": 3,
       "Linux-TailRef-1.4.6-x86_64.rpm": 2,
@@ -196,7 +196,7 @@
       "macOS-TailRef-1.4.6-x64.dmg": 3,
       "SHA256SUMS.txt": 25,
       "Windows-TailRef-1.4.6-Portable.exe": 9,
-      "Windows-TailRef-1.4.6-Setup.exe": 41,
+      "Windows-TailRef-1.4.6-Setup.exe": 43,
       "Windows-TailRef-1.4.6-Setup.exe.blockmap": 1,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
@@ -222,34 +222,35 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-16T00:44:36.372Z"
+    "generated": "2026-12-16T15:37:57.144Z"
   },
   "site": {
     "days": 30,
     "start": "2026-11-17",
     "end": "2026-12-16",
-    "pageviews": 81,
-    "events": 11,
+    "pageviews": 91,
+    "events": 16,
     "downloads": {
-      "total": 9,
+      "total": 10,
       "byKey": {
         "windows-setup": 4,
+        "hero-windows": 2,
         "linux-appimage": 1,
-        "hero-windows": 1,
         "windows-portable": 1,
         "comparison-header": 1,
         "checksums": 1
       },
       "byPlatform": {
-        "windows": 6,
+        "windows": 7,
         "macos": 0,
         "linux": 1,
         "other": 2
       }
     },
     "outbound": {
-      "total": 1,
+      "total": 2,
       "byKey": {
+        "support-page": 1,
         "releases": 1
       }
     },
@@ -405,19 +406,19 @@
       },
       {
         "date": "2026-12-16",
-        "views": 0,
-        "clicks": 0
+        "views": 10,
+        "clicks": 1
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 27,
+        "count": 30,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 18,
+        "count": 20,
         "event": false
       },
       {
@@ -441,6 +442,16 @@
         "event": false
       },
       {
+        "path": "store/hero",
+        "count": 3,
+        "event": true
+      },
+      {
+        "path": "/3d-pose",
+        "count": 3,
+        "event": false
+      },
+      {
         "path": "/privacy.html",
         "count": 3,
         "event": false
@@ -451,38 +462,28 @@
         "event": false
       },
       {
-        "path": "/3d-pose",
-        "count": 2,
-        "event": false
-      },
-      {
-        "path": "/zh-cn",
-        "count": 2,
-        "event": false
-      },
-      {
-        "path": "store/hero",
-        "count": 1,
-        "event": true
-      },
-      {
-        "path": "/ja/drawing",
-        "count": 1,
-        "event": false
-      },
-      {
         "path": "/ko",
-        "count": 1,
+        "count": 2,
         "event": false
       },
       {
         "path": "/reference-board",
-        "count": 1,
+        "count": 2,
         "event": false
       },
       {
         "path": "/drawing",
-        "count": 1,
+        "count": 2,
+        "event": false
+      },
+      {
+        "path": "download/hero-windows",
+        "count": 2,
+        "event": true
+      },
+      {
+        "path": "/zh-cn",
+        "count": 2,
         "event": false
       }
     ]
@@ -540,9 +541,9 @@
     },
     {
       "date": "2026-12-16",
-      "github": 295,
-      "views": 81,
-      "clicks": 9
+      "github": 297,
+      "views": 91,
+      "clicks": 10
     }
   ],
   "meta": {
