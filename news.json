@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "items": [
+    {
+      "source": "itch",
+      "title": "TailRef Studio is now on the Microsoft Store — and the site has a fresh look",
+      "date": "2026-12-15",
+      "excerpt": "TailRef Studio is now available on the Microsoft Store . If you prefer installing from the Store, you can get it here: https://apps.microsoft.com/detail/9n252d14lhvf The website…",
+      "url": "https://roxsmb.itch.io/tailref/devlog/1866879/tailref-studio-is-now-on-the-microsoft-store-and-the-site-has-a-fresh-look"
+    },
     {
       "source": "release",
       "tag": "v1.4.6",
