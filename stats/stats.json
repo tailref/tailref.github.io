@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T10:47:25.950Z",
+  "generated": "2026-12-19T10:18:22.991Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 72,
+        "downloads": 75,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
@@ -16,7 +16,7 @@
           },
           {
             "name": "Linux-TailRef-1.4.6-x86_64.AppImage",
-            "downloads": 4
+            "downloads": 5
           },
           {
             "name": "Linux-TailRef-1.4.6-x86_64.rpm",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.6-Setup.exe",
-            "downloads": 47
+            "downloads": 49
           }
         ]
       },
@@ -178,25 +178,25 @@
         ]
       }
     ],
-    "total": 303,
-    "allFiles": 458,
+    "total": 306,
+    "allFiles": 464,
     "byPlatform": {
-      "windows": 157,
+      "windows": 159,
       "macos": 56,
-      "linux": 90,
+      "linux": 91,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 116,
+      "latest.yml": 119,
       "Linux-TailRef-1.4.6-amd64.deb": 3,
-      "Linux-TailRef-1.4.6-x86_64.AppImage": 4,
+      "Linux-TailRef-1.4.6-x86_64.AppImage": 5,
       "Linux-TailRef-1.4.6-x86_64.rpm": 2,
       "macOS-TailRef-1.4.6-arm64.dmg": 3,
       "macOS-TailRef-1.4.6-x64.dmg": 3,
       "SHA256SUMS.txt": 26,
       "Windows-TailRef-1.4.6-Portable.exe": 10,
-      "Windows-TailRef-1.4.6-Setup.exe": 47,
+      "Windows-TailRef-1.4.6-Setup.exe": 49,
       "Windows-TailRef-1.4.6-Setup.exe.blockmap": 2,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
@@ -222,13 +222,13 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-18T10:47:25.923Z"
+    "generated": "2026-12-19T10:18:21.082Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-19",
-    "end": "2026-12-18",
-    "pageviews": 109,
+    "start": "2026-11-20",
+    "end": "2026-12-19",
+    "pageviews": 116,
     "events": 19,
     "downloads": {
       "total": 12,
@@ -260,11 +260,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-19",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-20",
         "views": 0,
@@ -407,24 +402,29 @@
       },
       {
         "date": "2026-12-18",
-        "views": 1,
+        "views": 4,
         "clicks": 1
+      },
+      {
+        "date": "2026-12-19",
+        "views": 4,
+        "clicks": 0
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 35,
+        "count": 38,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 24,
+        "count": 26,
         "event": false
       },
       {
         "path": "/pureref-alternative.html",
-        "count": 9,
+        "count": 10,
         "event": false
       },
       {
@@ -438,6 +438,11 @@
         "event": true
       },
       {
+        "path": "/ja",
+        "count": 5,
+        "event": false
+      },
+      {
         "path": "store/hero",
         "count": 4,
         "event": true
@@ -449,11 +454,6 @@
       },
       {
         "path": "/privacy.html",
-        "count": 4,
-        "event": false
-      },
-      {
-        "path": "/ja",
         "count": 4,
         "event": false
       },
@@ -556,6 +556,12 @@
       "date": "2026-12-18",
       "github": 303,
       "views": 109,
+      "clicks": 12
+    },
+    {
+      "date": "2026-12-19",
+      "github": 306,
+      "views": 116,
       "clicks": 12
     }
   ],
