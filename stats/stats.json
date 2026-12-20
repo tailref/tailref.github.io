@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:18:22.991Z",
+  "generated": "2026-12-20T10:24:12.783Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 75,
+        "downloads": 79,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.6-Setup.exe",
-            "downloads": 49
+            "downloads": 53
           }
         ]
       },
@@ -178,17 +178,17 @@
         ]
       }
     ],
-    "total": 306,
-    "allFiles": 464,
+    "total": 310,
+    "allFiles": 470,
     "byPlatform": {
-      "windows": 159,
+      "windows": 163,
       "macos": 56,
       "linux": 91,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 119,
+      "latest.yml": 121,
       "Linux-TailRef-1.4.6-amd64.deb": 3,
       "Linux-TailRef-1.4.6-x86_64.AppImage": 5,
       "Linux-TailRef-1.4.6-x86_64.rpm": 2,
@@ -196,7 +196,7 @@
       "macOS-TailRef-1.4.6-x64.dmg": 3,
       "SHA256SUMS.txt": 26,
       "Windows-TailRef-1.4.6-Portable.exe": 10,
-      "Windows-TailRef-1.4.6-Setup.exe": 49,
+      "Windows-TailRef-1.4.6-Setup.exe": 53,
       "Windows-TailRef-1.4.6-Setup.exe.blockmap": 2,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
@@ -222,19 +222,20 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-19T10:18:21.082Z"
+    "generated": "2026-12-20T10:24:11.170Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-20",
-    "end": "2026-12-19",
-    "pageviews": 116,
-    "events": 19,
+    "start": "2026-11-21",
+    "end": "2026-12-20",
+    "pageviews": 123,
+    "events": 21,
     "downloads": {
-      "total": 12,
+      "total": 14,
       "byKey": {
         "windows-setup": 5,
-        "hero-windows": 2,
+        "hero-windows": 3,
+        "motion-windows": 1,
         "hero-linux": 1,
         "linux-appimage": 1,
         "windows-portable": 1,
@@ -242,7 +243,7 @@
         "checksums": 1
       },
       "byPlatform": {
-        "windows": 8,
+        "windows": 10,
         "macos": 0,
         "linux": 2,
         "other": 2
@@ -260,11 +261,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-20",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-21",
         "views": 0,
@@ -407,19 +403,24 @@
       },
       {
         "date": "2026-12-19",
-        "views": 4,
+        "views": 7,
         "clicks": 0
+      },
+      {
+        "date": "2026-12-20",
+        "views": 4,
+        "clicks": 2
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 38,
+        "count": 41,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 26,
+        "count": 28,
         "event": false
       },
       {
@@ -430,6 +431,11 @@
       {
         "path": "/tr",
         "count": 7,
+        "event": false
+      },
+      {
+        "path": "/privacy.html",
+        "count": 5,
         "event": false
       },
       {
@@ -453,14 +459,19 @@
         "event": false
       },
       {
-        "path": "/privacy.html",
-        "count": 4,
+        "path": "/ko",
+        "count": 3,
         "event": false
       },
       {
         "path": "/3d-pose",
         "count": 3,
         "event": false
+      },
+      {
+        "path": "download/hero-windows",
+        "count": 3,
+        "event": true
       },
       {
         "path": "/de",
@@ -473,19 +484,9 @@
         "event": false
       },
       {
-        "path": "/ko",
-        "count": 2,
-        "event": false
-      },
-      {
         "path": "/reference-board",
         "count": 2,
         "event": false
-      },
-      {
-        "path": "download/hero-windows",
-        "count": 2,
-        "event": true
       }
     ]
   },
@@ -563,6 +564,12 @@
       "github": 306,
       "views": 116,
       "clicks": 12
+    },
+    {
+      "date": "2026-12-20",
+      "github": 310,
+      "views": 123,
+      "clicks": 14
     }
   ],
   "meta": {
