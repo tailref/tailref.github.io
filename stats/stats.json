@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:19:48.977Z",
+  "generated": "2026-12-22T12:04:49.219Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,35 +8,35 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 82,
+        "downloads": 91,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
-            "downloads": 3
-          },
-          {
-            "name": "Linux-TailRef-1.4.6-x86_64.AppImage",
-            "downloads": 5
-          },
-          {
-            "name": "Linux-TailRef-1.4.6-x86_64.rpm",
-            "downloads": 2
-          },
-          {
-            "name": "macOS-TailRef-1.4.6-arm64.dmg",
             "downloads": 4
           },
           {
-            "name": "macOS-TailRef-1.4.6-x64.dmg",
+            "name": "Linux-TailRef-1.4.6-x86_64.AppImage",
+            "downloads": 6
+          },
+          {
+            "name": "Linux-TailRef-1.4.6-x86_64.rpm",
             "downloads": 3
           },
           {
+            "name": "macOS-TailRef-1.4.6-arm64.dmg",
+            "downloads": 5
+          },
+          {
+            "name": "macOS-TailRef-1.4.6-x64.dmg",
+            "downloads": 5
+          },
+          {
             "name": "Windows-TailRef-1.4.6-Portable.exe",
-            "downloads": 11
+            "downloads": 12
           },
           {
             "name": "Windows-TailRef-1.4.6-Setup.exe",
-            "downloads": 54
+            "downloads": 56
           }
         ]
       },
@@ -178,25 +178,25 @@
         ]
       }
     ],
-    "total": 313,
-    "allFiles": 478,
+    "total": 322,
+    "allFiles": 487,
     "byPlatform": {
-      "windows": 165,
-      "macos": 57,
-      "linux": 91,
+      "windows": 168,
+      "macos": 60,
+      "linux": 94,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
       "latest.yml": 124,
-      "Linux-TailRef-1.4.6-amd64.deb": 3,
-      "Linux-TailRef-1.4.6-x86_64.AppImage": 5,
-      "Linux-TailRef-1.4.6-x86_64.rpm": 2,
-      "macOS-TailRef-1.4.6-arm64.dmg": 4,
-      "macOS-TailRef-1.4.6-x64.dmg": 3,
+      "Linux-TailRef-1.4.6-amd64.deb": 4,
+      "Linux-TailRef-1.4.6-x86_64.AppImage": 6,
+      "Linux-TailRef-1.4.6-x86_64.rpm": 3,
+      "macOS-TailRef-1.4.6-arm64.dmg": 5,
+      "macOS-TailRef-1.4.6-x64.dmg": 5,
       "SHA256SUMS.txt": 28,
-      "Windows-TailRef-1.4.6-Portable.exe": 11,
-      "Windows-TailRef-1.4.6-Setup.exe": 54,
+      "Windows-TailRef-1.4.6-Portable.exe": 12,
+      "Windows-TailRef-1.4.6-Setup.exe": 56,
       "Windows-TailRef-1.4.6-Setup.exe.blockmap": 2,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
@@ -222,13 +222,13 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-21T12:19:47.271Z"
+    "generated": "2026-12-22T12:04:48.869Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-22",
-    "end": "2026-12-21",
-    "pageviews": 137,
+    "start": "2026-11-23",
+    "end": "2026-12-22",
+    "pageviews": 143,
     "events": 25,
     "downloads": {
       "total": 16,
@@ -261,11 +261,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-22",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-23",
         "views": 0,
@@ -410,17 +405,22 @@
         "date": "2026-12-21",
         "views": 7,
         "clicks": 0
+      },
+      {
+        "date": "2026-12-22",
+        "views": 6,
+        "clicks": 0
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 47,
+        "count": 49,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 31,
+        "count": 34,
         "event": false
       },
       {
@@ -430,7 +430,7 @@
       },
       {
         "path": "/tr",
-        "count": 7,
+        "count": 8,
         "event": false
       },
       {
@@ -575,6 +575,12 @@
       "date": "2026-12-21",
       "github": 313,
       "views": 137,
+      "clicks": 16
+    },
+    {
+      "date": "2026-12-22",
+      "github": 322,
+      "views": 143,
       "clicks": 16
     }
   ],
