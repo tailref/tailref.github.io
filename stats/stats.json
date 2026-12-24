@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T11:49:16.662Z",
+  "generated": "2026-12-24T11:56:31.541Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 96,
+        "downloads": 100,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
@@ -24,7 +24,7 @@
           },
           {
             "name": "macOS-TailRef-1.4.6-arm64.dmg",
-            "downloads": 5
+            "downloads": 6
           },
           {
             "name": "macOS-TailRef-1.4.6-x64.dmg",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.6-Setup.exe",
-            "downloads": 57
+            "downloads": 60
           }
         ]
       },
@@ -178,25 +178,25 @@
         ]
       }
     ],
-    "total": 327,
-    "allFiles": 493,
+    "total": 331,
+    "allFiles": 498,
     "byPlatform": {
-      "windows": 171,
-      "macos": 60,
+      "windows": 174,
+      "macos": 61,
       "linux": 96,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 125,
+      "latest.yml": 126,
       "Linux-TailRef-1.4.6-amd64.deb": 4,
       "Linux-TailRef-1.4.6-x86_64.AppImage": 8,
       "Linux-TailRef-1.4.6-x86_64.rpm": 3,
-      "macOS-TailRef-1.4.6-arm64.dmg": 5,
+      "macOS-TailRef-1.4.6-arm64.dmg": 6,
       "macOS-TailRef-1.4.6-x64.dmg": 5,
       "SHA256SUMS.txt": 28,
       "Windows-TailRef-1.4.6-Portable.exe": 14,
-      "Windows-TailRef-1.4.6-Setup.exe": 57,
+      "Windows-TailRef-1.4.6-Setup.exe": 60,
       "Windows-TailRef-1.4.6-Setup.exe.blockmap": 2,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
@@ -222,20 +222,21 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-23T11:49:15.042Z"
+    "generated": "2026-12-24T11:56:29.782Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-24",
-    "end": "2026-12-23",
-    "pageviews": 157,
-    "events": 26,
+    "start": "2026-11-25",
+    "end": "2026-12-24",
+    "pageviews": 166,
+    "events": 28,
     "downloads": {
-      "total": 16,
+      "total": 18,
       "byKey": {
         "windows-setup": 6,
-        "hero-windows": 3,
+        "hero-windows": 4,
         "comparison-header": 2,
+        "macos-arm64": 1,
         "motion-windows": 1,
         "hero-linux": 1,
         "linux-appimage": 1,
@@ -243,8 +244,8 @@
         "checksums": 1
       },
       "byPlatform": {
-        "windows": 11,
-        "macos": 0,
+        "windows": 12,
+        "macos": 1,
         "linux": 2,
         "other": 3
       }
@@ -261,11 +262,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-24",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-25",
         "views": 0,
@@ -408,29 +404,34 @@
       },
       {
         "date": "2026-12-23",
-        "views": 9,
+        "views": 11,
+        "clicks": 2
+      },
+      {
+        "date": "2026-12-24",
+        "views": 7,
         "clicks": 0
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 55,
+        "count": 59,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 37,
+        "count": 38,
         "event": false
       },
       {
         "path": "/pureref-alternative.html",
-        "count": 13,
+        "count": 14,
         "event": false
       },
       {
         "path": "/tr",
-        "count": 8,
+        "count": 10,
         "event": false
       },
       {
@@ -459,6 +460,11 @@
         "event": false
       },
       {
+        "path": "download/hero-windows",
+        "count": 4,
+        "event": true
+      },
+      {
         "path": "/ko",
         "count": 3,
         "event": false
@@ -467,11 +473,6 @@
         "path": "/3d-pose",
         "count": 3,
         "event": false
-      },
-      {
-        "path": "download/hero-windows",
-        "count": 3,
-        "event": true
       },
       {
         "path": "/ru",
@@ -588,6 +589,12 @@
       "github": 327,
       "views": 157,
       "clicks": 16
+    },
+    {
+      "date": "2026-12-24",
+      "github": 331,
+      "views": 166,
+      "clicks": 18
     }
   ],
   "meta": {
