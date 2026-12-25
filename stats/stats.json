@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:56:31.541Z",
+  "generated": "2026-12-25T11:47:45.582Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 100,
+        "downloads": 102,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
@@ -16,7 +16,7 @@
           },
           {
             "name": "Linux-TailRef-1.4.6-x86_64.AppImage",
-            "downloads": 8
+            "downloads": 9
           },
           {
             "name": "Linux-TailRef-1.4.6-x86_64.rpm",
@@ -36,7 +36,7 @@
           },
           {
             "name": "Windows-TailRef-1.4.6-Setup.exe",
-            "downloads": 60
+            "downloads": 61
           }
         ]
       },
@@ -178,25 +178,25 @@
         ]
       }
     ],
-    "total": 331,
-    "allFiles": 498,
+    "total": 333,
+    "allFiles": 500,
     "byPlatform": {
-      "windows": 174,
+      "windows": 175,
       "macos": 61,
-      "linux": 96,
+      "linux": 97,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
       "latest.yml": 126,
       "Linux-TailRef-1.4.6-amd64.deb": 4,
-      "Linux-TailRef-1.4.6-x86_64.AppImage": 8,
+      "Linux-TailRef-1.4.6-x86_64.AppImage": 9,
       "Linux-TailRef-1.4.6-x86_64.rpm": 3,
       "macOS-TailRef-1.4.6-arm64.dmg": 6,
       "macOS-TailRef-1.4.6-x64.dmg": 5,
       "SHA256SUMS.txt": 28,
       "Windows-TailRef-1.4.6-Portable.exe": 14,
-      "Windows-TailRef-1.4.6-Setup.exe": 60,
+      "Windows-TailRef-1.4.6-Setup.exe": 61,
       "Windows-TailRef-1.4.6-Setup.exe.blockmap": 2,
       "Linux-TailRef-1.4.5-amd64.deb": 3,
       "Linux-TailRef-1.4.5-x86_64.AppImage": 9,
@@ -222,19 +222,19 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-24T11:56:29.782Z"
+    "generated": "2026-12-25T11:47:45.235Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-25",
-    "end": "2026-12-24",
-    "pageviews": 166,
-    "events": 28,
+    "start": "2026-11-26",
+    "end": "2026-12-25",
+    "pageviews": 169,
+    "events": 30,
     "downloads": {
-      "total": 18,
+      "total": 19,
       "byKey": {
         "windows-setup": 6,
-        "hero-windows": 4,
+        "hero-windows": 5,
         "comparison-header": 2,
         "macos-arm64": 1,
         "motion-windows": 1,
@@ -244,7 +244,7 @@
         "checksums": 1
       },
       "byPlatform": {
-        "windows": 12,
+        "windows": 13,
         "macos": 1,
         "linux": 2,
         "other": 3
@@ -262,11 +262,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-25",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-11-26",
         "views": 0,
@@ -409,14 +404,19 @@
       },
       {
         "date": "2026-12-24",
-        "views": 7,
+        "views": 8,
+        "clicks": 1
+      },
+      {
+        "date": "2026-12-25",
+        "views": 2,
         "clicks": 0
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 59,
+        "count": 60,
         "event": false
       },
       {
@@ -436,7 +436,7 @@
       },
       {
         "path": "store/hero",
-        "count": 7,
+        "count": 8,
         "event": true
       },
       {
@@ -455,18 +455,18 @@
         "event": false
       },
       {
-        "path": "/drawing",
-        "count": 4,
-        "event": false
-      },
-      {
         "path": "download/hero-windows",
-        "count": 4,
+        "count": 5,
         "event": true
       },
       {
         "path": "/ko",
-        "count": 3,
+        "count": 4,
+        "event": false
+      },
+      {
+        "path": "/drawing",
+        "count": 4,
         "event": false
       },
       {
@@ -595,6 +595,12 @@
       "github": 331,
       "views": 166,
       "clicks": 18
+    },
+    {
+      "date": "2026-12-25",
+      "github": 333,
+      "views": 169,
+      "clicks": 19
     }
   ],
   "meta": {
