@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T13:03:12.909Z",
+  "generated": "2026-12-30T12:15:59.990Z",
   "github": {
     "repo": "Roxsmb/tailref",
     "releases": [
@@ -8,7 +8,7 @@
         "name": "TailRef Studio v1.4.6",
         "date": "2026-12-13",
         "url": "https://github.com/Roxsmb/tailref/releases/tag/v1.4.6",
-        "downloads": 137,
+        "downloads": 138,
         "assets": [
           {
             "name": "Linux-TailRef-1.4.6-amd64.deb",
@@ -16,7 +16,7 @@
           },
           {
             "name": "Linux-TailRef-1.4.6-x86_64.AppImage",
-            "downloads": 10
+            "downloads": 11
           },
           {
             "name": "Linux-TailRef-1.4.6-x86_64.rpm",
@@ -178,19 +178,19 @@
         ]
       }
     ],
-    "total": 368,
-    "allFiles": 546,
+    "total": 369,
+    "allFiles": 551,
     "byPlatform": {
       "windows": 203,
       "macos": 67,
-      "linux": 98,
+      "linux": 99,
       "archive": 0,
       "other": 0
     },
     "byAsset": {
-      "latest.yml": 137,
+      "latest.yml": 141,
       "Linux-TailRef-1.4.6-amd64.deb": 4,
-      "Linux-TailRef-1.4.6-x86_64.AppImage": 10,
+      "Linux-TailRef-1.4.6-x86_64.AppImage": 11,
       "Linux-TailRef-1.4.6-x86_64.rpm": 3,
       "macOS-TailRef-1.4.6-arm64.dmg": 12,
       "macOS-TailRef-1.4.6-x64.dmg": 5,
@@ -222,14 +222,14 @@
       "TailRef_Studio_Setup.exe.blockmap": 3
     },
     "latest": "v1.4.6",
-    "generated": "2026-12-29T13:03:12.638Z"
+    "generated": "2026-12-30T12:15:58.157Z"
   },
   "site": {
     "days": 30,
-    "start": "2026-11-30",
-    "end": "2026-12-29",
-    "pageviews": 210,
-    "events": 49,
+    "start": "2026-12-01",
+    "end": "2026-12-30",
+    "pageviews": 217,
+    "events": 51,
     "downloads": {
       "total": 37,
       "byKey": {
@@ -264,11 +264,6 @@
       "byKey": {}
     },
     "daily": [
-      {
-        "date": "2026-11-30",
-        "views": 0,
-        "clicks": 0
-      },
       {
         "date": "2026-12-01",
         "views": 0,
@@ -411,19 +406,24 @@
       },
       {
         "date": "2026-12-29",
-        "views": 4,
+        "views": 7,
         "clicks": 4
+      },
+      {
+        "date": "2026-12-30",
+        "views": 4,
+        "clicks": 0
       }
     ],
     "top": [
       {
         "path": "/",
-        "count": 80,
+        "count": 85,
         "event": false
       },
       {
         "path": "/stats",
-        "count": 40,
+        "count": 41,
         "event": false
       },
       {
@@ -437,6 +437,11 @@
         "event": true
       },
       {
+        "path": "store/hero",
+        "count": 10,
+        "event": true
+      },
+      {
         "path": "/tr",
         "count": 10,
         "event": false
@@ -447,13 +452,8 @@
         "event": true
       },
       {
-        "path": "store/hero",
-        "count": 8,
-        "event": true
-      },
-      {
         "path": "/zh-cn",
-        "count": 8,
+        "count": 9,
         "event": false
       },
       {
@@ -626,6 +626,12 @@
       "date": "2026-12-29",
       "github": 368,
       "views": 210,
+      "clicks": 37
+    },
+    {
+      "date": "2026-12-30",
+      "github": 369,
+      "views": 217,
       "clicks": 37
     }
   ],
